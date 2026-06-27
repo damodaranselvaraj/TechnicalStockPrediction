@@ -1,2 +1,3 @@
 # TechnicalStockPrediction
-Repo for stock prediction
+To predict the technical stock prediction
+
