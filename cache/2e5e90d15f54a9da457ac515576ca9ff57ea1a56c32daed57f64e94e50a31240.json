@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782584126.5675106,
+  "data": [
+    {
+      "ticker": "APEI",
+      "date": "2026-04-28",
+      "close": 57.36,
+      "volume": 248482,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-04-29",
+      "close": 57.58,
+      "volume": 216132,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-04-30",
+      "close": 58.15,
+      "volume": 238071,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-01",
+      "close": 58.22,
+      "volume": 189818,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-04",
+      "close": 57.54,
+      "volume": 189168,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-05",
+      "close": 58.12,
+      "volume": 235506,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-06",
+      "close": 55.91,
+      "volume": 194288,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-07",
+      "close": 54.71,
+      "volume": 317157,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-08",
+      "close": 56.3,
+      "volume": 209061,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-11",
+      "close": 56.37,
+      "volume": 420949,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-12",
+      "close": 53.0,
+      "volume": 500697,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-13",
+      "close": 52.91,
+      "volume": 437236,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-14",
+      "close": 54.36,
+      "volume": 354459,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-15",
+      "close": 53.32,
+      "volume": 386139,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-18",
+      "close": 54.42,
+      "volume": 269136,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-19",
+      "close": 53.56,
+      "volume": 291669,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-20",
+      "close": 52.96,
+      "volume": 186655,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-21",
+      "close": 51.59,
+      "volume": 158930,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-22",
+      "close": 51.5,
+      "volume": 136404,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-26",
+      "close": 52.68,
+      "volume": 171565,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-27",
+      "close": 52.01,
+      "volume": 193520,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-28",
+      "close": 50.98,
+      "volume": 183379,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-05-29",
+      "close": 49.47,
+      "volume": 410298,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-01",
+      "close": 51.31,
+      "volume": 159567,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-02",
+      "close": 52.28,
+      "volume": 159730,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-03",
+      "close": 52.39,
+      "volume": 146837,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-04",
+      "close": 52.99,
+      "volume": 243565,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-05",
+      "close": 52.65,
+      "volume": 144458,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-08",
+      "close": 51.85,
+      "volume": 215422,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-09",
+      "close": 52.405,
+      "volume": 174176,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-10",
+      "close": 53.89,
+      "volume": 142888,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-11",
+      "close": 53.61,
+      "volume": 170847,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-12",
+      "close": 52.13,
+      "volume": 114853,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-15",
+      "close": 51.71,
+      "volume": 256853,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-16",
+      "close": 51.89,
+      "volume": 242711,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-17",
+      "close": 52.3,
+      "volume": 231339,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-18",
+      "close": 52.72,
+      "volume": 269470,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-22",
+      "close": 53.97,
+      "volume": 306642,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-23",
+      "close": 51.79,
+      "volume": 296292,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-24",
+      "close": 52.13,
+      "volume": 321639,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-25",
+      "close": 53.53,
+      "volume": 369760,
+      "market_cap": null
+    },
+    {
+      "ticker": "APEI",
+      "date": "2026-06-26",
+      "close": 54.51,
+      "volume": 700570,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782584127.5121715,
+  "data": [
+    {
+      "ticker": "APG",
+      "date": "2026-04-28",
+      "close": 48.7,
+      "volume": 2574641,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-04-29",
+      "close": 48.66,
+      "volume": 2782510,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-04-30",
+      "close": 45.72,
+      "volume": 7050322,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-01",
+      "close": 45.94,
+      "volume": 4242803,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-04",
+      "close": 44.67,
+      "volume": 4911039,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-05",
+      "close": 45.59,
+      "volume": 3415769,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-06",
+      "close": 46.32,
+      "volume": 3071775,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-07",
+      "close": 44.63,
+      "volume": 2562359,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-08",
+      "close": 44.04,
+      "volume": 2362206,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-11",
+      "close": 44.12,
+      "volume": 2428860,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-12",
+      "close": 43.16,
+      "volume": 2247243,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-13",
+      "close": 43.26,
+      "volume": 1967299,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-14",
+      "close": 44.14,
+      "volume": 1915881,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-15",
+      "close": 43.25,
+      "volume": 2464993,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-18",
+      "close": 42.23,
+      "volume": 2098170,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-19",
+      "close": 41.14,
+      "volume": 2496638,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-20",
+      "close": 42.04,
+      "volume": 2112006,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-21",
+      "close": 41.5,
+      "volume": 2011136,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-22",
+      "close": 41.63,
+      "volume": 1499734,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-26",
+      "close": 42.31,
+      "volume": 1976368,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-27",
+      "close": 41.58,
+      "volume": 1937979,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-28",
+      "close": 41.58,
+      "volume": 3086829,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-05-29",
+      "close": 41.0,
+      "volume": 2678355,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-01",
+      "close": 40.59,
+      "volume": 3181907,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-02",
+      "close": 41.77,
+      "volume": 4487621,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-03",
+      "close": 42.26,
+      "volume": 3280820,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-04",
+      "close": 42.4,
+      "volume": 2542644,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-05",
+      "close": 41.98,
+      "volume": 2445972,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-08",
+      "close": 42.2,
+      "volume": 2311807,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-09",
+      "close": 43.68,
+      "volume": 3209996,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-10",
+      "close": 41.36,
+      "volume": 3309372,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-11",
+      "close": 42.66,
+      "volume": 1777073,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-12",
+      "close": 42.34,
+      "volume": 2518752,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-15",
+      "close": 41.66,
+      "volume": 4938594,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-16",
+      "close": 42.5,
+      "volume": 3706057,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-17",
+      "close": 41.81,
+      "volume": 3275264,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-18",
+      "close": 42.54,
+      "volume": 4379471,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-22",
+      "close": 42.78,
+      "volume": 2621486,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-23",
+      "close": 41.58,
+      "volume": 3142011,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-24",
+      "close": 41.95,
+      "volume": 2008728,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-25",
+      "close": 41.68,
+      "volume": 4283038,
+      "market_cap": null
+    },
+    {
+      "ticker": "APG",
+      "date": "2026-06-26",
+      "close": 41.15,
+      "volume": 4803081,
+      "market_cap": null
+    }
+  ]
+}
