@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583886.1742163,
+  "data": [
+    {
+      "ticker": "ANNX",
+      "date": "2026-04-28",
+      "close": 6.0,
+      "volume": 2164086,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-04-29",
+      "close": 5.89,
+      "volume": 2572013,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-04-30",
+      "close": 5.87,
+      "volume": 2174817,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-01",
+      "close": 5.75,
+      "volume": 1233969,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-04",
+      "close": 5.69,
+      "volume": 2335682,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-05",
+      "close": 5.72,
+      "volume": 1917644,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-06",
+      "close": 5.7,
+      "volume": 1351458,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-07",
+      "close": 5.52,
+      "volume": 2357572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-08",
+      "close": 5.69,
+      "volume": 2011729,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-11",
+      "close": 5.68,
+      "volume": 2275203,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-12",
+      "close": 5.44,
+      "volume": 1189659,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-13",
+      "close": 5.45,
+      "volume": 2253576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-14",
+      "close": 5.37,
+      "volume": 1588011,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-15",
+      "close": 5.21,
+      "volume": 1850635,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-18",
+      "close": 4.96,
+      "volume": 3279859,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-19",
+      "close": 4.91,
+      "volume": 2576200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-20",
+      "close": 5.04,
+      "volume": 1808614,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-21",
+      "close": 5.44,
+      "volume": 3012143,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-22",
+      "close": 5.31,
+      "volume": 2180186,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-26",
+      "close": 5.52,
+      "volume": 4504765,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-27",
+      "close": 5.39,
+      "volume": 1931017,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-28",
+      "close": 5.37,
+      "volume": 2720612,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-05-29",
+      "close": 5.42,
+      "volume": 2176782,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-01",
+      "close": 5.58,
+      "volume": 4731711,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-02",
+      "close": 5.26,
+      "volume": 2105072,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-03",
+      "close": 5.39,
+      "volume": 2922034,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-04",
+      "close": 5.45,
+      "volume": 3229767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-05",
+      "close": 5.29,
+      "volume": 1762568,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-08",
+      "close": 5.12,
+      "volume": 3315505,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-09",
+      "close": 5.2,
+      "volume": 3194947,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-10",
+      "close": 4.72,
+      "volume": 2627039,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-11",
+      "close": 4.7,
+      "volume": 1673915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-12",
+      "close": 4.71,
+      "volume": 3196199,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-15",
+      "close": 4.64,
+      "volume": 2898247,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-16",
+      "close": 4.52,
+      "volume": 2409029,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-17",
+      "close": 4.94,
+      "volume": 2376526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-18",
+      "close": 4.9,
+      "volume": 7342604,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-22",
+      "close": 5.04,
+      "volume": 3039599,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-23",
+      "close": 5.28,
+      "volume": 5852080,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-24",
+      "close": 5.3,
+      "volume": 3303484,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-25",
+      "close": 5.15,
+      "volume": 3831642,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNX",
+      "date": "2026-06-26",
+      "close": 5.48,
+      "volume": 14807062,
+      "market_cap": null
+    }
+  ]
+}

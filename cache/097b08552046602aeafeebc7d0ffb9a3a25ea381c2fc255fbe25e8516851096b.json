@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583948.2335002,
+  "data": [
+    {
+      "ticker": "ANY",
+      "date": "2026-04-28",
+      "close": 1.43,
+      "volume": 73568,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-04-29",
+      "close": 1.41,
+      "volume": 37383,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-04-30",
+      "close": 1.47,
+      "volume": 121503,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-01",
+      "close": 1.57,
+      "volume": 131575,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-04",
+      "close": 1.47,
+      "volume": 141298,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-05",
+      "close": 1.5,
+      "volume": 166671,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-06",
+      "close": 1.78,
+      "volume": 434855,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-07",
+      "close": 1.98,
+      "volume": 661864,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-08",
+      "close": 1.82,
+      "volume": 149994,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-11",
+      "close": 1.98,
+      "volume": 254468,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-12",
+      "close": 1.85,
+      "volume": 101127,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-13",
+      "close": 2.13,
+      "volume": 268029,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-14",
+      "close": 2.43,
+      "volume": 551136,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-15",
+      "close": 2.29,
+      "volume": 146070,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-18",
+      "close": 1.68,
+      "volume": 578449,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-19",
+      "close": 1.8,
+      "volume": 89284,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-20",
+      "close": 1.84,
+      "volume": 128915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-21",
+      "close": 1.93,
+      "volume": 136504,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-22",
+      "close": 1.89,
+      "volume": 120393,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-26",
+      "close": 1.86,
+      "volume": 137175,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-27",
+      "close": 1.9,
+      "volume": 101586,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-28",
+      "close": 1.92,
+      "volume": 132235,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-05-29",
+      "close": 1.9,
+      "volume": 186884,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-01",
+      "close": 4.02,
+      "volume": 128250362,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-02",
+      "close": 3.91,
+      "volume": 13446235,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-03",
+      "close": 5.65,
+      "volume": 26851906,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-04",
+      "close": 4.34,
+      "volume": 3030031,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-05",
+      "close": 4.04,
+      "volume": 1412218,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-08",
+      "close": 3.44,
+      "volume": 906359,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-09",
+      "close": 3.11,
+      "volume": 615752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-10",
+      "close": 2.86,
+      "volume": 358526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-11",
+      "close": 3.17,
+      "volume": 599573,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-12",
+      "close": 2.83,
+      "volume": 331827,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-15",
+      "close": 3.12,
+      "volume": 457952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-16",
+      "close": 3.48,
+      "volume": 1031135,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-17",
+      "close": 4.19,
+      "volume": 1279771,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-18",
+      "close": 3.43,
+      "volume": 815025,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-22",
+      "close": 3.29,
+      "volume": 398289,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-23",
+      "close": 3.07,
+      "volume": 182633,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-24",
+      "close": 2.95,
+      "volume": 228968,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-25",
+      "close": 2.74,
+      "volume": 2644927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANY",
+      "date": "2026-06-26",
+      "close": 2.73,
+      "volume": 146551,
+      "market_cap": null
+    }
+  ]
+}

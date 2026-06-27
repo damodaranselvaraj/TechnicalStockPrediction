@@ -1,0 +1,208 @@
+{
+  "timestamp": 1782583889.0172787,
+  "data": [
+    {
+      "ticker": "ANSC",
+      "date": "2026-04-29",
+      "close": 11.28,
+      "volume": 3860,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-01",
+      "close": 11.3,
+      "volume": 600009,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-05",
+      "close": 11.34,
+      "volume": 481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-07",
+      "close": 11.35,
+      "volume": 352182,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-08",
+      "close": 11.34,
+      "volume": 632,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-11",
+      "close": 11.34,
+      "volume": 392,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-12",
+      "close": 11.35,
+      "volume": 1301,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-13",
+      "close": 11.34,
+      "volume": 4985,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-15",
+      "close": 11.33,
+      "volume": 260145,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-18",
+      "close": 11.35,
+      "volume": 17520,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-20",
+      "close": 11.3561,
+      "volume": 524,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-22",
+      "close": 11.38,
+      "volume": 63511,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-26",
+      "close": 11.36,
+      "volume": 11410,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-27",
+      "close": 11.37,
+      "volume": 189677,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-05-28",
+      "close": 11.33,
+      "volume": 212,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-02",
+      "close": 11.38,
+      "volume": 158,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-03",
+      "close": 11.37,
+      "volume": 346248,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-04",
+      "close": 11.37,
+      "volume": 450915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-09",
+      "close": 11.36,
+      "volume": 966,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-10",
+      "close": 11.41,
+      "volume": 10917,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-12",
+      "close": 11.38,
+      "volume": 1535,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-15",
+      "close": 11.42,
+      "volume": 1808,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-17",
+      "close": 11.4,
+      "volume": 254,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-18",
+      "close": 11.42,
+      "volume": 10449,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-22",
+      "close": 11.4,
+      "volume": 255,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-23",
+      "close": 11.4,
+      "volume": 323,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-24",
+      "close": 11.44,
+      "volume": 464,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-25",
+      "close": 11.43,
+      "volume": 10408,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANSC",
+      "date": "2026-06-26",
+      "close": 11.415,
+      "volume": 150020,
+      "market_cap": null
+    }
+  ]
+}

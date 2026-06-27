@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583884.7670178,
+  "data": [
+    {
+      "ticker": "ANNA",
+      "date": "2026-04-28",
+      "close": 3.81,
+      "volume": 775957,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-04-29",
+      "close": 4.03,
+      "volume": 986658,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-04-30",
+      "close": 3.81,
+      "volume": 704899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-01",
+      "close": 3.54,
+      "volume": 818012,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-04",
+      "close": 3.73,
+      "volume": 769998,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-05",
+      "close": 3.4,
+      "volume": 552552,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-06",
+      "close": 3.11,
+      "volume": 522469,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-07",
+      "close": 3.14,
+      "volume": 1060079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-08",
+      "close": 3.22,
+      "volume": 757531,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-11",
+      "close": 3.24,
+      "volume": 403707,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-12",
+      "close": 3.65,
+      "volume": 913509,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-13",
+      "close": 3.82,
+      "volume": 465870,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-14",
+      "close": 3.69,
+      "volume": 346309,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-15",
+      "close": 3.43,
+      "volume": 484946,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-18",
+      "close": 3.59,
+      "volume": 385898,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-19",
+      "close": 3.49,
+      "volume": 253110,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-20",
+      "close": 3.3,
+      "volume": 284970,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-21",
+      "close": 3.02,
+      "volume": 565132,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-22",
+      "close": 3.21,
+      "volume": 307411,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-26",
+      "close": 3.0,
+      "volume": 428636,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-27",
+      "close": 3.01,
+      "volume": 289283,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-28",
+      "close": 3.19,
+      "volume": 1082771,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-05-29",
+      "close": 3.02,
+      "volume": 511244,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-01",
+      "close": 3.33,
+      "volume": 724726,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-02",
+      "close": 3.25,
+      "volume": 366224,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-03",
+      "close": 3.35,
+      "volume": 309164,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-04",
+      "close": 3.22,
+      "volume": 165306,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-05",
+      "close": 3.04,
+      "volume": 208842,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-08",
+      "close": 3.05,
+      "volume": 228303,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-09",
+      "close": 3.11,
+      "volume": 459707,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-10",
+      "close": 3.57,
+      "volume": 1110153,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-11",
+      "close": 3.38,
+      "volume": 705801,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-12",
+      "close": 3.2,
+      "volume": 274946,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-15",
+      "close": 2.96,
+      "volume": 292171,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-16",
+      "close": 3.04,
+      "volume": 235659,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-17",
+      "close": 3.1,
+      "volume": 154773,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-18",
+      "close": 2.93,
+      "volume": 182767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-22",
+      "close": 2.93,
+      "volume": 196937,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-23",
+      "close": 2.87,
+      "volume": 57976,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-24",
+      "close": 2.63,
+      "volume": 266861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-25",
+      "close": 2.79,
+      "volume": 208262,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANNA",
+      "date": "2026-06-26",
+      "close": 2.84,
+      "volume": 106238,
+      "market_cap": null
+    }
+  ]
+}
