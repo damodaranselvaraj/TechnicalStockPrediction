@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582225.4489799,
+  "data": [
+    {
+      "ticker": "ALLE",
+      "date": "2026-04-28",
+      "close": 137.86,
+      "volume": 2765479,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-04-29",
+      "close": 137.37,
+      "volume": 1581685,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-04-30",
+      "close": 137.48,
+      "volume": 1248733,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-01",
+      "close": 135.49,
+      "volume": 856866,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-04",
+      "close": 132.49,
+      "volume": 1131522,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-05",
+      "close": 132.29,
+      "volume": 1590747,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-06",
+      "close": 135.33,
+      "volume": 1240963,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-07",
+      "close": 136.81,
+      "volume": 1485418,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-08",
+      "close": 134.37,
+      "volume": 995991,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-11",
+      "close": 132.35,
+      "volume": 1017317,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-12",
+      "close": 131.3,
+      "volume": 1127160,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-13",
+      "close": 130.64,
+      "volume": 1205759,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-14",
+      "close": 131.14,
+      "volume": 681427,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-15",
+      "close": 125.65,
+      "volume": 1236504,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-18",
+      "close": 128.47,
+      "volume": 1119467,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-19",
+      "close": 126.16,
+      "volume": 1277737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-20",
+      "close": 129.25,
+      "volume": 836368,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-21",
+      "close": 130.7,
+      "volume": 701482,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-22",
+      "close": 130.43,
+      "volume": 642754,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-26",
+      "close": 131.61,
+      "volume": 613411,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-27",
+      "close": 131.22,
+      "volume": 537540,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-28",
+      "close": 131.37,
+      "volume": 545387,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-05-29",
+      "close": 130.07,
+      "volume": 1491440,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-01",
+      "close": 130.2,
+      "volume": 771315,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-02",
+      "close": 129.85,
+      "volume": 865652,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-03",
+      "close": 130.11,
+      "volume": 1220054,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-04",
+      "close": 130.35,
+      "volume": 788372,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-05",
+      "close": 130.16,
+      "volume": 772165,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-08",
+      "close": 127.63,
+      "volume": 1230677,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-09",
+      "close": 131.05,
+      "volume": 1373342,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-10",
+      "close": 129.35,
+      "volume": 1196926,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-11",
+      "close": 133.71,
+      "volume": 1484102,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-12",
+      "close": 133.97,
+      "volume": 797802,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-15",
+      "close": 133.7,
+      "volume": 702932,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-16",
+      "close": 134.87,
+      "volume": 729797,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-17",
+      "close": 130.18,
+      "volume": 1189529,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-18",
+      "close": 133.57,
+      "volume": 1853752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-22",
+      "close": 130.93,
+      "volume": 1236857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-23",
+      "close": 128.76,
+      "volume": 781914,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-24",
+      "close": 134.0,
+      "volume": 1110056,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-25",
+      "close": 137.0,
+      "volume": 1629511,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLE",
+      "date": "2026-06-26",
+      "close": 139.71,
+      "volume": 1917766,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580122.0973463,
+  "data": [
+    {
+      "ticker": "ACH",
+      "date": "2026-04-28",
+      "close": 3.83,
+      "volume": 589894,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-04-29",
+      "close": 3.49,
+      "volume": 799626,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-04-30",
+      "close": 3.71,
+      "volume": 718023,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-01",
+      "close": 3.74,
+      "volume": 710409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-04",
+      "close": 3.71,
+      "volume": 664650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-05",
+      "close": 3.76,
+      "volume": 571751,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-06",
+      "close": 3.69,
+      "volume": 634582,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-07",
+      "close": 3.74,
+      "volume": 660228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-08",
+      "close": 3.58,
+      "volume": 877370,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-11",
+      "close": 3.89,
+      "volume": 2799829,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-12",
+      "close": 3.2,
+      "volume": 2479510,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-13",
+      "close": 3.15,
+      "volume": 1427788,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-14",
+      "close": 3.04,
+      "volume": 827286,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-15",
+      "close": 2.91,
+      "volume": 818638,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-18",
+      "close": 2.74,
+      "volume": 1119643,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-19",
+      "close": 2.8,
+      "volume": 904279,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-20",
+      "close": 2.67,
+      "volume": 750857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-21",
+      "close": 2.71,
+      "volume": 551513,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-22",
+      "close": 2.83,
+      "volume": 617400,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-26",
+      "close": 2.76,
+      "volume": 908855,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-27",
+      "close": 2.82,
+      "volume": 525518,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-28",
+      "close": 2.89,
+      "volume": 638750,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-05-29",
+      "close": 2.84,
+      "volume": 671027,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-01",
+      "close": 2.77,
+      "volume": 681226,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-02",
+      "close": 2.83,
+      "volume": 712597,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-03",
+      "close": 2.58,
+      "volume": 745704,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-04",
+      "close": 2.65,
+      "volume": 789412,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-05",
+      "close": 2.7,
+      "volume": 617798,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-08",
+      "close": 2.55,
+      "volume": 683523,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-09",
+      "close": 2.67,
+      "volume": 475129,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-10",
+      "close": 2.74,
+      "volume": 564140,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-11",
+      "close": 3.21,
+      "volume": 665697,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-12",
+      "close": 3.33,
+      "volume": 1040693,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-15",
+      "close": 3.03,
+      "volume": 555857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-16",
+      "close": 3.07,
+      "volume": 768081,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-17",
+      "close": 3.16,
+      "volume": 843149,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-18",
+      "close": 3.23,
+      "volume": 2196316,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-22",
+      "close": 3.2,
+      "volume": 608456,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-23",
+      "close": 3.13,
+      "volume": 477844,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-24",
+      "close": 3.2,
+      "volume": 464154,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-25",
+      "close": 3.17,
+      "volume": 345916,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACH",
+      "date": "2026-06-26",
+      "close": 3.34,
+      "volume": 1246839,
+      "market_cap": null
+    }
+  ]
+}

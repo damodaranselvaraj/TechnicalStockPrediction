@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579887.8111076,
+  "data": [
+    {
+      "ticker": "ABVC",
+      "date": "2026-04-28",
+      "close": 1.07,
+      "volume": 28742,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-04-29",
+      "close": 1.03,
+      "volume": 38587,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-04-30",
+      "close": 1.03,
+      "volume": 54680,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-01",
+      "close": 1.03,
+      "volume": 18068,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-04",
+      "close": 1.05,
+      "volume": 78059,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-05",
+      "close": 1.03,
+      "volume": 78762,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-06",
+      "close": 1.1,
+      "volume": 160095,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-07",
+      "close": 1.1,
+      "volume": 73584,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-08",
+      "close": 1.06,
+      "volume": 67734,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-11",
+      "close": 1.02,
+      "volume": 78169,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-12",
+      "close": 1.05,
+      "volume": 79207,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-13",
+      "close": 1.07,
+      "volume": 96828,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-14",
+      "close": 1.08,
+      "volume": 76386,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-15",
+      "close": 1.09,
+      "volume": 68611,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-18",
+      "close": 1.07,
+      "volume": 129665,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-19",
+      "close": 1.1,
+      "volume": 66716,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-20",
+      "close": 1.1,
+      "volume": 78871,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-21",
+      "close": 1.11,
+      "volume": 118707,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-22",
+      "close": 1.14,
+      "volume": 254574,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-26",
+      "close": 1.29,
+      "volume": 204415,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-27",
+      "close": 1.39,
+      "volume": 232036,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-28",
+      "close": 1.41,
+      "volume": 143747,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-05-29",
+      "close": 1.41,
+      "volume": 91389,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-01",
+      "close": 1.36,
+      "volume": 144595,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-02",
+      "close": 1.25,
+      "volume": 110533,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-03",
+      "close": 1.28,
+      "volume": 130559,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-04",
+      "close": 1.44,
+      "volume": 192287,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-05",
+      "close": 1.33,
+      "volume": 180199,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-08",
+      "close": 1.34,
+      "volume": 77636,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-09",
+      "close": 1.32,
+      "volume": 128388,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-10",
+      "close": 1.29,
+      "volume": 53776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-11",
+      "close": 1.31,
+      "volume": 33572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-12",
+      "close": 1.19,
+      "volume": 77028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-15",
+      "close": 1.26,
+      "volume": 92311,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-16",
+      "close": 1.29,
+      "volume": 431237,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-17",
+      "close": 1.36,
+      "volume": 102930,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-18",
+      "close": 1.35,
+      "volume": 77038,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-22",
+      "close": 1.32,
+      "volume": 90701,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-23",
+      "close": 1.31,
+      "volume": 94576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-24",
+      "close": 1.33,
+      "volume": 73338,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-25",
+      "close": 1.45,
+      "volume": 354399,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABVC",
+      "date": "2026-06-26",
+      "close": 1.53,
+      "volume": 216682,
+      "market_cap": null
+    }
+  ]
+}

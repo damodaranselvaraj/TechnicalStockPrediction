@@ -1,0 +1,159 @@
+{
+  "timestamp": 1782581508.8591962,
+  "data": [
+    {
+      "ticker": "AIFA",
+      "date": "2026-05-27",
+      "close": 3.54,
+      "volume": 187744,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-05-28",
+      "close": 3.306,
+      "volume": 63714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-05-29",
+      "close": 3.252,
+      "volume": 45729,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-01",
+      "close": 3.0306,
+      "volume": 57466,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-02",
+      "close": 2.7636,
+      "volume": 267747,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-03",
+      "close": 2.616,
+      "volume": 35445,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-04",
+      "close": 2.406,
+      "volume": 71050,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-05",
+      "close": 2.0748,
+      "volume": 97954,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-08",
+      "close": 2.0994,
+      "volume": 249335,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-09",
+      "close": 2.2194,
+      "volume": 49836,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-10",
+      "close": 2.1228,
+      "volume": 46177,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-11",
+      "close": 2.2392,
+      "volume": 48691,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-12",
+      "close": 2.36,
+      "volume": 151420,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-15",
+      "close": 2.31,
+      "volume": 98199,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-16",
+      "close": 2.18,
+      "volume": 101829,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-17",
+      "close": 2.14,
+      "volume": 123334,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-18",
+      "close": 2.41,
+      "volume": 336820,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-22",
+      "close": 2.34,
+      "volume": 58080,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-23",
+      "close": 2.27,
+      "volume": 23311,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-24",
+      "close": 2.39,
+      "volume": 126127,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-25",
+      "close": 2.4,
+      "volume": 221436,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFA",
+      "date": "2026-06-26",
+      "close": 2.32,
+      "volume": 31996,
+      "market_cap": null
+    }
+  ]
+}

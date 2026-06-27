@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581028.0845578,
+  "data": [
+    {
+      "ticker": "AFBI",
+      "date": "2026-04-28",
+      "close": 22.44,
+      "volume": 6858,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-04-29",
+      "close": 22.43,
+      "volume": 3442,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-04-30",
+      "close": 22.42,
+      "volume": 3572,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-01",
+      "close": 22.41,
+      "volume": 30619,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-04",
+      "close": 22.43,
+      "volume": 2492,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-05",
+      "close": 22.42,
+      "volume": 3169,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-06",
+      "close": 22.46,
+      "volume": 14208,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-07",
+      "close": 22.46,
+      "volume": 2160,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-08",
+      "close": 22.46,
+      "volume": 724,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-11",
+      "close": 22.48,
+      "volume": 10214,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-12",
+      "close": 22.46,
+      "volume": 62062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-13",
+      "close": 22.46,
+      "volume": 3294,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-14",
+      "close": 22.46,
+      "volume": 3611,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-15",
+      "close": 22.46,
+      "volume": 3505,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-18",
+      "close": 22.46,
+      "volume": 1490,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-19",
+      "close": 22.46,
+      "volume": 5339,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-20",
+      "close": 22.49,
+      "volume": 4559,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-21",
+      "close": 22.5,
+      "volume": 23222,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-22",
+      "close": 22.49,
+      "volume": 3409,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-26",
+      "close": 22.48,
+      "volume": 2088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-27",
+      "close": 22.49,
+      "volume": 3400,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-28",
+      "close": 22.49,
+      "volume": 5475,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-05-29",
+      "close": 22.47,
+      "volume": 3049,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-01",
+      "close": 22.5,
+      "volume": 6619,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-02",
+      "close": 22.4801,
+      "volume": 3759,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-03",
+      "close": 22.5,
+      "volume": 7221,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-04",
+      "close": 22.5,
+      "volume": 36496,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-05",
+      "close": 22.501,
+      "volume": 4938,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-08",
+      "close": 22.5,
+      "volume": 8213,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-09",
+      "close": 22.51,
+      "volume": 975,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-10",
+      "close": 22.51,
+      "volume": 1425,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-11",
+      "close": 22.51,
+      "volume": 1832,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-12",
+      "close": 22.52,
+      "volume": 10681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-15",
+      "close": 22.48,
+      "volume": 51918,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-16",
+      "close": 22.49,
+      "volume": 2681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-17",
+      "close": 22.5,
+      "volume": 7758,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-18",
+      "close": 22.53,
+      "volume": 4367,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-22",
+      "close": 22.515,
+      "volume": 2610,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-23",
+      "close": 22.54,
+      "volume": 12896,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-24",
+      "close": 22.59,
+      "volume": 4033,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-25",
+      "close": 22.55,
+      "volume": 10785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFBI",
+      "date": "2026-06-26",
+      "close": 22.6,
+      "volume": 7124,
+      "market_cap": null
+    }
+  ]
+}

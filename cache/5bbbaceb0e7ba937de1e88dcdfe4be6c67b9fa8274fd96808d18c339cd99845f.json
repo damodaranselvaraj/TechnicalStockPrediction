@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583608.1174161,
+  "data": [
+    {
+      "ticker": "AMWL",
+      "date": "2026-04-28",
+      "close": 6.25,
+      "volume": 11109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-04-29",
+      "close": 6.12,
+      "volume": 58142,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-04-30",
+      "close": 6.32,
+      "volume": 24082,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-01",
+      "close": 6.12,
+      "volume": 19418,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-04",
+      "close": 6.42,
+      "volume": 43174,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-05",
+      "close": 6.36,
+      "volume": 104626,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-06",
+      "close": 7.15,
+      "volume": 191275,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-07",
+      "close": 7.75,
+      "volume": 94125,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-08",
+      "close": 7.97,
+      "volume": 119591,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-11",
+      "close": 8.15,
+      "volume": 71372,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-12",
+      "close": 7.89,
+      "volume": 85281,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-13",
+      "close": 7.73,
+      "volume": 35466,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-14",
+      "close": 7.78,
+      "volume": 35809,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-15",
+      "close": 7.57,
+      "volume": 79030,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-18",
+      "close": 7.76,
+      "volume": 62604,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-19",
+      "close": 7.83,
+      "volume": 27814,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-20",
+      "close": 7.89,
+      "volume": 28315,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-21",
+      "close": 7.91,
+      "volume": 19672,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-22",
+      "close": 7.96,
+      "volume": 59668,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-26",
+      "close": 8.48,
+      "volume": 83814,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-27",
+      "close": 8.84,
+      "volume": 242290,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-28",
+      "close": 9.46,
+      "volume": 137412,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-05-29",
+      "close": 9.83,
+      "volume": 145157,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-01",
+      "close": 9.05,
+      "volume": 293593,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-02",
+      "close": 8.5,
+      "volume": 154713,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-03",
+      "close": 8.46,
+      "volume": 166123,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-04",
+      "close": 8.78,
+      "volume": 93557,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-05",
+      "close": 8.62,
+      "volume": 117692,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-08",
+      "close": 8.75,
+      "volume": 124210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-09",
+      "close": 8.5,
+      "volume": 123215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-10",
+      "close": 8.42,
+      "volume": 137691,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-11",
+      "close": 9.16,
+      "volume": 55999,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-12",
+      "close": 9.11,
+      "volume": 40680,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-15",
+      "close": 8.69,
+      "volume": 30273,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-16",
+      "close": 8.62,
+      "volume": 55722,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-17",
+      "close": 8.5,
+      "volume": 38659,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-18",
+      "close": 8.43,
+      "volume": 82899,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-22",
+      "close": 8.22,
+      "volume": 55646,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-23",
+      "close": 8.33,
+      "volume": 68754,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-24",
+      "close": 8.49,
+      "volume": 79873,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-25",
+      "close": 8.4,
+      "volume": 71187,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMWL",
+      "date": "2026-06-26",
+      "close": 9.19,
+      "volume": 154236,
+      "market_cap": null
+    }
+  ]
+}

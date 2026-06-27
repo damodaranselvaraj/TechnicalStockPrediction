@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581272.513416,
+  "data": [
+    {
+      "ticker": "AGNCO",
+      "date": "2026-04-28",
+      "close": 25.4,
+      "volume": 12869,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-04-29",
+      "close": 25.44,
+      "volume": 14353,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-04-30",
+      "close": 25.48,
+      "volume": 24224,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-01",
+      "close": 25.49,
+      "volume": 5123,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-04",
+      "close": 25.45,
+      "volume": 7232,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-05",
+      "close": 25.5,
+      "volume": 13546,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-06",
+      "close": 25.54,
+      "volume": 19648,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-07",
+      "close": 25.49,
+      "volume": 17171,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-08",
+      "close": 25.51,
+      "volume": 12472,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-11",
+      "close": 25.56,
+      "volume": 16663,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-12",
+      "close": 25.58,
+      "volume": 31215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-13",
+      "close": 25.55,
+      "volume": 8835,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-14",
+      "close": 25.56,
+      "volume": 9249,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-15",
+      "close": 25.53,
+      "volume": 11999,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-18",
+      "close": 25.52,
+      "volume": 8894,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-19",
+      "close": 25.52,
+      "volume": 16947,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-20",
+      "close": 25.57,
+      "volume": 12523,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-21",
+      "close": 25.49,
+      "volume": 6990,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-22",
+      "close": 25.57,
+      "volume": 8163,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-26",
+      "close": 25.53,
+      "volume": 27510,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-27",
+      "close": 25.52,
+      "volume": 11975,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-28",
+      "close": 25.5999,
+      "volume": 10910,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-05-29",
+      "close": 25.57,
+      "volume": 14331,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-01",
+      "close": 25.62,
+      "volume": 16710,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-02",
+      "close": 25.57,
+      "volume": 4325,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-03",
+      "close": 25.5,
+      "volume": 10364,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-04",
+      "close": 25.52,
+      "volume": 13035,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-05",
+      "close": 25.525,
+      "volume": 16258,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-08",
+      "close": 25.5,
+      "volume": 18923,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-09",
+      "close": 25.505,
+      "volume": 14068,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-10",
+      "close": 25.54,
+      "volume": 24610,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-11",
+      "close": 25.57,
+      "volume": 18078,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-12",
+      "close": 25.56,
+      "volume": 25629,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-15",
+      "close": 25.62,
+      "volume": 18062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-16",
+      "close": 25.57,
+      "volume": 11295,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-17",
+      "close": 25.58,
+      "volume": 7062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-18",
+      "close": 25.6,
+      "volume": 26532,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-22",
+      "close": 25.53,
+      "volume": 25414,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-23",
+      "close": 25.47,
+      "volume": 14465,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-24",
+      "close": 25.46,
+      "volume": 27925,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-25",
+      "close": 25.45,
+      "volume": 25088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCO",
+      "date": "2026-06-26",
+      "close": 25.42,
+      "volume": 49353,
+      "market_cap": null
+    }
+  ]
+}

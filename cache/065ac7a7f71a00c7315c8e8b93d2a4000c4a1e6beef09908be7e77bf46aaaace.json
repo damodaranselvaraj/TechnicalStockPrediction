@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579761.3633807,
+  "data": [
+    {
+      "ticker": "ABCB",
+      "date": "2026-04-28",
+      "close": 85.66,
+      "volume": 456975,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-04-29",
+      "close": 84.32,
+      "volume": 429917,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-04-30",
+      "close": 85.25,
+      "volume": 383745,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-01",
+      "close": 85.56,
+      "volume": 378179,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-04",
+      "close": 85.08,
+      "volume": 318591,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-05",
+      "close": 86.58,
+      "volume": 362442,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-06",
+      "close": 87.26,
+      "volume": 430591,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-07",
+      "close": 86.33,
+      "volume": 267105,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-08",
+      "close": 86.52,
+      "volume": 285618,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-11",
+      "close": 85.05,
+      "volume": 376414,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-12",
+      "close": 84.03,
+      "volume": 412161,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-13",
+      "close": 82.87,
+      "volume": 457774,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-14",
+      "close": 83.67,
+      "volume": 310552,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-15",
+      "close": 82.56,
+      "volume": 340133,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-18",
+      "close": 83.6,
+      "volume": 318402,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-19",
+      "close": 82.6,
+      "volume": 254257,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-20",
+      "close": 84.78,
+      "volume": 356874,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-21",
+      "close": 84.77,
+      "volume": 556040,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-22",
+      "close": 84.69,
+      "volume": 300263,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-26",
+      "close": 85.71,
+      "volume": 384549,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-27",
+      "close": 84.96,
+      "volume": 337462,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-28",
+      "close": 84.61,
+      "volume": 323168,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-05-29",
+      "close": 84.31,
+      "volume": 548260,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-01",
+      "close": 83.19,
+      "volume": 488119,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-02",
+      "close": 84.63,
+      "volume": 303365,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-03",
+      "close": 82.77,
+      "volume": 458051,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-04",
+      "close": 85.13,
+      "volume": 473651,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-05",
+      "close": 85.47,
+      "volume": 392413,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-08",
+      "close": 85.36,
+      "volume": 400607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-09",
+      "close": 86.1,
+      "volume": 451367,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-10",
+      "close": 86.56,
+      "volume": 450339,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-11",
+      "close": 86.95,
+      "volume": 419668,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-12",
+      "close": 88.95,
+      "volume": 521283,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-15",
+      "close": 87.85,
+      "volume": 622528,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-16",
+      "close": 88.47,
+      "volume": 1009598,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-17",
+      "close": 86.01,
+      "volume": 880852,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-18",
+      "close": 87.59,
+      "volume": 1381698,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-22",
+      "close": 87.36,
+      "volume": 461617,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-23",
+      "close": 88.35,
+      "volume": 673212,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-24",
+      "close": 89.32,
+      "volume": 860904,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-25",
+      "close": 90.43,
+      "volume": 558200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABCB",
+      "date": "2026-06-26",
+      "close": 91.0,
+      "volume": 1756669,
+      "market_cap": null
+    }
+  ]
+}

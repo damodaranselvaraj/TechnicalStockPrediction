@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Update Steering Files Regularly",
+  "description": "Prompts the agent to review and update steering files after completing tasks, ensuring project guidance stays current with implementation decisions and technology choices",
+  "version": "1",
+  "when": {
+    "type": "agentStop"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review the recent changes made in this session. If any technology stack decisions, project structure changes, or product functionality updates occurred, update the relevant steering files in .kiro/steering/ (tech.md, structure.md, or product.md) to reflect the current state of the project. Only update if meaningful changes were made."
+  }
+}

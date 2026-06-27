@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583606.1230006,
+  "data": [
+    {
+      "ticker": "AMTX",
+      "date": "2026-04-28",
+      "close": 2.75,
+      "volume": 1064350,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-04-29",
+      "close": 2.95,
+      "volume": 1468891,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-04-30",
+      "close": 3.15,
+      "volume": 2030308,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-01",
+      "close": 3.52,
+      "volume": 3157032,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-04",
+      "close": 3.58,
+      "volume": 1929809,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-05",
+      "close": 3.66,
+      "volume": 1831280,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-06",
+      "close": 3.24,
+      "volume": 2559972,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-07",
+      "close": 3.12,
+      "volume": 3118178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-08",
+      "close": 2.59,
+      "volume": 2563079,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-11",
+      "close": 2.32,
+      "volume": 1789563,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-12",
+      "close": 2.25,
+      "volume": 1236522,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-13",
+      "close": 2.21,
+      "volume": 1241530,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-14",
+      "close": 2.31,
+      "volume": 1185637,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-15",
+      "close": 2.29,
+      "volume": 1147371,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-18",
+      "close": 2.18,
+      "volume": 1070207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-19",
+      "close": 2.16,
+      "volume": 578410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-20",
+      "close": 2.15,
+      "volume": 1067658,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-21",
+      "close": 2.25,
+      "volume": 960192,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-22",
+      "close": 2.68,
+      "volume": 3225213,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-26",
+      "close": 2.5,
+      "volume": 1711408,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-27",
+      "close": 2.51,
+      "volume": 1170245,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-28",
+      "close": 2.63,
+      "volume": 995845,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-05-29",
+      "close": 2.55,
+      "volume": 927561,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-01",
+      "close": 2.64,
+      "volume": 1419643,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-02",
+      "close": 2.58,
+      "volume": 876803,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-03",
+      "close": 2.45,
+      "volume": 1075117,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-04",
+      "close": 2.46,
+      "volume": 635685,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-05",
+      "close": 2.25,
+      "volume": 969798,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-08",
+      "close": 2.22,
+      "volume": 841594,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-09",
+      "close": 2.09,
+      "volume": 1566998,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-10",
+      "close": 2.01,
+      "volume": 801430,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-11",
+      "close": 2.01,
+      "volume": 1091121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-12",
+      "close": 1.96,
+      "volume": 1223953,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-15",
+      "close": 1.91,
+      "volume": 750195,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-16",
+      "close": 1.94,
+      "volume": 994454,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-17",
+      "close": 1.92,
+      "volume": 882434,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-18",
+      "close": 1.96,
+      "volume": 904887,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-22",
+      "close": 1.86,
+      "volume": 842120,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-23",
+      "close": 1.8,
+      "volume": 525103,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-24",
+      "close": 1.66,
+      "volume": 1406735,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-25",
+      "close": 1.61,
+      "volume": 1166767,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTX",
+      "date": "2026-06-26",
+      "close": 1.71,
+      "volume": 8316943,
+      "market_cap": null
+    }
+  ]
+}

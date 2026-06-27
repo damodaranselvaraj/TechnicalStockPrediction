@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581631.0789309,
+  "data": [
+    {
+      "ticker": "AIMD",
+      "date": "2026-04-28",
+      "close": 1.8,
+      "volume": 10232,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-04-29",
+      "close": 1.72,
+      "volume": 23586,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-04-30",
+      "close": 1.74,
+      "volume": 27267,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-01",
+      "close": 1.72,
+      "volume": 12941,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-04",
+      "close": 1.71,
+      "volume": 12095,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-05",
+      "close": 1.73,
+      "volume": 3542,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-06",
+      "close": 1.77,
+      "volume": 10070,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-07",
+      "close": 1.745,
+      "volume": 5187,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-08",
+      "close": 1.7,
+      "volume": 5545,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-11",
+      "close": 1.74,
+      "volume": 16725,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-12",
+      "close": 1.68,
+      "volume": 16223,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-13",
+      "close": 1.71,
+      "volume": 31551,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-14",
+      "close": 1.72,
+      "volume": 45598,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-15",
+      "close": 1.7,
+      "volume": 5758,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-18",
+      "close": 1.6598,
+      "volume": 19398,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-19",
+      "close": 1.55,
+      "volume": 42185,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-20",
+      "close": 1.5,
+      "volume": 37606,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-21",
+      "close": 1.58,
+      "volume": 28194,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-22",
+      "close": 1.53,
+      "volume": 333170,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-26",
+      "close": 3.16,
+      "volume": 17183939,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-27",
+      "close": 2.56,
+      "volume": 1878396,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-28",
+      "close": 2.74,
+      "volume": 461938,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-05-29",
+      "close": 2.38,
+      "volume": 341197,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-01",
+      "close": 2.33,
+      "volume": 109156,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-02",
+      "close": 2.36,
+      "volume": 63989,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-03",
+      "close": 2.2,
+      "volume": 48822,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-04",
+      "close": 2.23,
+      "volume": 53845,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-05",
+      "close": 1.95,
+      "volume": 100900,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-08",
+      "close": 2.05,
+      "volume": 83557,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-09",
+      "close": 2.04,
+      "volume": 120490,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-10",
+      "close": 1.89,
+      "volume": 27101,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-11",
+      "close": 1.92,
+      "volume": 50516,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-12",
+      "close": 1.91,
+      "volume": 25852,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-15",
+      "close": 1.84,
+      "volume": 56958,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-16",
+      "close": 1.88,
+      "volume": 44157,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-17",
+      "close": 2.04,
+      "volume": 43357,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-18",
+      "close": 1.83,
+      "volume": 65235,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-22",
+      "close": 1.86,
+      "volume": 45732,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-23",
+      "close": 1.85,
+      "volume": 19607,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-24",
+      "close": 1.8,
+      "volume": 25864,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-25",
+      "close": 1.8,
+      "volume": 8261,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIMD",
+      "date": "2026-06-26",
+      "close": 1.73,
+      "volume": 22116,
+      "market_cap": null
+    }
+  ]
+}

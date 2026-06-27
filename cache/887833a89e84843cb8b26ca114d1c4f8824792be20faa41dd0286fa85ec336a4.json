@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580427.0229802,
+  "data": [
+    {
+      "ticker": "ADAM",
+      "date": "2026-04-28",
+      "close": 8.13,
+      "volume": 834698,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-04-29",
+      "close": 7.75,
+      "volume": 1033833,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-04-30",
+      "close": 8.98,
+      "volume": 3510828,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-01",
+      "close": 8.89,
+      "volume": 1667650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-04",
+      "close": 8.7,
+      "volume": 907541,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-05",
+      "close": 8.61,
+      "volume": 662288,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-06",
+      "close": 8.83,
+      "volume": 664279,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-07",
+      "close": 8.72,
+      "volume": 706238,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-08",
+      "close": 8.83,
+      "volume": 461523,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-11",
+      "close": 8.66,
+      "volume": 550688,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-12",
+      "close": 8.87,
+      "volume": 1780499,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-13",
+      "close": 8.94,
+      "volume": 1223396,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-14",
+      "close": 8.92,
+      "volume": 771773,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-15",
+      "close": 8.72,
+      "volume": 696990,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-18",
+      "close": 8.79,
+      "volume": 740459,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-19",
+      "close": 8.72,
+      "volume": 545300,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-20",
+      "close": 8.89,
+      "volume": 560754,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-21",
+      "close": 8.88,
+      "volume": 515184,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-22",
+      "close": 8.9,
+      "volume": 438759,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-26",
+      "close": 9.13,
+      "volume": 492065,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-27",
+      "close": 9.17,
+      "volume": 483074,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-28",
+      "close": 9.19,
+      "volume": 531367,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-05-29",
+      "close": 9.2,
+      "volume": 432795,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-01",
+      "close": 9.01,
+      "volume": 952842,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-02",
+      "close": 9.05,
+      "volume": 568067,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-03",
+      "close": 8.79,
+      "volume": 643882,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-04",
+      "close": 9.1,
+      "volume": 523060,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-05",
+      "close": 8.98,
+      "volume": 423794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-08",
+      "close": 8.91,
+      "volume": 419791,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-09",
+      "close": 9.05,
+      "volume": 542017,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-10",
+      "close": 8.99,
+      "volume": 395905,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-11",
+      "close": 9.11,
+      "volume": 752451,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-12",
+      "close": 9.31,
+      "volume": 985946,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-15",
+      "close": 9.28,
+      "volume": 962267,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-16",
+      "close": 9.36,
+      "volume": 745106,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-17",
+      "close": 9.03,
+      "volume": 1006126,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-18",
+      "close": 9.13,
+      "volume": 1927926,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-22",
+      "close": 8.94,
+      "volume": 1632336,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-23",
+      "close": 9.07,
+      "volume": 1132794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-24",
+      "close": 9.32,
+      "volume": 1079770,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-25",
+      "close": 9.33,
+      "volume": 942572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAM",
+      "date": "2026-06-26",
+      "close": 9.51,
+      "volume": 2316655,
+      "market_cap": null
+    }
+  ]
+}

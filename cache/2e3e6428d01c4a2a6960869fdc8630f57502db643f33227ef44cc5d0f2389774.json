@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581747.4409418,
+  "data": [
+    {
+      "ticker": "AIRI",
+      "date": "2026-04-28",
+      "close": 3.08,
+      "volume": 27941,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-04-29",
+      "close": 3.14,
+      "volume": 31809,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-04-30",
+      "close": 3.16,
+      "volume": 22367,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-01",
+      "close": 3.135,
+      "volume": 5395,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-04",
+      "close": 3.05,
+      "volume": 14237,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-05",
+      "close": 3.06,
+      "volume": 14760,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-06",
+      "close": 3.04,
+      "volume": 42305,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-07",
+      "close": 3.08,
+      "volume": 18896,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-08",
+      "close": 3.04,
+      "volume": 7622,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-11",
+      "close": 3.06,
+      "volume": 31606,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-12",
+      "close": 2.95,
+      "volume": 49530,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-13",
+      "close": 2.86,
+      "volume": 14883,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-14",
+      "close": 2.77,
+      "volume": 26933,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-15",
+      "close": 2.71,
+      "volume": 41367,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-18",
+      "close": 2.71,
+      "volume": 13838,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-19",
+      "close": 2.81,
+      "volume": 38964,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-20",
+      "close": 2.98,
+      "volume": 52176,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-21",
+      "close": 3.01,
+      "volume": 42240,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-22",
+      "close": 3.07,
+      "volume": 116095,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-26",
+      "close": 3.05,
+      "volume": 72275,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-27",
+      "close": 3.06,
+      "volume": 143281,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-28",
+      "close": 3.04,
+      "volume": 31221,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-05-29",
+      "close": 3.05,
+      "volume": 47195,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-01",
+      "close": 3.02,
+      "volume": 38340,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-02",
+      "close": 3.01,
+      "volume": 26207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-03",
+      "close": 3.025,
+      "volume": 24003,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-04",
+      "close": 3.02,
+      "volume": 38724,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-05",
+      "close": 3.01,
+      "volume": 34031,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-08",
+      "close": 3.025,
+      "volume": 7829,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-09",
+      "close": 3.01,
+      "volume": 14455,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-10",
+      "close": 3.04,
+      "volume": 67701,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-11",
+      "close": 3.085,
+      "volume": 47739,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-12",
+      "close": 3.02,
+      "volume": 66685,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-15",
+      "close": 3.08,
+      "volume": 68458,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-16",
+      "close": 3.07,
+      "volume": 29265,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-17",
+      "close": 3.07,
+      "volume": 30280,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-18",
+      "close": 3.01,
+      "volume": 138147,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-22",
+      "close": 3.01,
+      "volume": 8755,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-23",
+      "close": 3.02,
+      "volume": 32441,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-24",
+      "close": 3.02,
+      "volume": 10878,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-25",
+      "close": 3.02,
+      "volume": 15377,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRI",
+      "date": "2026-06-26",
+      "close": 3.08,
+      "volume": 45671,
+      "market_cap": null
+    }
+  ]
+}

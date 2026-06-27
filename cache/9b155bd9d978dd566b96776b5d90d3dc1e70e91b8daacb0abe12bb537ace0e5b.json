@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579823.0993216,
+  "data": [
+    {
+      "ticker": "ABNB",
+      "date": "2026-04-28",
+      "close": 139.04,
+      "volume": 4225585,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-04-29",
+      "close": 140.28,
+      "volume": 3486641,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-04-30",
+      "close": 140.36,
+      "volume": 2857632,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-01",
+      "close": 141.66,
+      "volume": 2528313,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-04",
+      "close": 138.86,
+      "volume": 3160350,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-05",
+      "close": 139.73,
+      "volume": 3117989,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-06",
+      "close": 139.88,
+      "volume": 4379791,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-07",
+      "close": 140.46,
+      "volume": 7248337,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-08",
+      "close": 141.49,
+      "volume": 7842947,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-11",
+      "close": 137.05,
+      "volume": 5172812,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-12",
+      "close": 135.48,
+      "volume": 4419932,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-13",
+      "close": 132.97,
+      "volume": 3440911,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-14",
+      "close": 133.67,
+      "volume": 2656233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-15",
+      "close": 132.85,
+      "volume": 2800395,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-18",
+      "close": 134.3,
+      "volume": 3739508,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-19",
+      "close": 131.16,
+      "volume": 3795679,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-20",
+      "close": 135.55,
+      "volume": 6548459,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-21",
+      "close": 134.25,
+      "volume": 4173979,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-22",
+      "close": 132.35,
+      "volume": 3097906,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-26",
+      "close": 132.68,
+      "volume": 3331674,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-27",
+      "close": 132.1,
+      "volume": 3094887,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-28",
+      "close": 134.5,
+      "volume": 3934769,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-05-29",
+      "close": 133.31,
+      "volume": 4207350,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-01",
+      "close": 137.87,
+      "volume": 4354311,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-02",
+      "close": 134.35,
+      "volume": 3499364,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-03",
+      "close": 133.59,
+      "volume": 3607553,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-04",
+      "close": 133.72,
+      "volume": 3719663,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-05",
+      "close": 133.54,
+      "volume": 4044942,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-08",
+      "close": 134.43,
+      "volume": 3278041,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-09",
+      "close": 131.35,
+      "volume": 3492442,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-10",
+      "close": 129.1,
+      "volume": 3684154,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-11",
+      "close": 130.87,
+      "volume": 3955233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-12",
+      "close": 132.28,
+      "volume": 2616274,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-15",
+      "close": 138.96,
+      "volume": 4695230,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-16",
+      "close": 141.2,
+      "volume": 3672481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-17",
+      "close": 140.54,
+      "volume": 3437959,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-18",
+      "close": 142.41,
+      "volume": 7413230,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-22",
+      "close": 139.19,
+      "volume": 4255749,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-23",
+      "close": 138.85,
+      "volume": 3428889,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-24",
+      "close": 144.4,
+      "volume": 4050600,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-25",
+      "close": 141.88,
+      "volume": 3033293,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-06-26",
+      "close": 145.56,
+      "volume": 6088978,
+      "market_cap": null
+    }
+  ]
+}

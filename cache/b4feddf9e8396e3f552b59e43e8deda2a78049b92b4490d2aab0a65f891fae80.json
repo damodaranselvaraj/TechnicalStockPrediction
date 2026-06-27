@@ -1,0 +1,285 @@
+{
+  "timestamp": 1782581869.479491,
+  "data": [
+    {
+      "ticker": "AKA",
+      "date": "2026-04-28",
+      "close": 10.59,
+      "volume": 4306,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-04-29",
+      "close": 10.63,
+      "volume": 4111,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-04-30",
+      "close": 10.84,
+      "volume": 1101,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-01",
+      "close": 10.55,
+      "volume": 1883,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-04",
+      "close": 11.276,
+      "volume": 984,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-06",
+      "close": 10.985,
+      "volume": 9218,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-08",
+      "close": 11.38,
+      "volume": 3732,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-11",
+      "close": 11.06,
+      "volume": 2926,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-12",
+      "close": 11.73,
+      "volume": 13019,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-13",
+      "close": 11.49,
+      "volume": 7543,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-14",
+      "close": 11.356,
+      "volume": 11443,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-15",
+      "close": 9.96,
+      "volume": 11725,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-18",
+      "close": 10.24,
+      "volume": 5874,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-19",
+      "close": 9.79,
+      "volume": 4178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-20",
+      "close": 9.82,
+      "volume": 6289,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-21",
+      "close": 9.9475,
+      "volume": 1400,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-22",
+      "close": 9.9,
+      "volume": 636,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-26",
+      "close": 9.31,
+      "volume": 11195,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-27",
+      "close": 9.62,
+      "volume": 2481,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-28",
+      "close": 9.74,
+      "volume": 226,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-05-29",
+      "close": 9.45,
+      "volume": 5786,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-01",
+      "close": 9.51,
+      "volume": 4591,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-02",
+      "close": 9.74,
+      "volume": 1090,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-03",
+      "close": 9.46,
+      "volume": 2390,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-04",
+      "close": 8.67,
+      "volume": 24619,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-05",
+      "close": 8.75,
+      "volume": 3507,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-08",
+      "close": 9.014,
+      "volume": 654,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-09",
+      "close": 8.73,
+      "volume": 4829,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-10",
+      "close": 8.99,
+      "volume": 5314,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-11",
+      "close": 8.96,
+      "volume": 4549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-12",
+      "close": 8.8,
+      "volume": 5777,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-15",
+      "close": 8.66,
+      "volume": 1178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-16",
+      "close": 8.73,
+      "volume": 2480,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-17",
+      "close": 8.59,
+      "volume": 1179,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-18",
+      "close": 9.1,
+      "volume": 13410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-22",
+      "close": 9.25,
+      "volume": 17658,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-23",
+      "close": 9.1,
+      "volume": 1651,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-24",
+      "close": 9.28,
+      "volume": 1475,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-25",
+      "close": 9.75,
+      "volume": 5447,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKA",
+      "date": "2026-06-26",
+      "close": 10.48,
+      "volume": 2769,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580242.3103309,
+  "data": [
+    {
+      "ticker": "ACMR",
+      "date": "2026-04-28",
+      "close": 49.53,
+      "volume": 1071544,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-04-29",
+      "close": 48.65,
+      "volume": 865107,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-04-30",
+      "close": 51.69,
+      "volume": 877839,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-01",
+      "close": 52.15,
+      "volume": 870197,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-04",
+      "close": 51.23,
+      "volume": 759861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-05",
+      "close": 52.8,
+      "volume": 1051069,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-06",
+      "close": 55.38,
+      "volume": 1471470,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-07",
+      "close": 59.2,
+      "volume": 2981158,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-08",
+      "close": 59.85,
+      "volume": 1160155,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-11",
+      "close": 64.67,
+      "volume": 2013458,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-12",
+      "close": 62.99,
+      "volume": 2205539,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-13",
+      "close": 64.75,
+      "volume": 3474905,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-14",
+      "close": 63.19,
+      "volume": 2206318,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-15",
+      "close": 63.67,
+      "volume": 2731185,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-18",
+      "close": 63.25,
+      "volume": 1209092,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-19",
+      "close": 66.45,
+      "volume": 1760927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-20",
+      "close": 71.6,
+      "volume": 1591910,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-21",
+      "close": 71.59,
+      "volume": 968211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-22",
+      "close": 73.35,
+      "volume": 1832728,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-26",
+      "close": 86.46,
+      "volume": 3615934,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-27",
+      "close": 88.64,
+      "volume": 2297847,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-28",
+      "close": 92.86,
+      "volume": 2223912,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-05-29",
+      "close": 86.56,
+      "volume": 2251620,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-01",
+      "close": 82.05,
+      "volume": 1853473,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-02",
+      "close": 91.92,
+      "volume": 1595544,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-03",
+      "close": 88.86,
+      "volume": 1621538,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-04",
+      "close": 90.205,
+      "volume": 1667343,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-05",
+      "close": 76.29,
+      "volume": 1900949,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-08",
+      "close": 80.57,
+      "volume": 1392272,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-09",
+      "close": 81.33,
+      "volume": 1658786,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-10",
+      "close": 79.96,
+      "volume": 1160962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-11",
+      "close": 91.7,
+      "volume": 1424497,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-12",
+      "close": 93.95,
+      "volume": 2246171,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-15",
+      "close": 95.21,
+      "volume": 1373095,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-16",
+      "close": 91.18,
+      "volume": 1363992,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-17",
+      "close": 96.19,
+      "volume": 2013897,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-18",
+      "close": 109.87,
+      "volume": 2986972,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-22",
+      "close": 103.17,
+      "volume": 2044623,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-23",
+      "close": 99.12,
+      "volume": 1768682,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-24",
+      "close": 101.6,
+      "volume": 1729081,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-25",
+      "close": 106.86,
+      "volume": 1752029,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACMR",
+      "date": "2026-06-26",
+      "close": 104.5,
+      "volume": 3421518,
+      "market_cap": null
+    }
+  ]
+}

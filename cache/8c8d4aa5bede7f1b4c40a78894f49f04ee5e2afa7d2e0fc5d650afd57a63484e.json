@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581384.0452764,
+  "data": [
+    {
+      "ticker": "AGX",
+      "date": "2026-04-28",
+      "close": 630.7,
+      "volume": 298318,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-04-29",
+      "close": 630.07,
+      "volume": 218985,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-04-30",
+      "close": 669.98,
+      "volume": 225037,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-01",
+      "close": 702.27,
+      "volume": 314893,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-04",
+      "close": 697.15,
+      "volume": 199880,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-05",
+      "close": 720.0,
+      "volume": 294714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-06",
+      "close": 727.54,
+      "volume": 329785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-07",
+      "close": 690.0,
+      "volume": 333239,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-08",
+      "close": 680.26,
+      "volume": 251478,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-11",
+      "close": 683.52,
+      "volume": 381328,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-12",
+      "close": 681.01,
+      "volume": 266009,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-13",
+      "close": 719.92,
+      "volume": 279895,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-14",
+      "close": 740.91,
+      "volume": 250691,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-15",
+      "close": 722.31,
+      "volume": 279497,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-18",
+      "close": 664.76,
+      "volume": 317488,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-19",
+      "close": 639.58,
+      "volume": 342439,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-20",
+      "close": 630.5,
+      "volume": 300737,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-21",
+      "close": 644.64,
+      "volume": 211007,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-22",
+      "close": 656.35,
+      "volume": 252889,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-26",
+      "close": 670.66,
+      "volume": 271864,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-27",
+      "close": 673.51,
+      "volume": 284377,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-28",
+      "close": 677.45,
+      "volume": 275521,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-05-29",
+      "close": 667.02,
+      "volume": 295149,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-01",
+      "close": 646.89,
+      "volume": 245110,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-02",
+      "close": 663.14,
+      "volume": 236041,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-03",
+      "close": 686.37,
+      "volume": 312429,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-04",
+      "close": 689.43,
+      "volume": 379367,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-05",
+      "close": 694.72,
+      "volume": 1078985,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-08",
+      "close": 619.98,
+      "volume": 694460,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-09",
+      "close": 613.93,
+      "volume": 383631,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-10",
+      "close": 588.9,
+      "volume": 306695,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-11",
+      "close": 623.66,
+      "volume": 263542,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-12",
+      "close": 641.68,
+      "volume": 314655,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-15",
+      "close": 688.87,
+      "volume": 323811,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-16",
+      "close": 690.39,
+      "volume": 382362,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-17",
+      "close": 719.52,
+      "volume": 318054,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-18",
+      "close": 738.85,
+      "volume": 523007,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-22",
+      "close": 790.0,
+      "volume": 395985,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-23",
+      "close": 736.77,
+      "volume": 438164,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-24",
+      "close": 732.24,
+      "volume": 299684,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-25",
+      "close": 753.07,
+      "volume": 236585,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGX",
+      "date": "2026-06-26",
+      "close": 765.46,
+      "volume": 807723,
+      "market_cap": null
+    }
+  ]
+}

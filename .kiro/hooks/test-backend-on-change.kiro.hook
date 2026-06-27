@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "name": "Run Backend Tests on Change",
+  "description": "Run backend tests when service or API files are modified to ensure changes don't break functionality",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "backend/services/**/*.py",
+      "backend/api/**/*.py",
+      "backend/main.py"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "cd backend && pytest tests/ -v"
+  }
+}

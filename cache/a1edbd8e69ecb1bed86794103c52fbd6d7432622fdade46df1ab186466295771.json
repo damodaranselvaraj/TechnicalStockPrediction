@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579766.1643107,
+  "data": [
+    {
+      "ticker": "ABG",
+      "date": "2026-04-28",
+      "close": 200.56,
+      "volume": 680140,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-04-29",
+      "close": 201.39,
+      "volume": 407363,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-04-30",
+      "close": 203.69,
+      "volume": 608819,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-01",
+      "close": 203.01,
+      "volume": 220730,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-04",
+      "close": 193.35,
+      "volume": 509204,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-05",
+      "close": 198.5,
+      "volume": 335373,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-06",
+      "close": 197.7,
+      "volume": 256356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-07",
+      "close": 200.45,
+      "volume": 216968,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-08",
+      "close": 200.39,
+      "volume": 176710,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-11",
+      "close": 197.49,
+      "volume": 308062,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-12",
+      "close": 193.68,
+      "volume": 235130,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-13",
+      "close": 192.85,
+      "volume": 356599,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-14",
+      "close": 193.09,
+      "volume": 481471,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-15",
+      "close": 179.17,
+      "volume": 288350,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-18",
+      "close": 176.28,
+      "volume": 277765,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-19",
+      "close": 177.5,
+      "volume": 319071,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-20",
+      "close": 182.83,
+      "volume": 216481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-21",
+      "close": 185.38,
+      "volume": 262381,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-22",
+      "close": 187.72,
+      "volume": 112418,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-26",
+      "close": 190.02,
+      "volume": 202609,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-27",
+      "close": 193.96,
+      "volume": 317409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-28",
+      "close": 194.75,
+      "volume": 199347,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-05-29",
+      "close": 187.71,
+      "volume": 309484,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-01",
+      "close": 186.62,
+      "volume": 310826,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-02",
+      "close": 189.96,
+      "volume": 166977,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-03",
+      "close": 186.92,
+      "volume": 248115,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-04",
+      "close": 190.15,
+      "volume": 152796,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-05",
+      "close": 190.98,
+      "volume": 245286,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-08",
+      "close": 193.46,
+      "volume": 222905,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-09",
+      "close": 201.04,
+      "volume": 217092,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-10",
+      "close": 198.13,
+      "volume": 211774,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-11",
+      "close": 199.48,
+      "volume": 174480,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-12",
+      "close": 199.53,
+      "volume": 207589,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-15",
+      "close": 199.55,
+      "volume": 261666,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-16",
+      "close": 199.82,
+      "volume": 188258,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-17",
+      "close": 190.13,
+      "volume": 223242,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-18",
+      "close": 197.05,
+      "volume": 530178,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-22",
+      "close": 196.2,
+      "volume": 216521,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-23",
+      "close": 199.45,
+      "volume": 196240,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-24",
+      "close": 206.33,
+      "volume": 250591,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-25",
+      "close": 203.05,
+      "volume": 176316,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABG",
+      "date": "2026-06-26",
+      "close": 205.17,
+      "volume": 614440,
+      "market_cap": null
+    }
+  ]
+}

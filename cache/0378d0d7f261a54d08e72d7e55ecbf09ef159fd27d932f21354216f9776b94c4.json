@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583303.0216064,
+  "data": [
+    {
+      "ticker": "AMG",
+      "date": "2026-04-28",
+      "close": 292.47,
+      "volume": 279513,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-04-29",
+      "close": 289.1,
+      "volume": 335452,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-04-30",
+      "close": 294.67,
+      "volume": 473820,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-01",
+      "close": 291.07,
+      "volume": 561233,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-04",
+      "close": 297.53,
+      "volume": 373113,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-05",
+      "close": 303.64,
+      "volume": 274937,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-06",
+      "close": 306.02,
+      "volume": 280465,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-07",
+      "close": 297.76,
+      "volume": 317971,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-08",
+      "close": 302.8,
+      "volume": 339904,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-11",
+      "close": 301.28,
+      "volume": 273363,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-12",
+      "close": 301.53,
+      "volume": 285744,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-13",
+      "close": 303.48,
+      "volume": 174490,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-14",
+      "close": 302.1,
+      "volume": 186617,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-15",
+      "close": 293.91,
+      "volume": 308409,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-18",
+      "close": 297.03,
+      "volume": 231803,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-19",
+      "close": 294.9,
+      "volume": 232316,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-20",
+      "close": 301.34,
+      "volume": 355410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-21",
+      "close": 302.63,
+      "volume": 338121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-22",
+      "close": 301.96,
+      "volume": 262692,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-26",
+      "close": 308.65,
+      "volume": 227898,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-27",
+      "close": 307.92,
+      "volume": 451281,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-28",
+      "close": 302.96,
+      "volume": 297086,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-05-29",
+      "close": 302.85,
+      "volume": 500377,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-01",
+      "close": 302.45,
+      "volume": 258146,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-02",
+      "close": 310.52,
+      "volume": 310253,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-03",
+      "close": 311.61,
+      "volume": 383222,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-04",
+      "close": 334.82,
+      "volume": 544299,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-05",
+      "close": 336.81,
+      "volume": 611126,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-08",
+      "close": 336.62,
+      "volume": 613067,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-09",
+      "close": 342.12,
+      "volume": 362721,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-10",
+      "close": 335.34,
+      "volume": 325778,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-11",
+      "close": 344.33,
+      "volume": 233292,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-12",
+      "close": 354.62,
+      "volume": 371459,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-15",
+      "close": 352.93,
+      "volume": 260472,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-16",
+      "close": 357.5,
+      "volume": 169662,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-17",
+      "close": 355.67,
+      "volume": 255919,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-18",
+      "close": 352.9,
+      "volume": 646670,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-22",
+      "close": 357.31,
+      "volume": 317034,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-23",
+      "close": 350.22,
+      "volume": 259610,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-24",
+      "close": 339.1,
+      "volume": 257109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-25",
+      "close": 340.08,
+      "volume": 199426,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMG",
+      "date": "2026-06-26",
+      "close": 341.98,
+      "volume": 450876,
+      "market_cap": null
+    }
+  ]
+}

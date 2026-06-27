@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582111.937926,
+  "data": [
+    {
+      "ticker": "ALHC",
+      "date": "2026-04-28",
+      "close": 21.9,
+      "volume": 4203386,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-04-29",
+      "close": 21.72,
+      "volume": 3004613,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-04-30",
+      "close": 22.54,
+      "volume": 5276476,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-01",
+      "close": 20.26,
+      "volume": 13843848,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-04",
+      "close": 19.26,
+      "volume": 6725934,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-05",
+      "close": 18.3,
+      "volume": 6636129,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-06",
+      "close": 18.14,
+      "volume": 4053308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-07",
+      "close": 18.25,
+      "volume": 2564207,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-08",
+      "close": 17.93,
+      "volume": 3870062,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-11",
+      "close": 17.16,
+      "volume": 7621544,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-12",
+      "close": 18.38,
+      "volume": 10810565,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-13",
+      "close": 18.27,
+      "volume": 31183539,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-14",
+      "close": 16.56,
+      "volume": 10254228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-15",
+      "close": 15.73,
+      "volume": 5518373,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-18",
+      "close": 16.28,
+      "volume": 3612112,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-19",
+      "close": 16.36,
+      "volume": 3766393,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-20",
+      "close": 16.66,
+      "volume": 3893736,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-21",
+      "close": 16.37,
+      "volume": 3201227,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-22",
+      "close": 16.35,
+      "volume": 2803607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-26",
+      "close": 16.03,
+      "volume": 2696109,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-27",
+      "close": 15.93,
+      "volume": 2537679,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-28",
+      "close": 15.865,
+      "volume": 4034565,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-05-29",
+      "close": 15.32,
+      "volume": 5093235,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-01",
+      "close": 13.3,
+      "volume": 12723911,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-02",
+      "close": 13.64,
+      "volume": 7608432,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-03",
+      "close": 14.25,
+      "volume": 9871741,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-04",
+      "close": 15.07,
+      "volume": 6521872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-05",
+      "close": 15.37,
+      "volume": 4302072,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-08",
+      "close": 15.35,
+      "volume": 4615026,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-09",
+      "close": 19.2,
+      "volume": 16332355,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-10",
+      "close": 20.56,
+      "volume": 13406618,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-11",
+      "close": 20.24,
+      "volume": 6586593,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-12",
+      "close": 19.75,
+      "volume": 4409034,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-15",
+      "close": 19.78,
+      "volume": 4684948,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-16",
+      "close": 20.6,
+      "volume": 7981297,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-17",
+      "close": 21.42,
+      "volume": 4048055,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-18",
+      "close": 21.86,
+      "volume": 7257260,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-22",
+      "close": 21.29,
+      "volume": 5416738,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-23",
+      "close": 21.66,
+      "volume": 2641243,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-24",
+      "close": 21.69,
+      "volume": 2831136,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-25",
+      "close": 22.71,
+      "volume": 5288337,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALHC",
+      "date": "2026-06-26",
+      "close": 23.19,
+      "volume": 6558866,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581813.454333,
+  "data": [
+    {
+      "ticker": "AIXC",
+      "date": "2026-04-28",
+      "close": 1.48,
+      "volume": 16262,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-04-29",
+      "close": 1.3992,
+      "volume": 14866,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-04-30",
+      "close": 1.46,
+      "volume": 40092,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-01",
+      "close": 1.48,
+      "volume": 37547,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-04",
+      "close": 1.41,
+      "volume": 21414,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-05",
+      "close": 1.42,
+      "volume": 56058,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-06",
+      "close": 1.44,
+      "volume": 39479,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-07",
+      "close": 1.38,
+      "volume": 25459,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-08",
+      "close": 1.37,
+      "volume": 45388,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-11",
+      "close": 1.5,
+      "volume": 89261,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-12",
+      "close": 1.305,
+      "volume": 106738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-13",
+      "close": 1.34,
+      "volume": 51181,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-14",
+      "close": 1.35,
+      "volume": 19997,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-15",
+      "close": 1.28,
+      "volume": 34546,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-18",
+      "close": 1.23,
+      "volume": 29311,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-19",
+      "close": 1.22,
+      "volume": 12921,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-20",
+      "close": 1.29,
+      "volume": 34648,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-21",
+      "close": 1.38,
+      "volume": 101214,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-22",
+      "close": 1.29,
+      "volume": 62275,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-26",
+      "close": 1.28,
+      "volume": 94203,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-27",
+      "close": 1.27,
+      "volume": 16819,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-28",
+      "close": 1.23,
+      "volume": 54038,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-05-29",
+      "close": 1.28,
+      "volume": 62613,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-01",
+      "close": 1.31,
+      "volume": 28153,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-02",
+      "close": 1.26,
+      "volume": 33980,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-03",
+      "close": 1.26,
+      "volume": 22942,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-04",
+      "close": 1.29,
+      "volume": 23005,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-05",
+      "close": 1.16,
+      "volume": 30133,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-08",
+      "close": 1.29,
+      "volume": 76319,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-09",
+      "close": 1.28,
+      "volume": 54510,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-10",
+      "close": 1.29,
+      "volume": 71873,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-11",
+      "close": 1.3,
+      "volume": 38911,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-12",
+      "close": 1.39,
+      "volume": 57869,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-15",
+      "close": 1.37,
+      "volume": 33940,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-16",
+      "close": 1.49,
+      "volume": 286489,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-17",
+      "close": 1.43,
+      "volume": 1447315,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-18",
+      "close": 1.46,
+      "volume": 519840,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-22",
+      "close": 1.36,
+      "volume": 55857,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-23",
+      "close": 1.29,
+      "volume": 31843,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-24",
+      "close": 1.19,
+      "volume": 40462,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-25",
+      "close": 1.05,
+      "volume": 102279,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIXC",
+      "date": "2026-06-26",
+      "close": 1.08,
+      "volume": 70706,
+      "market_cap": null
+    }
+  ]
+}

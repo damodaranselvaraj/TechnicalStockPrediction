@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581811.4107678,
+  "data": [
+    {
+      "ticker": "AIV",
+      "date": "2026-04-28",
+      "close": 4.26,
+      "volume": 1388798,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-04-29",
+      "close": 4.21,
+      "volume": 1087934,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-04-30",
+      "close": 4.25,
+      "volume": 1066787,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-01",
+      "close": 4.26,
+      "volume": 1477116,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-04",
+      "close": 4.25,
+      "volume": 916226,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-05",
+      "close": 4.25,
+      "volume": 1188714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-06",
+      "close": 4.24,
+      "volume": 847737,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-07",
+      "close": 4.31,
+      "volume": 2522269,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-08",
+      "close": 4.24,
+      "volume": 1476554,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-11",
+      "close": 4.32,
+      "volume": 2269270,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-12",
+      "close": 4.28,
+      "volume": 1028488,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-13",
+      "close": 4.26,
+      "volume": 1004973,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-14",
+      "close": 4.23,
+      "volume": 1109054,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-15",
+      "close": 4.19,
+      "volume": 1270599,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-18",
+      "close": 4.23,
+      "volume": 996731,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-19",
+      "close": 4.22,
+      "volume": 997608,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-20",
+      "close": 4.25,
+      "volume": 691028,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-21",
+      "close": 4.22,
+      "volume": 576979,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-22",
+      "close": 4.24,
+      "volume": 626859,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-26",
+      "close": 4.21,
+      "volume": 1101054,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-27",
+      "close": 4.23,
+      "volume": 943765,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-28",
+      "close": 4.23,
+      "volume": 755846,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-05-29",
+      "close": 4.2,
+      "volume": 1507387,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-01",
+      "close": 4.28,
+      "volume": 847115,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-02",
+      "close": 4.29,
+      "volume": 1127962,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-03",
+      "close": 4.28,
+      "volume": 989282,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-04",
+      "close": 3.06,
+      "volume": 3637031,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-05",
+      "close": 3.03,
+      "volume": 2074705,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-08",
+      "close": 2.95,
+      "volume": 1534756,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-09",
+      "close": 2.92,
+      "volume": 2273265,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-10",
+      "close": 2.89,
+      "volume": 1750901,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-11",
+      "close": 2.87,
+      "volume": 1983226,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-12",
+      "close": 2.88,
+      "volume": 758038,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-15",
+      "close": 2.87,
+      "volume": 1201943,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-16",
+      "close": 2.91,
+      "volume": 2545029,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-17",
+      "close": 2.9,
+      "volume": 3061401,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-18",
+      "close": 2.9,
+      "volume": 2420765,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-22",
+      "close": 2.9,
+      "volume": 1729639,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-23",
+      "close": 2.92,
+      "volume": 1771107,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-24",
+      "close": 2.92,
+      "volume": 1192538,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-25",
+      "close": 2.9,
+      "volume": 1766103,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIV",
+      "date": "2026-06-26",
+      "close": 2.97,
+      "volume": 2792129,
+      "market_cap": null
+    }
+  ]
+}

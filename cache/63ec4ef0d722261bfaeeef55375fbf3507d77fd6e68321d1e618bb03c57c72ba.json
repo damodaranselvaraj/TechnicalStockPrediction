@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582410.4134934,
+  "data": [
+    {
+      "ticker": "ALRS",
+      "date": "2026-04-28",
+      "close": 26.03,
+      "volume": 134573,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-04-29",
+      "close": 25.75,
+      "volume": 153861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-04-30",
+      "close": 26.94,
+      "volume": 294792,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-01",
+      "close": 26.95,
+      "volume": 205128,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-04",
+      "close": 26.59,
+      "volume": 130564,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-05",
+      "close": 27.1,
+      "volume": 188095,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-06",
+      "close": 26.99,
+      "volume": 265934,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-07",
+      "close": 26.91,
+      "volume": 250294,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-08",
+      "close": 26.86,
+      "volume": 240544,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-11",
+      "close": 27.06,
+      "volume": 192893,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-12",
+      "close": 26.94,
+      "volume": 170328,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-13",
+      "close": 26.61,
+      "volume": 118294,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-14",
+      "close": 26.78,
+      "volume": 70741,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-15",
+      "close": 26.55,
+      "volume": 143213,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-18",
+      "close": 27.06,
+      "volume": 81424,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-19",
+      "close": 27.27,
+      "volume": 137103,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-20",
+      "close": 28.11,
+      "volume": 267553,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-21",
+      "close": 28.21,
+      "volume": 228163,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-22",
+      "close": 28.05,
+      "volume": 124974,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-26",
+      "close": 28.84,
+      "volume": 140794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-27",
+      "close": 28.71,
+      "volume": 123146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-28",
+      "close": 28.9,
+      "volume": 182227,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-05-29",
+      "close": 28.58,
+      "volume": 243251,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-01",
+      "close": 28.47,
+      "volume": 130165,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-02",
+      "close": 28.92,
+      "volume": 318206,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-03",
+      "close": 28.08,
+      "volume": 180025,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-04",
+      "close": 28.71,
+      "volume": 297180,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-05",
+      "close": 28.95,
+      "volume": 199045,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-08",
+      "close": 29.1,
+      "volume": 139047,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-09",
+      "close": 29.3,
+      "volume": 126735,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-10",
+      "close": 29.68,
+      "volume": 156645,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-11",
+      "close": 29.87,
+      "volume": 141650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-12",
+      "close": 30.3,
+      "volume": 122004,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-15",
+      "close": 29.91,
+      "volume": 118526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-16",
+      "close": 30.02,
+      "volume": 137269,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-17",
+      "close": 29.67,
+      "volume": 257837,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-18",
+      "close": 29.68,
+      "volume": 447588,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-22",
+      "close": 29.76,
+      "volume": 269532,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-23",
+      "close": 30.38,
+      "volume": 311046,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-24",
+      "close": 30.61,
+      "volume": 393955,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-25",
+      "close": 30.63,
+      "volume": 267993,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALRS",
+      "date": "2026-06-26",
+      "close": 30.82,
+      "volume": 1284878,
+      "market_cap": null
+    }
+  ]
+}

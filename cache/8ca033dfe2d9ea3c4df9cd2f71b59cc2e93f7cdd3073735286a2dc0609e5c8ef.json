@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579703.1431966,
+  "data": [
+    {
+      "ticker": "AAUC",
+      "date": "2026-04-28",
+      "close": 30.13,
+      "volume": 1069430,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-04-29",
+      "close": 30.32,
+      "volume": 454499,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-04-30",
+      "close": 29.9,
+      "volume": 4524788,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-01",
+      "close": 29.14,
+      "volume": 660815,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-04",
+      "close": 28.29,
+      "volume": 976778,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-05",
+      "close": 29.46,
+      "volume": 236521,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-06",
+      "close": 29.97,
+      "volume": 365753,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-07",
+      "close": 29.16,
+      "volume": 1518956,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-08",
+      "close": 29.59,
+      "volume": 244887,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-11",
+      "close": 29.94,
+      "volume": 1206016,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-12",
+      "close": 29.87,
+      "volume": 331820,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-13",
+      "close": 29.51,
+      "volume": 263361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-14",
+      "close": 29.33,
+      "volume": 209080,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-15",
+      "close": 28.21,
+      "volume": 364202,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-18",
+      "close": 27.8,
+      "volume": 168474,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-19",
+      "close": 27.68,
+      "volume": 379615,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-20",
+      "close": 26.4,
+      "volume": 596288,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-21",
+      "close": 26.55,
+      "volume": 302055,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-22",
+      "close": 27.32,
+      "volume": 2847854,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-26",
+      "close": 27.62,
+      "volume": 794676,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-27",
+      "close": 27.19,
+      "volume": 256234,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-28",
+      "close": 27.18,
+      "volume": 208339,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-05-29",
+      "close": 26.17,
+      "volume": 1971219,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-01",
+      "close": 25.55,
+      "volume": 485390,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-02",
+      "close": 25.78,
+      "volume": 217313,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-03",
+      "close": 26.11,
+      "volume": 833747,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-04",
+      "close": 26.37,
+      "volume": 203452,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-05",
+      "close": 25.5,
+      "volume": 220789,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-08",
+      "close": 25.66,
+      "volume": 151165,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-09",
+      "close": 25.49,
+      "volume": 235180,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-10",
+      "close": 25.06,
+      "volume": 355189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-11",
+      "close": 25.15,
+      "volume": 1915749,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-12",
+      "close": 25.26,
+      "volume": 1132869,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-15",
+      "close": 26.38,
+      "volume": 301535,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-16",
+      "close": 26.93,
+      "volume": 175328,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-17",
+      "close": 25.58,
+      "volume": 460656,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-18",
+      "close": 25.64,
+      "volume": 237937,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-22",
+      "close": 25.81,
+      "volume": 194109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-23",
+      "close": 24.7,
+      "volume": 1292217,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-24",
+      "close": 23.01,
+      "volume": 274904,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-25",
+      "close": 22.85,
+      "volume": 795136,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAUC",
+      "date": "2026-06-26",
+      "close": 23.07,
+      "volume": 738714,
+      "market_cap": null
+    }
+  ]
+}

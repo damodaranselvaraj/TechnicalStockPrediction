@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580729.6120267,
+  "data": [
+    {
+      "ticker": "ADV",
+      "date": "2026-04-28",
+      "close": 36.32,
+      "volume": 72341,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-04-29",
+      "close": 33.1,
+      "volume": 108303,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-04-30",
+      "close": 34.27,
+      "volume": 75385,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-01",
+      "close": 36.96,
+      "volume": 77576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-04",
+      "close": 36.63,
+      "volume": 78619,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-05",
+      "close": 37.78,
+      "volume": 71356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-06",
+      "close": 43.56,
+      "volume": 112349,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-07",
+      "close": 44.43,
+      "volume": 103528,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-08",
+      "close": 39.78,
+      "volume": 87008,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-11",
+      "close": 35.84,
+      "volume": 62788,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-12",
+      "close": 34.93,
+      "volume": 72154,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-13",
+      "close": 34.95,
+      "volume": 59932,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-14",
+      "close": 34.06,
+      "volume": 55846,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-15",
+      "close": 34.39,
+      "volume": 88739,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-18",
+      "close": 34.69,
+      "volume": 107554,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-19",
+      "close": 34.87,
+      "volume": 170408,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-20",
+      "close": 35.89,
+      "volume": 86890,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-21",
+      "close": 40.83,
+      "volume": 196308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-22",
+      "close": 42.31,
+      "volume": 149417,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-26",
+      "close": 42.79,
+      "volume": 88152,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-27",
+      "close": 39.08,
+      "volume": 140730,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-28",
+      "close": 39.09,
+      "volume": 68576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-05-29",
+      "close": 37.42,
+      "volume": 115361,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-01",
+      "close": 37.44,
+      "volume": 80961,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-02",
+      "close": 35.94,
+      "volume": 90431,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-03",
+      "close": 36.06,
+      "volume": 67602,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-04",
+      "close": 38.26,
+      "volume": 130420,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-05",
+      "close": 38.75,
+      "volume": 145718,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-08",
+      "close": 37.28,
+      "volume": 133961,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-09",
+      "close": 37.86,
+      "volume": 97110,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-10",
+      "close": 38.53,
+      "volume": 63622,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-11",
+      "close": 39.22,
+      "volume": 114146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-12",
+      "close": 39.2,
+      "volume": 71564,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-15",
+      "close": 38.9,
+      "volume": 68341,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-16",
+      "close": 37.73,
+      "volume": 353213,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-17",
+      "close": 37.72,
+      "volume": 182546,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-18",
+      "close": 34.81,
+      "volume": 188535,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-22",
+      "close": 35.84,
+      "volume": 179044,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-23",
+      "close": 39.83,
+      "volume": 93910,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-24",
+      "close": 43.67,
+      "volume": 113335,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-25",
+      "close": 42.1,
+      "volume": 203277,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADV",
+      "date": "2026-06-26",
+      "close": 44.04,
+      "volume": 373144,
+      "market_cap": null
+    }
+  ]
+}

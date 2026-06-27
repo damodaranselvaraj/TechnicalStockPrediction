@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583053.8896031,
+  "data": [
+    {
+      "ticker": "ALTI",
+      "date": "2026-04-28",
+      "close": 3.74,
+      "volume": 172575,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-04-29",
+      "close": 3.4,
+      "volume": 262529,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-04-30",
+      "close": 3.54,
+      "volume": 171519,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-01",
+      "close": 3.6,
+      "volume": 167100,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-04",
+      "close": 3.51,
+      "volume": 161920,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-05",
+      "close": 3.61,
+      "volume": 90582,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-06",
+      "close": 3.76,
+      "volume": 151256,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-07",
+      "close": 3.82,
+      "volume": 178783,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-08",
+      "close": 3.87,
+      "volume": 104581,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-11",
+      "close": 3.57,
+      "volume": 200793,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-12",
+      "close": 3.45,
+      "volume": 150944,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-13",
+      "close": 3.26,
+      "volume": 162246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-14",
+      "close": 3.49,
+      "volume": 146001,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-15",
+      "close": 3.48,
+      "volume": 99486,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-18",
+      "close": 3.7,
+      "volume": 207984,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-19",
+      "close": 3.72,
+      "volume": 120356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-20",
+      "close": 3.77,
+      "volume": 171825,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-21",
+      "close": 3.46,
+      "volume": 189507,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-22",
+      "close": 3.3,
+      "volume": 449517,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-26",
+      "close": 3.13,
+      "volume": 531412,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-27",
+      "close": 3.45,
+      "volume": 423803,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-28",
+      "close": 3.33,
+      "volume": 320635,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-05-29",
+      "close": 3.3,
+      "volume": 89279,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-01",
+      "close": 3.23,
+      "volume": 104115,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-02",
+      "close": 3.2,
+      "volume": 109737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-03",
+      "close": 3.09,
+      "volume": 219996,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-04",
+      "close": 3.04,
+      "volume": 116327,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-05",
+      "close": 2.98,
+      "volume": 128907,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-08",
+      "close": 2.91,
+      "volume": 113547,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-09",
+      "close": 2.81,
+      "volume": 416332,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-10",
+      "close": 2.81,
+      "volume": 173492,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-11",
+      "close": 2.94,
+      "volume": 241126,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-12",
+      "close": 3.06,
+      "volume": 239799,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-15",
+      "close": 2.88,
+      "volume": 202977,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-16",
+      "close": 2.91,
+      "volume": 342228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-17",
+      "close": 3.0,
+      "volume": 179626,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-18",
+      "close": 2.89,
+      "volume": 223070,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-22",
+      "close": 2.95,
+      "volume": 298684,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-23",
+      "close": 3.09,
+      "volume": 242714,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-24",
+      "close": 3.18,
+      "volume": 132075,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-25",
+      "close": 3.245,
+      "volume": 232146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTI",
+      "date": "2026-06-26",
+      "close": 3.55,
+      "volume": 1604865,
+      "market_cap": null
+    }
+  ]
+}

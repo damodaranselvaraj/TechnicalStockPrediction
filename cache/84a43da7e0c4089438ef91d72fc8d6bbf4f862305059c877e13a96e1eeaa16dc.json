@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580609.4496765,
+  "data": [
+    {
+      "ticker": "ADMA",
+      "date": "2026-04-28",
+      "close": 10.9,
+      "volume": 3744046,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-04-29",
+      "close": 10.6,
+      "volume": 4258864,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-04-30",
+      "close": 10.25,
+      "volume": 7315715,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-01",
+      "close": 10.52,
+      "volume": 4128686,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-04",
+      "close": 10.31,
+      "volume": 7875481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-05",
+      "close": 10.25,
+      "volume": 6503833,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-06",
+      "close": 10.08,
+      "volume": 12973207,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-07",
+      "close": 8.47,
+      "volume": 29724011,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-08",
+      "close": 8.17,
+      "volume": 10208409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-11",
+      "close": 7.88,
+      "volume": 8592927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-12",
+      "close": 8.41,
+      "volume": 8219549,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-13",
+      "close": 8.5,
+      "volume": 4267650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-14",
+      "close": 8.5,
+      "volume": 3317737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-15",
+      "close": 8.27,
+      "volume": 3718907,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-18",
+      "close": 8.38,
+      "volume": 3351887,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-19",
+      "close": 8.63,
+      "volume": 3076137,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-20",
+      "close": 8.56,
+      "volume": 4541971,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-21",
+      "close": 8.46,
+      "volume": 3345318,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-22",
+      "close": 8.24,
+      "volume": 2973308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-26",
+      "close": 8.15,
+      "volume": 3357677,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-27",
+      "close": 7.92,
+      "volume": 3550279,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-28",
+      "close": 7.93,
+      "volume": 2766372,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-05-29",
+      "close": 7.98,
+      "volume": 3100170,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-01",
+      "close": 7.9,
+      "volume": 3548862,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-02",
+      "close": 7.6,
+      "volume": 3279838,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-03",
+      "close": 7.76,
+      "volume": 2920808,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-04",
+      "close": 7.98,
+      "volume": 2203228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-05",
+      "close": 7.97,
+      "volume": 2496150,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-08",
+      "close": 8.06,
+      "volume": 2717498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-09",
+      "close": 8.12,
+      "volume": 3116341,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-10",
+      "close": 8.48,
+      "volume": 4177095,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-11",
+      "close": 8.32,
+      "volume": 4474636,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-12",
+      "close": 8.21,
+      "volume": 3024295,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-15",
+      "close": 8.5,
+      "volume": 4513133,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-16",
+      "close": 8.58,
+      "volume": 3402360,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-17",
+      "close": 8.42,
+      "volume": 3223363,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-18",
+      "close": 8.31,
+      "volume": 8921995,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-22",
+      "close": 8.57,
+      "volume": 3704518,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-23",
+      "close": 8.69,
+      "volume": 2993599,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-24",
+      "close": 8.7,
+      "volume": 3190613,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-25",
+      "close": 8.72,
+      "volume": 3584436,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADMA",
+      "date": "2026-06-26",
+      "close": 8.75,
+      "volume": 5934467,
+      "market_cap": null
+    }
+  ]
+}

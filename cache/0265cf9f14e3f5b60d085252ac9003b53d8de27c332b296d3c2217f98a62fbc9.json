@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579824.5313663,
+  "data": [
+    {
+      "ticker": "ABOS",
+      "date": "2026-04-28",
+      "close": 2.46,
+      "volume": 266716,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-04-29",
+      "close": 2.34,
+      "volume": 279496,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-04-30",
+      "close": 2.39,
+      "volume": 236335,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-01",
+      "close": 2.38,
+      "volume": 174786,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-04",
+      "close": 2.48,
+      "volume": 311348,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-05",
+      "close": 2.52,
+      "volume": 271737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-06",
+      "close": 2.57,
+      "volume": 264256,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-07",
+      "close": 2.47,
+      "volume": 328304,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-08",
+      "close": 2.56,
+      "volume": 163270,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-11",
+      "close": 2.57,
+      "volume": 430573,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-12",
+      "close": 2.48,
+      "volume": 250211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-13",
+      "close": 2.49,
+      "volume": 178329,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-14",
+      "close": 2.39,
+      "volume": 262835,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-15",
+      "close": 2.28,
+      "volume": 390233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-18",
+      "close": 2.18,
+      "volume": 494265,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-19",
+      "close": 2.17,
+      "volume": 439974,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-20",
+      "close": 2.35,
+      "volume": 343061,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-21",
+      "close": 2.49,
+      "volume": 412869,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-22",
+      "close": 2.51,
+      "volume": 396451,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-26",
+      "close": 2.42,
+      "volume": 306350,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-27",
+      "close": 2.54,
+      "volume": 286967,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-28",
+      "close": 2.54,
+      "volume": 266394,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-05-29",
+      "close": 2.6,
+      "volume": 189692,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-01",
+      "close": 2.51,
+      "volume": 427145,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-02",
+      "close": 2.37,
+      "volume": 265877,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-03",
+      "close": 2.29,
+      "volume": 300054,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-04",
+      "close": 2.29,
+      "volume": 334590,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-05",
+      "close": 2.15,
+      "volume": 319605,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-08",
+      "close": 2.17,
+      "volume": 215843,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-09",
+      "close": 2.19,
+      "volume": 316387,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-10",
+      "close": 2.24,
+      "volume": 445520,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-11",
+      "close": 2.37,
+      "volume": 255073,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-12",
+      "close": 2.37,
+      "volume": 414942,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-15",
+      "close": 2.34,
+      "volume": 280696,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-16",
+      "close": 2.29,
+      "volume": 413580,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-17",
+      "close": 2.25,
+      "volume": 947529,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-18",
+      "close": 2.26,
+      "volume": 696851,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-22",
+      "close": 2.4,
+      "volume": 575943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-23",
+      "close": 2.41,
+      "volume": 348568,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-24",
+      "close": 2.31,
+      "volume": 361275,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-25",
+      "close": 2.21,
+      "volume": 377719,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABOS",
+      "date": "2026-06-26",
+      "close": 2.36,
+      "volume": 5571117,
+      "market_cap": null
+    }
+  ]
+}

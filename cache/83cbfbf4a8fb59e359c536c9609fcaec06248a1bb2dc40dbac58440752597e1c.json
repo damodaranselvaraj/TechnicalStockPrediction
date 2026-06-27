@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583828.0018144,
+  "data": [
+    {
+      "ticker": "ANIP",
+      "date": "2026-04-28",
+      "close": 78.5,
+      "volume": 221466,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-04-29",
+      "close": 77.97,
+      "volume": 258120,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-04-30",
+      "close": 79.45,
+      "volume": 222743,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-01",
+      "close": 80.39,
+      "volume": 266347,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-04",
+      "close": 82.32,
+      "volume": 332019,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-05",
+      "close": 84.63,
+      "volume": 340720,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-06",
+      "close": 84.06,
+      "volume": 269256,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-07",
+      "close": 83.91,
+      "volume": 400485,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-08",
+      "close": 81.86,
+      "volume": 1307703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-11",
+      "close": 78.71,
+      "volume": 895758,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-12",
+      "close": 79.5,
+      "volume": 561891,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-13",
+      "close": 80.88,
+      "volume": 308836,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-14",
+      "close": 79.58,
+      "volume": 223753,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-15",
+      "close": 78.01,
+      "volume": 324962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-18",
+      "close": 79.34,
+      "volume": 169200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-19",
+      "close": 80.32,
+      "volume": 257476,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-20",
+      "close": 82.0,
+      "volume": 345617,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-21",
+      "close": 82.77,
+      "volume": 324135,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-22",
+      "close": 82.72,
+      "volume": 562394,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-26",
+      "close": 81.41,
+      "volume": 456072,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-27",
+      "close": 81.76,
+      "volume": 335256,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-28",
+      "close": 81.11,
+      "volume": 174112,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-05-29",
+      "close": 78.51,
+      "volume": 429965,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-01",
+      "close": 76.71,
+      "volume": 427928,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-02",
+      "close": 74.65,
+      "volume": 264572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-03",
+      "close": 75.23,
+      "volume": 257452,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-04",
+      "close": 79.2,
+      "volume": 548944,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-05",
+      "close": 81.11,
+      "volume": 338183,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-08",
+      "close": 80.13,
+      "volume": 251833,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-09",
+      "close": 81.2,
+      "volume": 271950,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-10",
+      "close": 81.85,
+      "volume": 268477,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-11",
+      "close": 81.65,
+      "volume": 167709,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-12",
+      "close": 81.68,
+      "volume": 179751,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-15",
+      "close": 82.29,
+      "volume": 293873,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-16",
+      "close": 83.0,
+      "volume": 308408,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-17",
+      "close": 80.52,
+      "volume": 301556,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-18",
+      "close": 79.49,
+      "volume": 351456,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-22",
+      "close": 80.58,
+      "volume": 477459,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-23",
+      "close": 82.94,
+      "volume": 378058,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-24",
+      "close": 82.72,
+      "volume": 285122,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-25",
+      "close": 83.28,
+      "volume": 264595,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIP",
+      "date": "2026-06-26",
+      "close": 84.5,
+      "volume": 780606,
+      "market_cap": null
+    }
+  ]
+}

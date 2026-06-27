@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582294.2313206,
+  "data": [
+    {
+      "ticker": "ALNT",
+      "date": "2026-04-28",
+      "close": 74.33,
+      "volume": 115965,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-04-29",
+      "close": 73.92,
+      "volume": 122319,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-04-30",
+      "close": 76.18,
+      "volume": 124727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-01",
+      "close": 76.28,
+      "volume": 129962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-04",
+      "close": 75.65,
+      "volume": 107053,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-05",
+      "close": 78.0,
+      "volume": 279025,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-06",
+      "close": 77.52,
+      "volume": 187028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-07",
+      "close": 65.8,
+      "volume": 649536,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-08",
+      "close": 66.69,
+      "volume": 305672,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-11",
+      "close": 65.48,
+      "volume": 344514,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-12",
+      "close": 62.97,
+      "volume": 275354,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-13",
+      "close": 62.51,
+      "volume": 339721,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-14",
+      "close": 63.53,
+      "volume": 342730,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-15",
+      "close": 61.33,
+      "volume": 326154,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-18",
+      "close": 60.93,
+      "volume": 156294,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-19",
+      "close": 61.0,
+      "volume": 201567,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-20",
+      "close": 63.35,
+      "volume": 195467,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-21",
+      "close": 62.84,
+      "volume": 180420,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-22",
+      "close": 63.37,
+      "volume": 124439,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-26",
+      "close": 71.32,
+      "volume": 259482,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-27",
+      "close": 75.47,
+      "volume": 235514,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-28",
+      "close": 74.59,
+      "volume": 179123,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-05-29",
+      "close": 79.16,
+      "volume": 462698,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-01",
+      "close": 83.08,
+      "volume": 450967,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-02",
+      "close": 85.42,
+      "volume": 295889,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-03",
+      "close": 86.79,
+      "volume": 327079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-04",
+      "close": 89.8,
+      "volume": 384888,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-05",
+      "close": 84.86,
+      "volume": 295751,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-08",
+      "close": 87.18,
+      "volume": 183727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-09",
+      "close": 86.92,
+      "volume": 225169,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-10",
+      "close": 85.76,
+      "volume": 246492,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-11",
+      "close": 91.23,
+      "volume": 213930,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-12",
+      "close": 91.37,
+      "volume": 180841,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-15",
+      "close": 95.09,
+      "volume": 281491,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-16",
+      "close": 95.73,
+      "volume": 436470,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-17",
+      "close": 93.69,
+      "volume": 308601,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-18",
+      "close": 95.85,
+      "volume": 302862,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-22",
+      "close": 98.78,
+      "volume": 205584,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-23",
+      "close": 96.03,
+      "volume": 282647,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-24",
+      "close": 97.97,
+      "volume": 313324,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-25",
+      "close": 102.26,
+      "volume": 325148,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNT",
+      "date": "2026-06-26",
+      "close": 97.63,
+      "volume": 849452,
+      "market_cap": null
+    }
+  ]
+}

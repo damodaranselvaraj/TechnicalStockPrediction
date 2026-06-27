@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582049.8501492,
+  "data": [
+    {
+      "ticker": "ALG",
+      "date": "2026-04-28",
+      "close": 168.77,
+      "volume": 122936,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-04-29",
+      "close": 168.37,
+      "volume": 205016,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-04-30",
+      "close": 173.44,
+      "volume": 191330,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-01",
+      "close": 171.35,
+      "volume": 148462,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-04",
+      "close": 167.39,
+      "volume": 132978,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-05",
+      "close": 166.97,
+      "volume": 617479,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-06",
+      "close": 170.85,
+      "volume": 367534,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-07",
+      "close": 166.2,
+      "volume": 253414,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-08",
+      "close": 163.76,
+      "volume": 161259,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-11",
+      "close": 154.8,
+      "volume": 356540,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-12",
+      "close": 151.63,
+      "volume": 238040,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-13",
+      "close": 151.63,
+      "volume": 240843,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-14",
+      "close": 151.98,
+      "volume": 144185,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-15",
+      "close": 147.27,
+      "volume": 159188,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-18",
+      "close": 151.22,
+      "volume": 230775,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-19",
+      "close": 149.96,
+      "volume": 215565,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-20",
+      "close": 152.16,
+      "volume": 199306,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-21",
+      "close": 149.83,
+      "volume": 235686,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-22",
+      "close": 150.02,
+      "volume": 137066,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-26",
+      "close": 152.58,
+      "volume": 111400,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-27",
+      "close": 153.84,
+      "volume": 169137,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-28",
+      "close": 152.48,
+      "volume": 219433,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-05-29",
+      "close": 150.71,
+      "volume": 147976,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-01",
+      "close": 149.86,
+      "volume": 194132,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-02",
+      "close": 152.76,
+      "volume": 122171,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-03",
+      "close": 150.12,
+      "volume": 153569,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-04",
+      "close": 151.68,
+      "volume": 181786,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-05",
+      "close": 149.37,
+      "volume": 134382,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-08",
+      "close": 150.67,
+      "volume": 159639,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-09",
+      "close": 152.96,
+      "volume": 137471,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-10",
+      "close": 150.86,
+      "volume": 144375,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-11",
+      "close": 154.41,
+      "volume": 143566,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-12",
+      "close": 153.74,
+      "volume": 91498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-15",
+      "close": 152.06,
+      "volume": 151687,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-16",
+      "close": 153.43,
+      "volume": 222887,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-17",
+      "close": 156.17,
+      "volume": 231545,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-18",
+      "close": 161.35,
+      "volume": 445957,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-22",
+      "close": 161.05,
+      "volume": 181621,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-23",
+      "close": 159.08,
+      "volume": 154198,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-24",
+      "close": 163.52,
+      "volume": 158963,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-25",
+      "close": 168.04,
+      "volume": 96154,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALG",
+      "date": "2026-06-26",
+      "close": 168.8,
+      "volume": 518008,
+      "market_cap": null
+    }
+  ]
+}

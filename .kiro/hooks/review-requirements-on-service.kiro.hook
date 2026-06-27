@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Review Requirements for Services",
+  "description": "Remind to review requirements document when starting work on core backend services",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": [
+      "backend/services/**/*.py"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A new service file is being created. Please review the requirements document at .kiro/specs/bullish-stock-scanner-mvp/requirements.md to ensure the implementation aligns with the specified acceptance criteria."
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581268.5782354,
+  "data": [
+    {
+      "ticker": "AGNC",
+      "date": "2026-04-28",
+      "close": 11.08,
+      "volume": 14814244,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-04-29",
+      "close": 10.97,
+      "volume": 24146698,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-04-30",
+      "close": 11.02,
+      "volume": 16337663,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-01",
+      "close": 10.94,
+      "volume": 11440343,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-04",
+      "close": 10.65,
+      "volume": 18180224,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-05",
+      "close": 10.72,
+      "volume": 10378691,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-06",
+      "close": 10.79,
+      "volume": 14166934,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-07",
+      "close": 10.72,
+      "volume": 11235910,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-08",
+      "close": 10.86,
+      "volume": 13189740,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-11",
+      "close": 10.8,
+      "volume": 11415546,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-12",
+      "close": 10.74,
+      "volume": 12384934,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-13",
+      "close": 10.63,
+      "volume": 13871733,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-14",
+      "close": 10.55,
+      "volume": 11879958,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-15",
+      "close": 10.34,
+      "volume": 18604300,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-18",
+      "close": 10.3,
+      "volume": 16824066,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-19",
+      "close": 10.13,
+      "volume": 16400503,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-20",
+      "close": 10.25,
+      "volume": 21655998,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-21",
+      "close": 10.26,
+      "volume": 15518081,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-22",
+      "close": 10.21,
+      "volume": 11690368,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-26",
+      "close": 10.43,
+      "volume": 15649175,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-27",
+      "close": 10.51,
+      "volume": 14273725,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-28",
+      "close": 10.55,
+      "volume": 16530220,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-05-29",
+      "close": 10.41,
+      "volume": 14947758,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-01",
+      "close": 10.23,
+      "volume": 14763799,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-02",
+      "close": 10.2,
+      "volume": 11744160,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-03",
+      "close": 10.17,
+      "volume": 10501423,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-04",
+      "close": 10.29,
+      "volume": 15649289,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-05",
+      "close": 10.17,
+      "volume": 10912667,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-08",
+      "close": 10.11,
+      "volume": 14370005,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-09",
+      "close": 10.31,
+      "volume": 12636035,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-10",
+      "close": 10.18,
+      "volume": 17007306,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-11",
+      "close": 10.3,
+      "volume": 13632521,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-12",
+      "close": 10.31,
+      "volume": 12412785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-15",
+      "close": 10.46,
+      "volume": 13246909,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-16",
+      "close": 10.56,
+      "volume": 11449121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-17",
+      "close": 10.3,
+      "volume": 16399658,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-18",
+      "close": 10.38,
+      "volume": 19081019,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-22",
+      "close": 10.38,
+      "volume": 11867210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-23",
+      "close": 10.44,
+      "volume": 12446833,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-24",
+      "close": 10.49,
+      "volume": 11262221,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-25",
+      "close": 10.62,
+      "volume": 12990308,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNC",
+      "date": "2026-06-26",
+      "close": 10.9,
+      "volume": 33687431,
+      "market_cap": null
+    }
+  ]
+}

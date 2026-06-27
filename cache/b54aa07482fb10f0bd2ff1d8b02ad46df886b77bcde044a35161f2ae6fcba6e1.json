@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583054.7886732,
+  "data": [
+    {
+      "ticker": "ALTO",
+      "date": "2026-04-28",
+      "close": 5.28,
+      "volume": 1329835,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-04-29",
+      "close": 5.31,
+      "volume": 1287954,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-04-30",
+      "close": 5.52,
+      "volume": 1700649,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-01",
+      "close": 5.43,
+      "volume": 1643526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-04",
+      "close": 5.47,
+      "volume": 1700590,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-05",
+      "close": 5.99,
+      "volume": 2730815,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-06",
+      "close": 5.56,
+      "volume": 3241765,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-07",
+      "close": 4.54,
+      "volume": 4927910,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-08",
+      "close": 4.46,
+      "volume": 2553852,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-11",
+      "close": 4.9,
+      "volume": 2996019,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-12",
+      "close": 4.62,
+      "volume": 3654054,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-13",
+      "close": 4.59,
+      "volume": 2415091,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-14",
+      "close": 4.66,
+      "volume": 1490576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-15",
+      "close": 4.67,
+      "volume": 1146595,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-18",
+      "close": 4.7,
+      "volume": 1419116,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-19",
+      "close": 4.72,
+      "volume": 1532819,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-20",
+      "close": 4.67,
+      "volume": 1198752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-21",
+      "close": 4.56,
+      "volume": 1317281,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-22",
+      "close": 4.7,
+      "volume": 1354356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-26",
+      "close": 5.22,
+      "volume": 5580921,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-27",
+      "close": 5.3,
+      "volume": 3139387,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-28",
+      "close": 5.21,
+      "volume": 1462070,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-05-29",
+      "close": 5.45,
+      "volume": 3105932,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-01",
+      "close": 5.71,
+      "volume": 3810415,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-02",
+      "close": 5.67,
+      "volume": 2497516,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-03",
+      "close": 5.53,
+      "volume": 1933709,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-04",
+      "close": 5.52,
+      "volume": 2006310,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-05",
+      "close": 5.43,
+      "volume": 2086392,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-08",
+      "close": 5.63,
+      "volume": 2757800,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-09",
+      "close": 5.26,
+      "volume": 2543739,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-10",
+      "close": 5.66,
+      "volume": 3231342,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-11",
+      "close": 5.65,
+      "volume": 1780891,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-12",
+      "close": 5.7,
+      "volume": 1626662,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-15",
+      "close": 5.54,
+      "volume": 3005108,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-16",
+      "close": 4.84,
+      "volume": 3802220,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-17",
+      "close": 4.95,
+      "volume": 2264631,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-18",
+      "close": 5.02,
+      "volume": 2641839,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-22",
+      "close": 5.22,
+      "volume": 1850728,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-23",
+      "close": 5.11,
+      "volume": 1410637,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-24",
+      "close": 5.05,
+      "volume": 2521577,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-25",
+      "close": 4.98,
+      "volume": 1479607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTO",
+      "date": "2026-06-26",
+      "close": 5.19,
+      "volume": 11444787,
+      "market_cap": null
+    }
+  ]
+}

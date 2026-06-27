@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582165.3518171,
+  "data": [
+    {
+      "ticker": "ALIT",
+      "date": "2026-04-28",
+      "close": 0.7332,
+      "volume": 15138292,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-04-29",
+      "close": 0.7501,
+      "volume": 14434644,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-04-30",
+      "close": 0.8274,
+      "volume": 21585268,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-01",
+      "close": 0.7819,
+      "volume": 16851916,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-04",
+      "close": 0.81,
+      "volume": 20547657,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-05",
+      "close": 0.872,
+      "volume": 27668734,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-06",
+      "close": 0.936,
+      "volume": 35227924,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-07",
+      "close": 0.8703,
+      "volume": 22628981,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-08",
+      "close": 0.9354,
+      "volume": 26018015,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-11",
+      "close": 0.8281,
+      "volume": 46024635,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-12",
+      "close": 0.7261,
+      "volume": 40475718,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-13",
+      "close": 0.7915,
+      "volume": 28642138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-14",
+      "close": 0.8,
+      "volume": 30124752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-15",
+      "close": 0.7862,
+      "volume": 10266816,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-18",
+      "close": 0.8022,
+      "volume": 18484009,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-19",
+      "close": 0.8465,
+      "volume": 15214618,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-20",
+      "close": 0.8005,
+      "volume": 21006188,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-21",
+      "close": 0.8082,
+      "volume": 24234418,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-22",
+      "close": 0.818,
+      "volume": 12017840,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-26",
+      "close": 0.8857,
+      "volume": 27230764,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-27",
+      "close": 0.8703,
+      "volume": 26767813,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-28",
+      "close": 0.9452,
+      "volume": 21720517,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-05-29",
+      "close": 0.9423,
+      "volume": 36548727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-01",
+      "close": 0.9486,
+      "volume": 22867651,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-02",
+      "close": 0.8264,
+      "volume": 29566427,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-03",
+      "close": 0.7242,
+      "volume": 40018520,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-04",
+      "close": 0.7413,
+      "volume": 30319474,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-05",
+      "close": 0.726,
+      "volume": 27521656,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-08",
+      "close": 0.7346,
+      "volume": 26886996,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-09",
+      "close": 0.6966,
+      "volume": 32372856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-10",
+      "close": 0.6542,
+      "volume": 24325164,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-11",
+      "close": 0.6839,
+      "volume": 26424427,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-12",
+      "close": 0.7639,
+      "volume": 30847135,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-15",
+      "close": 0.6619,
+      "volume": 35198137,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-16",
+      "close": 0.6165,
+      "volume": 47136106,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-17",
+      "close": 0.5954,
+      "volume": 35102354,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-18",
+      "close": 0.5692,
+      "volume": 38811124,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-22",
+      "close": 0.5502,
+      "volume": 30240837,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-23",
+      "close": 0.5237,
+      "volume": 34322921,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-24",
+      "close": 0.5728,
+      "volume": 39939488,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-25",
+      "close": 0.5643,
+      "volume": 31403137,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIT",
+      "date": "2026-06-26",
+      "close": 0.5773,
+      "volume": 83281261,
+      "market_cap": null
+    }
+  ]
+}

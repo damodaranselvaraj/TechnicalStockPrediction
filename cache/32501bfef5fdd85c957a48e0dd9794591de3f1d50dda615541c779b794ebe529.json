@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581032.1762664,
+  "data": [
+    {
+      "ticker": "AFG",
+      "date": "2026-04-28",
+      "close": 131.37,
+      "volume": 403581,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-04-29",
+      "close": 129.42,
+      "volume": 536533,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-04-30",
+      "close": 133.27,
+      "volume": 933677,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-01",
+      "close": 131.64,
+      "volume": 589664,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-04",
+      "close": 131.4,
+      "volume": 385654,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-05",
+      "close": 131.63,
+      "volume": 608563,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-06",
+      "close": 132.25,
+      "volume": 538953,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-07",
+      "close": 131.7,
+      "volume": 551593,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-08",
+      "close": 131.32,
+      "volume": 383935,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-11",
+      "close": 131.97,
+      "volume": 362705,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-12",
+      "close": 133.51,
+      "volume": 377993,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-13",
+      "close": 132.37,
+      "volume": 458598,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-14",
+      "close": 132.61,
+      "volume": 315352,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-15",
+      "close": 134.3,
+      "volume": 306968,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-18",
+      "close": 136.88,
+      "volume": 421965,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-19",
+      "close": 136.31,
+      "volume": 520028,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-20",
+      "close": 136.94,
+      "volume": 270531,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-21",
+      "close": 137.24,
+      "volume": 312383,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-22",
+      "close": 136.69,
+      "volume": 227400,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-26",
+      "close": 135.73,
+      "volume": 349843,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-27",
+      "close": 133.58,
+      "volume": 249811,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-28",
+      "close": 132.0,
+      "volume": 367427,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-05-29",
+      "close": 129.8,
+      "volume": 770313,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-01",
+      "close": 128.27,
+      "volume": 498855,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-02",
+      "close": 128.78,
+      "volume": 630732,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-03",
+      "close": 128.87,
+      "volume": 496499,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-04",
+      "close": 128.56,
+      "volume": 389316,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-05",
+      "close": 132.46,
+      "volume": 446871,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-08",
+      "close": 131.07,
+      "volume": 471389,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-09",
+      "close": 131.28,
+      "volume": 488525,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-10",
+      "close": 132.42,
+      "volume": 558162,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-11",
+      "close": 132.4,
+      "volume": 605694,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-12",
+      "close": 134.1,
+      "volume": 492718,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-15",
+      "close": 133.8,
+      "volume": 746208,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-16",
+      "close": 134.64,
+      "volume": 859558,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-17",
+      "close": 133.35,
+      "volume": 723174,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-18",
+      "close": 132.9,
+      "volume": 1319014,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-22",
+      "close": 134.32,
+      "volume": 590714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-23",
+      "close": 137.08,
+      "volume": 693005,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-24",
+      "close": 138.23,
+      "volume": 383577,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-25",
+      "close": 135.89,
+      "volume": 308596,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFG",
+      "date": "2026-06-26",
+      "close": 139.18,
+      "volume": 719002,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583366.8775425,
+  "data": [
+    {
+      "ticker": "AMOD",
+      "date": "2026-04-28",
+      "close": 9.88,
+      "volume": 34616,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-04-29",
+      "close": 8.792,
+      "volume": 23121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-04-30",
+      "close": 9.284,
+      "volume": 24045,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-01",
+      "close": 9.588,
+      "volume": 18692,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-04",
+      "close": 9.232,
+      "volume": 15007,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-05",
+      "close": 9.228,
+      "volume": 1015785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-06",
+      "close": 8.82,
+      "volume": 46681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-07",
+      "close": 9.2,
+      "volume": 47665,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-08",
+      "close": 9.264,
+      "volume": 16196,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-11",
+      "close": 9.36,
+      "volume": 9082,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-12",
+      "close": 8.768,
+      "volume": 15852,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-13",
+      "close": 8.68,
+      "volume": 9837,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-14",
+      "close": 8.96,
+      "volume": 57178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-15",
+      "close": 8.6,
+      "volume": 22743,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-18",
+      "close": 8.76,
+      "volume": 16035,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-19",
+      "close": 8.64,
+      "volume": 9084,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-20",
+      "close": 8.2,
+      "volume": 34094,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-21",
+      "close": 8.16,
+      "volume": 17498,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-22",
+      "close": 8.0,
+      "volume": 13972,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-26",
+      "close": 8.4,
+      "volume": 18319,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-27",
+      "close": 8.34,
+      "volume": 19243,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-28",
+      "close": 9.2,
+      "volume": 49613,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-05-29",
+      "close": 9.176,
+      "volume": 18326,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-01",
+      "close": 9.232,
+      "volume": 25068,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-02",
+      "close": 9.016,
+      "volume": 6630,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-03",
+      "close": 8.564,
+      "volume": 5575,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-04",
+      "close": 8.904,
+      "volume": 6309,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-05",
+      "close": 8.48,
+      "volume": 10302,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-08",
+      "close": 6.62,
+      "volume": 23590,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-09",
+      "close": 6.896,
+      "volume": 16714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-10",
+      "close": 6.984,
+      "volume": 6688,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-11",
+      "close": 6.044,
+      "volume": 25190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-12",
+      "close": 5.328,
+      "volume": 13274,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-15",
+      "close": 5.72,
+      "volume": 387471,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-16",
+      "close": 5.12,
+      "volume": 119036,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-17",
+      "close": 4.33,
+      "volume": 100947,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-18",
+      "close": 4.01,
+      "volume": 92048,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-22",
+      "close": 3.96,
+      "volume": 33709,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-23",
+      "close": 3.84,
+      "volume": 24065,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-24",
+      "close": 4.17,
+      "volume": 79681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-25",
+      "close": 4.0,
+      "volume": 44473,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMOD",
+      "date": "2026-06-26",
+      "close": 4.11,
+      "volume": 26904,
+      "market_cap": null
+    }
+  ]
+}

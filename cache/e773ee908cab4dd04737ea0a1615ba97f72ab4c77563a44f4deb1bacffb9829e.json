@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582108.051879,
+  "data": [
+    {
+      "ticker": "ALGT",
+      "date": "2026-04-28",
+      "close": 77.81,
+      "volume": 346702,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-04-29",
+      "close": 74.51,
+      "volume": 558208,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-04-30",
+      "close": 75.64,
+      "volume": 762887,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-01",
+      "close": 75.02,
+      "volume": 1040828,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-04",
+      "close": 71.97,
+      "volume": 508224,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-05",
+      "close": 75.75,
+      "volume": 465717,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-06",
+      "close": 80.08,
+      "volume": 482986,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-07",
+      "close": 82.18,
+      "volume": 751847,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-08",
+      "close": 83.03,
+      "volume": 459916,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-11",
+      "close": 79.38,
+      "volume": 590328,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-12",
+      "close": 77.49,
+      "volume": 1073555,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-13",
+      "close": 75.21,
+      "volume": 763745,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-14",
+      "close": 80.38,
+      "volume": 1041646,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-15",
+      "close": 74.9,
+      "volume": 753546,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-18",
+      "close": 74.66,
+      "volume": 651413,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-19",
+      "close": 69.87,
+      "volume": 1084856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-20",
+      "close": 77.09,
+      "volume": 767708,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-21",
+      "close": 81.39,
+      "volume": 727726,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-22",
+      "close": 80.31,
+      "volume": 408841,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-26",
+      "close": 87.2,
+      "volume": 651565,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-27",
+      "close": 91.0,
+      "volume": 620243,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-28",
+      "close": 90.73,
+      "volume": 447996,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-05-29",
+      "close": 91.61,
+      "volume": 528557,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-01",
+      "close": 89.16,
+      "volume": 629931,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-02",
+      "close": 87.67,
+      "volume": 486066,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-03",
+      "close": 82.98,
+      "volume": 554323,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-04",
+      "close": 84.47,
+      "volume": 461763,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-05",
+      "close": 84.12,
+      "volume": 610408,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-08",
+      "close": 82.31,
+      "volume": 458389,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-09",
+      "close": 86.69,
+      "volume": 666791,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-10",
+      "close": 80.15,
+      "volume": 382312,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-11",
+      "close": 86.04,
+      "volume": 871328,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-12",
+      "close": 91.59,
+      "volume": 661231,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-15",
+      "close": 95.24,
+      "volume": 742299,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-16",
+      "close": 95.92,
+      "volume": 387042,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-17",
+      "close": 95.89,
+      "volume": 564587,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-18",
+      "close": 100.76,
+      "volume": 754341,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-22",
+      "close": 102.18,
+      "volume": 487149,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-23",
+      "close": 103.54,
+      "volume": 400213,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-24",
+      "close": 107.32,
+      "volume": 694316,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-25",
+      "close": 110.05,
+      "volume": 928868,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGT",
+      "date": "2026-06-26",
+      "close": 116.1,
+      "volume": 2016939,
+      "market_cap": null
+    }
+  ]
+}

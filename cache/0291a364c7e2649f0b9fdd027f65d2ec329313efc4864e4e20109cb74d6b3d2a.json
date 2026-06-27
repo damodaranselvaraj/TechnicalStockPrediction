@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581152.3210082,
+  "data": [
+    {
+      "ticker": "AGEN",
+      "date": "2026-04-28",
+      "close": 3.89,
+      "volume": 672098,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-04-29",
+      "close": 3.84,
+      "volume": 572549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-04-30",
+      "close": 3.91,
+      "volume": 582198,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-01",
+      "close": 3.84,
+      "volume": 518853,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-04",
+      "close": 4.02,
+      "volume": 740761,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-05",
+      "close": 4.17,
+      "volume": 877075,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-06",
+      "close": 3.89,
+      "volume": 1548158,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-07",
+      "close": 3.75,
+      "volume": 1056973,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-08",
+      "close": 3.82,
+      "volume": 621821,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-11",
+      "close": 3.26,
+      "volume": 2016183,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-12",
+      "close": 3.44,
+      "volume": 799546,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-13",
+      "close": 3.47,
+      "volume": 575794,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-14",
+      "close": 3.58,
+      "volume": 434481,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-15",
+      "close": 3.58,
+      "volume": 511890,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-18",
+      "close": 3.16,
+      "volume": 1042442,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-19",
+      "close": 3.09,
+      "volume": 679191,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-20",
+      "close": 3.15,
+      "volume": 471460,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-21",
+      "close": 3.16,
+      "volume": 435655,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-22",
+      "close": 3.11,
+      "volume": 901410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-26",
+      "close": 3.32,
+      "volume": 703044,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-27",
+      "close": 3.41,
+      "volume": 466634,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-28",
+      "close": 3.4,
+      "volume": 670613,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-05-29",
+      "close": 3.5,
+      "volume": 617262,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-01",
+      "close": 3.48,
+      "volume": 864631,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-02",
+      "close": 3.38,
+      "volume": 413049,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-03",
+      "close": 3.22,
+      "volume": 467032,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-04",
+      "close": 3.395,
+      "volume": 514785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-05",
+      "close": 3.23,
+      "volume": 434606,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-08",
+      "close": 3.14,
+      "volume": 367663,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-09",
+      "close": 3.11,
+      "volume": 499225,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-10",
+      "close": 3.07,
+      "volume": 759000,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-11",
+      "close": 3.39,
+      "volume": 1214733,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-12",
+      "close": 3.3,
+      "volume": 505335,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-15",
+      "close": 3.25,
+      "volume": 455024,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-16",
+      "close": 2.98,
+      "volume": 836459,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-17",
+      "close": 2.96,
+      "volume": 724047,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-18",
+      "close": 3.0,
+      "volume": 868396,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-22",
+      "close": 3.04,
+      "volume": 476300,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-23",
+      "close": 3.07,
+      "volume": 438569,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-24",
+      "close": 2.92,
+      "volume": 625201,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-25",
+      "close": 2.88,
+      "volume": 594632,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGEN",
+      "date": "2026-06-26",
+      "close": 3.03,
+      "volume": 5006329,
+      "market_cap": null
+    }
+  ]
+}

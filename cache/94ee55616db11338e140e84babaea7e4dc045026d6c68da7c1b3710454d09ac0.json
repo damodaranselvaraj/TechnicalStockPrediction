@@ -1,0 +1,180 @@
+{
+  "timestamp": 1782581804.7455826,
+  "data": [
+    {
+      "ticker": "AIRT",
+      "date": "2026-04-28",
+      "close": 21.01,
+      "volume": 196,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-04",
+      "close": 21.48,
+      "volume": 2271,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-05",
+      "close": 21.45,
+      "volume": 625,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-06",
+      "close": 21.18,
+      "volume": 15721,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-11",
+      "close": 21.26,
+      "volume": 937,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-22",
+      "close": 22.3,
+      "volume": 1210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-26",
+      "close": 20.701,
+      "volume": 675,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-05-29",
+      "close": 22.475,
+      "volume": 756,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-01",
+      "close": 22.5,
+      "volume": 1070,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-03",
+      "close": 21.5,
+      "volume": 253,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-04",
+      "close": 22.5001,
+      "volume": 2246,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-05",
+      "close": 21.482,
+      "volume": 1204,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-08",
+      "close": 22.51,
+      "volume": 1523,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-09",
+      "close": 22.27,
+      "volume": 1533,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-11",
+      "close": 22.0,
+      "volume": 1495,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-12",
+      "close": 21.55,
+      "volume": 7711,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-15",
+      "close": 21.8001,
+      "volume": 948,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-16",
+      "close": 21.3,
+      "volume": 4258,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-17",
+      "close": 22.33,
+      "volume": 4906,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-18",
+      "close": 23.13,
+      "volume": 3438,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-22",
+      "close": 22.995,
+      "volume": 1910,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-23",
+      "close": 23.0,
+      "volume": 668,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-24",
+      "close": 23.5,
+      "volume": 2712,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-25",
+      "close": 22.1101,
+      "volume": 278,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIRT",
+      "date": "2026-06-26",
+      "close": 24.08,
+      "volume": 1134,
+      "market_cap": null
+    }
+  ]
+}

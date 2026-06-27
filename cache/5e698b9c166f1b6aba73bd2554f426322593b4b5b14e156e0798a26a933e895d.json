@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581564.3611953,
+  "data": [
+    {
+      "ticker": "AIFU",
+      "date": "2026-04-28",
+      "close": 27.4,
+      "volume": 354,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-04-29",
+      "close": 26.8,
+      "volume": 244,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-04-30",
+      "close": 27.2,
+      "volume": 276,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-01",
+      "close": 28.0,
+      "volume": 340,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-04",
+      "close": 27.4,
+      "volume": 372,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-05",
+      "close": 26.2,
+      "volume": 269,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-06",
+      "close": 32.0,
+      "volume": 1151,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-07",
+      "close": 30.2,
+      "volume": 915,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-08",
+      "close": 31.6,
+      "volume": 250,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-11",
+      "close": 30.6,
+      "volume": 499,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-12",
+      "close": 32.8,
+      "volume": 348,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-13",
+      "close": 33.4,
+      "volume": 189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-14",
+      "close": 35.8,
+      "volume": 1011,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-15",
+      "close": 46.2,
+      "volume": 5126,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-18",
+      "close": 45.6,
+      "volume": 1576,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-19",
+      "close": 43.2,
+      "volume": 288,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-20",
+      "close": 44.0,
+      "volume": 362,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-21",
+      "close": 45.2,
+      "volume": 272,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-22",
+      "close": 43.4,
+      "volume": 195,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-26",
+      "close": 43.2,
+      "volume": 295,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-27",
+      "close": 42.2,
+      "volume": 142,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-28",
+      "close": 41.802,
+      "volume": 116,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-05-29",
+      "close": 45.6,
+      "volume": 279,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-01",
+      "close": 40.114,
+      "volume": 174,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-02",
+      "close": 48.0,
+      "volume": 549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-03",
+      "close": 44.4,
+      "volume": 1574,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-04",
+      "close": 47.2,
+      "volume": 772,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-05",
+      "close": 50.6,
+      "volume": 18195,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-08",
+      "close": 48.4,
+      "volume": 1500,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-09",
+      "close": 47.8,
+      "volume": 428,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-10",
+      "close": 50.4,
+      "volume": 782,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-11",
+      "close": 56.4,
+      "volume": 6188,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-12",
+      "close": 54.1,
+      "volume": 491,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-15",
+      "close": 53.8,
+      "volume": 1238,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-16",
+      "close": 50.85,
+      "volume": 8239,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-17",
+      "close": 50.63,
+      "volume": 2964,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-18",
+      "close": 49.31,
+      "volume": 11613,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-22",
+      "close": 45.05,
+      "volume": 512,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-23",
+      "close": 45.002,
+      "volume": 587,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-24",
+      "close": 46.81,
+      "volume": 78607,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-25",
+      "close": 48.3,
+      "volume": 94369,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFU",
+      "date": "2026-06-26",
+      "close": 46.46,
+      "volume": 22423,
+      "market_cap": null
+    }
+  ]
+}

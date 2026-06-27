@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "name": "Validate Environment Config",
+  "description": "Check for required environment variables (POLYGON_TOKEN, etc.) when backend config is modified",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "backend/.env",
+      "backend/config.py"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Configuration files were modified. Please verify that all required environment variables are set: POLYGON_TOKEN (required), CACHE_DIR, CACHE_TTL_HOURS, LOG_LEVEL, RATE_LIMIT_PER_MINUTE. Check the .env file and config.py for completeness."
+  }
+}

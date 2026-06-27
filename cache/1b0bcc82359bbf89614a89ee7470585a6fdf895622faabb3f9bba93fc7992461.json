@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582352.2955298,
+  "data": [
+    {
+      "ticker": "ALOY",
+      "date": "2026-04-28",
+      "close": 8.98,
+      "volume": 1692964,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-04-29",
+      "close": 8.1,
+      "volume": 1502674,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-04-30",
+      "close": 8.69,
+      "volume": 1636836,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-01",
+      "close": 9.85,
+      "volume": 2409954,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-04",
+      "close": 9.45,
+      "volume": 1953426,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-05",
+      "close": 9.43,
+      "volume": 1394713,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-06",
+      "close": 10.44,
+      "volume": 2405749,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-07",
+      "close": 9.55,
+      "volume": 2019972,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-08",
+      "close": 9.89,
+      "volume": 1252739,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-11",
+      "close": 9.36,
+      "volume": 1629533,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-12",
+      "close": 9.1,
+      "volume": 1157943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-13",
+      "close": 8.89,
+      "volume": 1166845,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-14",
+      "close": 8.89,
+      "volume": 1269630,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-15",
+      "close": 8.64,
+      "volume": 915334,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-18",
+      "close": 8.78,
+      "volume": 1159622,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-19",
+      "close": 8.92,
+      "volume": 1445103,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-20",
+      "close": 8.94,
+      "volume": 1143388,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-21",
+      "close": 9.66,
+      "volume": 2061805,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-22",
+      "close": 9.79,
+      "volume": 1235916,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-26",
+      "close": 10.55,
+      "volume": 2473118,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-27",
+      "close": 9.46,
+      "volume": 2198749,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-28",
+      "close": 9.73,
+      "volume": 2069480,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-05-29",
+      "close": 9.16,
+      "volume": 1962877,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-01",
+      "close": 10.99,
+      "volume": 4239581,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-02",
+      "close": 11.64,
+      "volume": 2646068,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-03",
+      "close": 13.8,
+      "volume": 4897184,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-04",
+      "close": 13.74,
+      "volume": 4039685,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-05",
+      "close": 12.48,
+      "volume": 2371780,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-08",
+      "close": 14.17,
+      "volume": 3360795,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-09",
+      "close": 12.53,
+      "volume": 2879039,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-10",
+      "close": 13.91,
+      "volume": 2924861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-11",
+      "close": 14.06,
+      "volume": 1753894,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-12",
+      "close": 15.22,
+      "volume": 4037425,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-15",
+      "close": 15.4,
+      "volume": 2753158,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-16",
+      "close": 14.59,
+      "volume": 2660228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-17",
+      "close": 16.61,
+      "volume": 2641861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-18",
+      "close": 17.78,
+      "volume": 6908198,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-22",
+      "close": 19.7,
+      "volume": 2564141,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-23",
+      "close": 19.17,
+      "volume": 2594739,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-24",
+      "close": 16.67,
+      "volume": 2523549,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-25",
+      "close": 14.25,
+      "volume": 4285989,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALOY",
+      "date": "2026-06-26",
+      "close": 14.68,
+      "volume": 10537939,
+      "market_cap": null
+    }
+  ]
+}

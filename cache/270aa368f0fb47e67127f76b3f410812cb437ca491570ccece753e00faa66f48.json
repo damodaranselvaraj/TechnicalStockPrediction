@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579585.1179132,
+  "data": [
+    {
+      "ticker": "AAME",
+      "date": "2026-04-28",
+      "close": 2.55,
+      "volume": 5620,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-04-29",
+      "close": 2.48,
+      "volume": 6489,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-04-30",
+      "close": 2.61,
+      "volume": 4797,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-01",
+      "close": 2.58,
+      "volume": 3329,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-04",
+      "close": 2.52,
+      "volume": 3535,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-05",
+      "close": 2.51,
+      "volume": 6590,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-06",
+      "close": 2.51,
+      "volume": 9334,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-07",
+      "close": 2.58,
+      "volume": 2339,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-08",
+      "close": 2.54,
+      "volume": 10647,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-11",
+      "close": 2.45,
+      "volume": 9722,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-12",
+      "close": 2.4622,
+      "volume": 10562,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-13",
+      "close": 2.33,
+      "volume": 7700,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-14",
+      "close": 2.27,
+      "volume": 8344,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-15",
+      "close": 2.25,
+      "volume": 7549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-18",
+      "close": 2.2,
+      "volume": 2300,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-19",
+      "close": 2.19,
+      "volume": 12875,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-20",
+      "close": 2.2599,
+      "volume": 3627,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-21",
+      "close": 2.2401,
+      "volume": 2332,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-22",
+      "close": 2.23,
+      "volume": 2875,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-26",
+      "close": 2.16,
+      "volume": 4551,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-27",
+      "close": 2.19,
+      "volume": 8233,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-28",
+      "close": 2.24,
+      "volume": 12788,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-05-29",
+      "close": 2.16,
+      "volume": 7903,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-01",
+      "close": 2.08,
+      "volume": 4423,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-02",
+      "close": 2.03,
+      "volume": 11969,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-03",
+      "close": 1.92,
+      "volume": 10349,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-04",
+      "close": 1.86,
+      "volume": 14380,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-05",
+      "close": 1.67,
+      "volume": 43699,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-08",
+      "close": 1.59,
+      "volume": 49586,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-09",
+      "close": 1.76,
+      "volume": 44607,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-10",
+      "close": 1.78,
+      "volume": 26394,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-11",
+      "close": 1.78,
+      "volume": 42766,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-12",
+      "close": 1.71,
+      "volume": 12611,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-15",
+      "close": 1.8,
+      "volume": 18648,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-16",
+      "close": 1.81,
+      "volume": 7702,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-17",
+      "close": 1.77,
+      "volume": 15555,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-18",
+      "close": 1.87,
+      "volume": 28062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-22",
+      "close": 1.82,
+      "volume": 15953,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-23",
+      "close": 1.74,
+      "volume": 20762,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-24",
+      "close": 1.7,
+      "volume": 6284,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-25",
+      "close": 1.68,
+      "volume": 31858,
+      "market_cap": null
+    },
+    {
+      "ticker": "AAME",
+      "date": "2026-06-26",
+      "close": 1.7,
+      "volume": 9289,
+      "market_cap": null
+    }
+  ]
+}

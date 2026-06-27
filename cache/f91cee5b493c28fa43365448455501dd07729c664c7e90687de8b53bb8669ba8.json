@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580423.825159,
+  "data": [
+    {
+      "ticker": "AD",
+      "date": "2026-04-28",
+      "close": 48.1,
+      "volume": 89002,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-04-29",
+      "close": 47.89,
+      "volume": 78394,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-04-30",
+      "close": 49.69,
+      "volume": 138305,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-01",
+      "close": 49.19,
+      "volume": 106907,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-04",
+      "close": 49.24,
+      "volume": 89009,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-05",
+      "close": 49.43,
+      "volume": 120447,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-06",
+      "close": 49.75,
+      "volume": 91126,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-07",
+      "close": 49.3,
+      "volume": 136709,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-08",
+      "close": 55.77,
+      "volume": 881264,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-11",
+      "close": 52.52,
+      "volume": 422088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-12",
+      "close": 51.51,
+      "volume": 327361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-13",
+      "close": 50.84,
+      "volume": 237831,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-14",
+      "close": 50.93,
+      "volume": 155190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-15",
+      "close": 50.02,
+      "volume": 248778,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-18",
+      "close": 50.59,
+      "volume": 179217,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-19",
+      "close": 50.91,
+      "volume": 146883,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-20",
+      "close": 51.25,
+      "volume": 233941,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-21",
+      "close": 51.42,
+      "volume": 155160,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-22",
+      "close": 50.67,
+      "volume": 268488,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-26",
+      "close": 50.68,
+      "volume": 207916,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-27",
+      "close": 50.85,
+      "volume": 207632,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-28",
+      "close": 51.14,
+      "volume": 379746,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-05-29",
+      "close": 50.86,
+      "volume": 173468,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-01",
+      "close": 51.23,
+      "volume": 170112,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-02",
+      "close": 52.66,
+      "volume": 523528,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-03",
+      "close": 51.31,
+      "volume": 2655030,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-04",
+      "close": 51.95,
+      "volume": 508959,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-05",
+      "close": 50.45,
+      "volume": 524322,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-08",
+      "close": 51.22,
+      "volume": 422734,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-09",
+      "close": 50.79,
+      "volume": 441201,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-10",
+      "close": 52.35,
+      "volume": 599308,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-11",
+      "close": 40.11,
+      "volume": 1168105,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-12",
+      "close": 40.76,
+      "volume": 281753,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-15",
+      "close": 39.78,
+      "volume": 264001,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-16",
+      "close": 39.69,
+      "volume": 331287,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-17",
+      "close": 39.01,
+      "volume": 309033,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-18",
+      "close": 38.86,
+      "volume": 504274,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-22",
+      "close": 38.77,
+      "volume": 247318,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-23",
+      "close": 37.91,
+      "volume": 219215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-24",
+      "close": 36.25,
+      "volume": 240105,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-25",
+      "close": 35.89,
+      "volume": 1315434,
+      "market_cap": null
+    },
+    {
+      "ticker": "AD",
+      "date": "2026-06-26",
+      "close": 37.07,
+      "volume": 569518,
+      "market_cap": null
+    }
+  ]
+}

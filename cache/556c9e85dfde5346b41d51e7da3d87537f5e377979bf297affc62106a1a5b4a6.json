@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583481.8161573,
+  "data": [
+    {
+      "ticker": "AMR",
+      "date": "2026-04-28",
+      "close": 195.39,
+      "volume": 135665,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-04-29",
+      "close": 190.04,
+      "volume": 246565,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-04-30",
+      "close": 186.45,
+      "volume": 226821,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-01",
+      "close": 182.37,
+      "volume": 234987,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-04",
+      "close": 184.87,
+      "volume": 219440,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-05",
+      "close": 188.52,
+      "volume": 198713,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-06",
+      "close": 197.16,
+      "volume": 259838,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-07",
+      "close": 193.43,
+      "volume": 183037,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-08",
+      "close": 184.11,
+      "volume": 350306,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-11",
+      "close": 187.39,
+      "volume": 247250,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-12",
+      "close": 188.03,
+      "volume": 251763,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-13",
+      "close": 179.44,
+      "volume": 341656,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-14",
+      "close": 181.93,
+      "volume": 248907,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-15",
+      "close": 179.69,
+      "volume": 336386,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-18",
+      "close": 182.3,
+      "volume": 421272,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-19",
+      "close": 176.58,
+      "volume": 186109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-20",
+      "close": 174.6,
+      "volume": 170458,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-21",
+      "close": 172.24,
+      "volume": 203287,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-22",
+      "close": 175.3,
+      "volume": 184234,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-26",
+      "close": 192.83,
+      "volume": 384496,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-27",
+      "close": 200.9,
+      "volume": 407713,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-28",
+      "close": 213.72,
+      "volume": 306289,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-05-29",
+      "close": 198.97,
+      "volume": 455143,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-01",
+      "close": 215.37,
+      "volume": 332704,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-02",
+      "close": 217.9,
+      "volume": 245695,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-03",
+      "close": 212.78,
+      "volume": 248095,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-04",
+      "close": 215.21,
+      "volume": 195632,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-05",
+      "close": 202.38,
+      "volume": 262666,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-08",
+      "close": 202.19,
+      "volume": 229015,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-09",
+      "close": 193.58,
+      "volume": 218664,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-10",
+      "close": 194.29,
+      "volume": 186731,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-11",
+      "close": 189.13,
+      "volume": 297532,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-12",
+      "close": 200.82,
+      "volume": 286755,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-15",
+      "close": 190.29,
+      "volume": 210928,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-16",
+      "close": 187.8,
+      "volume": 156635,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-17",
+      "close": 193.37,
+      "volume": 259919,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-18",
+      "close": 185.77,
+      "volume": 339169,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-22",
+      "close": 175.09,
+      "volume": 367061,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-23",
+      "close": 166.68,
+      "volume": 319362,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-24",
+      "close": 163.39,
+      "volume": 319418,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-25",
+      "close": 168.18,
+      "volume": 170175,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMR",
+      "date": "2026-06-26",
+      "close": 165.25,
+      "volume": 251115,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580851.8068364,
+  "data": [
+    {
+      "ticker": "AEM",
+      "date": "2026-04-28",
+      "close": 189.23,
+      "volume": 2973723,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-04-29",
+      "close": 183.56,
+      "volume": 2354572,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-04-30",
+      "close": 188.21,
+      "volume": 2665713,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-01",
+      "close": 183.56,
+      "volume": 2773903,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-04",
+      "close": 179.93,
+      "volume": 2346762,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-05",
+      "close": 178.14,
+      "volume": 1869363,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-06",
+      "close": 189.81,
+      "volume": 2572173,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-07",
+      "close": 187.77,
+      "volume": 3821925,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-08",
+      "close": 193.21,
+      "volume": 1905668,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-11",
+      "close": 196.84,
+      "volume": 2103988,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-12",
+      "close": 197.05,
+      "volume": 1736398,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-13",
+      "close": 195.97,
+      "volume": 2173370,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-14",
+      "close": 192.66,
+      "volume": 1521711,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-15",
+      "close": 180.33,
+      "volume": 2844601,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-18",
+      "close": 179.21,
+      "volume": 1648981,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-19",
+      "close": 173.4,
+      "volume": 3238672,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-20",
+      "close": 178.15,
+      "volume": 1749448,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-21",
+      "close": 177.75,
+      "volume": 1483539,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-22",
+      "close": 175.91,
+      "volume": 1435109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-26",
+      "close": 180.57,
+      "volume": 1623839,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-27",
+      "close": 174.91,
+      "volume": 1474773,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-28",
+      "close": 177.97,
+      "volume": 2129720,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-05-29",
+      "close": 183.15,
+      "volume": 3675596,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-01",
+      "close": 176.57,
+      "volume": 2009466,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-02",
+      "close": 178.94,
+      "volume": 2021211,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-03",
+      "close": 171.65,
+      "volume": 2404921,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-04",
+      "close": 176.75,
+      "volume": 2101765,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-05",
+      "close": 163.66,
+      "volume": 4575714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-08",
+      "close": 162.11,
+      "volume": 2963512,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-09",
+      "close": 159.93,
+      "volume": 2892115,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-10",
+      "close": 152.48,
+      "volume": 3791011,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-11",
+      "close": 157.76,
+      "volume": 3494955,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-12",
+      "close": 162.64,
+      "volume": 3812255,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-15",
+      "close": 171.8,
+      "volume": 3623496,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-16",
+      "close": 175.82,
+      "volume": 2711925,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-17",
+      "close": 172.99,
+      "volume": 4371888,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-18",
+      "close": 166.66,
+      "volume": 4724211,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-22",
+      "close": 166.85,
+      "volume": 2486923,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-23",
+      "close": 160.16,
+      "volume": 3198131,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-24",
+      "close": 153.46,
+      "volume": 4090738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-25",
+      "close": 156.18,
+      "volume": 2035519,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEM",
+      "date": "2026-06-26",
+      "close": 157.23,
+      "volume": 2739683,
+      "market_cap": null
+    }
+  ]
+}

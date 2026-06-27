@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583241.8492303,
+  "data": [
+    {
+      "ticker": "AMCI",
+      "date": "2026-04-28",
+      "close": 6.98,
+      "volume": 10130,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-04-29",
+      "close": 6.75,
+      "volume": 31457,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-04-30",
+      "close": 6.62,
+      "volume": 24322,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-01",
+      "close": 6.79,
+      "volume": 43190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-04",
+      "close": 6.51,
+      "volume": 27143,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-05",
+      "close": 6.19,
+      "volume": 25738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-06",
+      "close": 6.33,
+      "volume": 23569,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-07",
+      "close": 5.57,
+      "volume": 100284,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-08",
+      "close": 5.98,
+      "volume": 33000,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-11",
+      "close": 5.5,
+      "volume": 85980,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-12",
+      "close": 5.18,
+      "volume": 51283,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-13",
+      "close": 5.06,
+      "volume": 44777,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-14",
+      "close": 5.28,
+      "volume": 82299,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-15",
+      "close": 5.0,
+      "volume": 33149,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-18",
+      "close": 4.57,
+      "volume": 66887,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-19",
+      "close": 4.43,
+      "volume": 30485,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-20",
+      "close": 4.37,
+      "volume": 50598,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-21",
+      "close": 5.55,
+      "volume": 161692,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-22",
+      "close": 5.09,
+      "volume": 64496,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-26",
+      "close": 4.95,
+      "volume": 30749,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-27",
+      "close": 4.85,
+      "volume": 45577,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-28",
+      "close": 4.82,
+      "volume": 28371,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-05-29",
+      "close": 4.8,
+      "volume": 46199,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-01",
+      "close": 5.34,
+      "volume": 111683,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-02",
+      "close": 5.15,
+      "volume": 43231,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-03",
+      "close": 4.86,
+      "volume": 26684,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-04",
+      "close": 5.21,
+      "volume": 332637,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-05",
+      "close": 4.76,
+      "volume": 67190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-08",
+      "close": 4.87,
+      "volume": 34348,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-09",
+      "close": 4.42,
+      "volume": 60062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-10",
+      "close": 4.35,
+      "volume": 14386,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-11",
+      "close": 4.545,
+      "volume": 17073,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-12",
+      "close": 4.44,
+      "volume": 33652,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-15",
+      "close": 4.55,
+      "volume": 12162,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-16",
+      "close": 4.43,
+      "volume": 24264,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-17",
+      "close": 4.34,
+      "volume": 40244,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-18",
+      "close": 4.33,
+      "volume": 16134,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-22",
+      "close": 4.35,
+      "volume": 25670,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-23",
+      "close": 4.3,
+      "volume": 21857,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-24",
+      "close": 4.21,
+      "volume": 14319,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-25",
+      "close": 4.16,
+      "volume": 31088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMCI",
+      "date": "2026-06-26",
+      "close": 4.22,
+      "volume": 12233,
+      "market_cap": null
+    }
+  ]
+}

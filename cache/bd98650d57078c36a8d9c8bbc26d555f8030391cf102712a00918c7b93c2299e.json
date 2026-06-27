@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580789.744408,
+  "data": [
+    {
+      "ticker": "AEE",
+      "date": "2026-04-28",
+      "close": 112.2,
+      "volume": 1374111,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-04-29",
+      "close": 111.29,
+      "volume": 1421391,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-04-30",
+      "close": 113.65,
+      "volume": 1954675,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-01",
+      "close": 113.56,
+      "volume": 2068555,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-04",
+      "close": 112.39,
+      "volume": 1789819,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-05",
+      "close": 111.64,
+      "volume": 1403354,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-06",
+      "close": 109.59,
+      "volume": 2599278,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-07",
+      "close": 108.77,
+      "volume": 1494861,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-08",
+      "close": 109.07,
+      "volume": 1754862,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-11",
+      "close": 109.99,
+      "volume": 1620964,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-12",
+      "close": 109.49,
+      "volume": 2038283,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-13",
+      "close": 109.09,
+      "volume": 1647072,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-14",
+      "close": 109.6,
+      "volume": 1641933,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-15",
+      "close": 106.36,
+      "volume": 2487029,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-18",
+      "close": 107.38,
+      "volume": 1881484,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-19",
+      "close": 109.0,
+      "volume": 1880210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-20",
+      "close": 108.69,
+      "volume": 2204324,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-21",
+      "close": 109.84,
+      "volume": 1944504,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-22",
+      "close": 111.29,
+      "volume": 1816627,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-26",
+      "close": 111.03,
+      "volume": 1119264,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-27",
+      "close": 111.12,
+      "volume": 1485640,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-28",
+      "close": 108.93,
+      "volume": 1612679,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-05-29",
+      "close": 107.97,
+      "volume": 3903214,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-01",
+      "close": 105.09,
+      "volume": 1589893,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-02",
+      "close": 106.78,
+      "volume": 1867494,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-03",
+      "close": 106.23,
+      "volume": 1990892,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-04",
+      "close": 106.99,
+      "volume": 1301422,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-05",
+      "close": 109.27,
+      "volume": 2020165,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-08",
+      "close": 107.15,
+      "volume": 1374234,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-09",
+      "close": 107.99,
+      "volume": 1328618,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-10",
+      "close": 108.77,
+      "volume": 1309651,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-11",
+      "close": 108.25,
+      "volume": 1424735,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-12",
+      "close": 109.0,
+      "volume": 1331549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-15",
+      "close": 109.57,
+      "volume": 1470019,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-16",
+      "close": 110.48,
+      "volume": 1638410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-17",
+      "close": 108.92,
+      "volume": 1664361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-18",
+      "close": 108.67,
+      "volume": 2403604,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-22",
+      "close": 109.7,
+      "volume": 2024001,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-23",
+      "close": 111.7,
+      "volume": 2019617,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-24",
+      "close": 113.32,
+      "volume": 1755384,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-25",
+      "close": 114.53,
+      "volume": 2000222,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEE",
+      "date": "2026-06-26",
+      "close": 118.32,
+      "volume": 4219338,
+      "market_cap": null
+    }
+  ]
+}

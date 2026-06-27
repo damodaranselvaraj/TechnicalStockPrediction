@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581392.7497582,
+  "data": [
+    {
+      "ticker": "AHR",
+      "date": "2026-04-28",
+      "close": 50.32,
+      "volume": 1893823,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-04-29",
+      "close": 50.21,
+      "volume": 1900520,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-04-30",
+      "close": 50.78,
+      "volume": 1341549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-01",
+      "close": 50.15,
+      "volume": 1819165,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-04",
+      "close": 50.13,
+      "volume": 2306918,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-05",
+      "close": 49.68,
+      "volume": 2783197,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-06",
+      "close": 50.02,
+      "volume": 2691087,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-07",
+      "close": 49.6,
+      "volume": 1801726,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-08",
+      "close": 51.71,
+      "volume": 2664409,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-11",
+      "close": 50.38,
+      "volume": 2780492,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-12",
+      "close": 51.47,
+      "volume": 2613000,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-13",
+      "close": 51.61,
+      "volume": 2140327,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-14",
+      "close": 51.14,
+      "volume": 2119953,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-15",
+      "close": 49.35,
+      "volume": 3321773,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-18",
+      "close": 50.09,
+      "volume": 1414939,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-19",
+      "close": 50.81,
+      "volume": 1701090,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-20",
+      "close": 51.68,
+      "volume": 1940082,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-21",
+      "close": 50.13,
+      "volume": 7840827,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-22",
+      "close": 50.19,
+      "volume": 3805738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-26",
+      "close": 51.0,
+      "volume": 3200294,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-27",
+      "close": 50.46,
+      "volume": 2054697,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-28",
+      "close": 49.46,
+      "volume": 3229780,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-05-29",
+      "close": 48.89,
+      "volume": 3614827,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-01",
+      "close": 47.23,
+      "volume": 1743887,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-02",
+      "close": 46.38,
+      "volume": 1646022,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-03",
+      "close": 46.59,
+      "volume": 2307340,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-04",
+      "close": 46.37,
+      "volume": 2131290,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-05",
+      "close": 47.48,
+      "volume": 1755081,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-08",
+      "close": 45.7,
+      "volume": 4227266,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-09",
+      "close": 46.71,
+      "volume": 3699922,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-10",
+      "close": 46.82,
+      "volume": 1783619,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-11",
+      "close": 46.55,
+      "volume": 2009252,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-12",
+      "close": 46.81,
+      "volume": 1818930,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-15",
+      "close": 46.47,
+      "volume": 3008477,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-16",
+      "close": 46.87,
+      "volume": 2223387,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-17",
+      "close": 46.52,
+      "volume": 2431795,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-18",
+      "close": 46.52,
+      "volume": 7313037,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-22",
+      "close": 47.16,
+      "volume": 2889947,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-23",
+      "close": 48.67,
+      "volume": 3495387,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-24",
+      "close": 50.1,
+      "volume": 3759544,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-25",
+      "close": 50.92,
+      "volume": 4175795,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHR",
+      "date": "2026-06-26",
+      "close": 51.0,
+      "volume": 27920975,
+      "market_cap": null
+    }
+  ]
+}

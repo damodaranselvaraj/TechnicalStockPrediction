@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580303.7542758,
+  "data": [
+    {
+      "ticker": "ACR",
+      "date": "2026-04-28",
+      "close": 20.49,
+      "volume": 13726,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-04-29",
+      "close": 20.66,
+      "volume": 14332,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-04-30",
+      "close": 21.09,
+      "volume": 71560,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-01",
+      "close": 21.84,
+      "volume": 36040,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-04",
+      "close": 21.77,
+      "volume": 22333,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-05",
+      "close": 22.64,
+      "volume": 22492,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-06",
+      "close": 22.84,
+      "volume": 19517,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-07",
+      "close": 22.73,
+      "volume": 12769,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-08",
+      "close": 22.6,
+      "volume": 26020,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-11",
+      "close": 21.95,
+      "volume": 23240,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-12",
+      "close": 21.04,
+      "volume": 16880,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-13",
+      "close": 20.82,
+      "volume": 19180,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-14",
+      "close": 20.67,
+      "volume": 8115,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-15",
+      "close": 19.57,
+      "volume": 16122,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-18",
+      "close": 19.63,
+      "volume": 10687,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-19",
+      "close": 19.57,
+      "volume": 19351,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-20",
+      "close": 19.94,
+      "volume": 18964,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-21",
+      "close": 19.52,
+      "volume": 21347,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-22",
+      "close": 19.63,
+      "volume": 13434,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-26",
+      "close": 20.04,
+      "volume": 19235,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-27",
+      "close": 19.87,
+      "volume": 18981,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-28",
+      "close": 20.23,
+      "volume": 15767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-05-29",
+      "close": 20.4,
+      "volume": 24361,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-01",
+      "close": 20.06,
+      "volume": 25211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-02",
+      "close": 20.39,
+      "volume": 20949,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-03",
+      "close": 19.09,
+      "volume": 49714,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-04",
+      "close": 18.75,
+      "volume": 40125,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-05",
+      "close": 18.59,
+      "volume": 25655,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-08",
+      "close": 18.46,
+      "volume": 20066,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-09",
+      "close": 18.34,
+      "volume": 17888,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-10",
+      "close": 18.02,
+      "volume": 21607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-11",
+      "close": 18.02,
+      "volume": 21364,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-12",
+      "close": 17.99,
+      "volume": 28364,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-15",
+      "close": 16.39,
+      "volume": 85343,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-16",
+      "close": 15.94,
+      "volume": 76685,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-17",
+      "close": 16.5,
+      "volume": 67401,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-18",
+      "close": 16.61,
+      "volume": 198883,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-22",
+      "close": 17.64,
+      "volume": 108376,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-23",
+      "close": 18.05,
+      "volume": 23584,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-24",
+      "close": 17.49,
+      "volume": 27552,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-25",
+      "close": 17.02,
+      "volume": 34007,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACR",
+      "date": "2026-06-26",
+      "close": 18.5,
+      "volume": 182509,
+      "market_cap": null
+    }
+  ]
+}

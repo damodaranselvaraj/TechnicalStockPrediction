@@ -1,0 +1,208 @@
+{
+  "timestamp": 1782579523.7826042,
+  "data": [
+    {
+      "ticker": "AACB",
+      "date": "2026-04-28",
+      "close": 10.39,
+      "volume": 4439,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-04-29",
+      "close": 10.38,
+      "volume": 7444,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-04-30",
+      "close": 10.38,
+      "volume": 76997,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-04",
+      "close": 10.39,
+      "volume": 681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-05",
+      "close": 10.38,
+      "volume": 52474,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-07",
+      "close": 10.38,
+      "volume": 375145,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-11",
+      "close": 10.38,
+      "volume": 495,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-12",
+      "close": 10.43,
+      "volume": 157,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-15",
+      "close": 10.44,
+      "volume": 865,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-22",
+      "close": 10.44,
+      "volume": 1764,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-27",
+      "close": 10.44,
+      "volume": 1024,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-28",
+      "close": 10.44,
+      "volume": 60123,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-05-29",
+      "close": 10.46,
+      "volume": 1184,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-01",
+      "close": 10.55,
+      "volume": 3053,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-02",
+      "close": 10.5181,
+      "volume": 938,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-03",
+      "close": 10.5,
+      "volume": 552,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-04",
+      "close": 10.49,
+      "volume": 215190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-08",
+      "close": 10.5,
+      "volume": 274,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-09",
+      "close": 10.49,
+      "volume": 536,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-10",
+      "close": 10.5,
+      "volume": 310,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-11",
+      "close": 10.5,
+      "volume": 288,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-12",
+      "close": 10.5,
+      "volume": 16945,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-15",
+      "close": 10.51,
+      "volume": 303,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-16",
+      "close": 10.51,
+      "volume": 105217,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-17",
+      "close": 10.5,
+      "volume": 2224,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-22",
+      "close": 10.5,
+      "volume": 539,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-23",
+      "close": 10.5,
+      "volume": 25112,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-25",
+      "close": 10.49,
+      "volume": 202423,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACB",
+      "date": "2026-06-26",
+      "close": 10.49,
+      "volume": 560,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580727.5827484,
+  "data": [
+    {
+      "ticker": "ADUS",
+      "date": "2026-04-28",
+      "close": 98.84,
+      "volume": 241383,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-04-29",
+      "close": 96.96,
+      "volume": 229050,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-04-30",
+      "close": 96.89,
+      "volume": 363356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-01",
+      "close": 99.56,
+      "volume": 261141,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-04",
+      "close": 100.12,
+      "volume": 387356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-05",
+      "close": 98.44,
+      "volume": 623984,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-06",
+      "close": 96.64,
+      "volume": 319206,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-07",
+      "close": 97.29,
+      "volume": 318418,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-08",
+      "close": 99.57,
+      "volume": 253776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-11",
+      "close": 97.79,
+      "volume": 414092,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-12",
+      "close": 98.49,
+      "volume": 189733,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-13",
+      "close": 94.51,
+      "volume": 386689,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-14",
+      "close": 92.41,
+      "volume": 357386,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-15",
+      "close": 90.98,
+      "volume": 304581,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-18",
+      "close": 92.64,
+      "volume": 244223,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-19",
+      "close": 92.59,
+      "volume": 201173,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-20",
+      "close": 93.76,
+      "volume": 196943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-21",
+      "close": 93.26,
+      "volume": 158422,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-22",
+      "close": 92.65,
+      "volume": 173190,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-26",
+      "close": 93.18,
+      "volume": 179409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-27",
+      "close": 94.02,
+      "volume": 229070,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-28",
+      "close": 93.53,
+      "volume": 189068,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-05-29",
+      "close": 91.68,
+      "volume": 164551,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-01",
+      "close": 89.45,
+      "volume": 217890,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-02",
+      "close": 90.45,
+      "volume": 254805,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-03",
+      "close": 88.49,
+      "volume": 242780,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-04",
+      "close": 89.7,
+      "volume": 223317,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-05",
+      "close": 92.1,
+      "volume": 179245,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-08",
+      "close": 90.71,
+      "volume": 184279,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-09",
+      "close": 92.7,
+      "volume": 152138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-10",
+      "close": 93.17,
+      "volume": 154320,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-11",
+      "close": 93.04,
+      "volume": 189692,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-12",
+      "close": 93.28,
+      "volume": 222289,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-15",
+      "close": 94.83,
+      "volume": 260366,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-16",
+      "close": 94.71,
+      "volume": 214175,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-17",
+      "close": 93.87,
+      "volume": 186183,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-18",
+      "close": 94.23,
+      "volume": 389809,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-22",
+      "close": 95.03,
+      "volume": 250181,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-23",
+      "close": 96.09,
+      "volume": 222909,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-24",
+      "close": 97.2,
+      "volume": 150191,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-25",
+      "close": 96.86,
+      "volume": 166945,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADUS",
+      "date": "2026-06-26",
+      "close": 96.95,
+      "volume": 813763,
+      "market_cap": null
+    }
+  ]
+}

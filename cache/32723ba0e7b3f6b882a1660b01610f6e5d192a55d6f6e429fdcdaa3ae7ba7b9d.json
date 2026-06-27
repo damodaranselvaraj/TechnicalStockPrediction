@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579826.1716306,
+  "data": [
+    {
+      "ticker": "ABR",
+      "date": "2026-04-28",
+      "close": 8.05,
+      "volume": 1885863,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-04-29",
+      "close": 7.78,
+      "volume": 3733092,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-04-30",
+      "close": 7.9,
+      "volume": 3127085,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-01",
+      "close": 7.93,
+      "volume": 2058380,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-04",
+      "close": 7.88,
+      "volume": 3322977,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-05",
+      "close": 8.0,
+      "volume": 2207955,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-06",
+      "close": 8.29,
+      "volume": 3911446,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-07",
+      "close": 8.17,
+      "volume": 7589744,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-08",
+      "close": 7.21,
+      "volume": 11954112,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-11",
+      "close": 6.66,
+      "volume": 11306370,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-12",
+      "close": 5.85,
+      "volume": 14515860,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-13",
+      "close": 5.88,
+      "volume": 5628942,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-14",
+      "close": 5.84,
+      "volume": 6257775,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-15",
+      "close": 5.79,
+      "volume": 4124601,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-18",
+      "close": 6.04,
+      "volume": 6461055,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-19",
+      "close": 5.81,
+      "volume": 4355373,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-20",
+      "close": 5.78,
+      "volume": 4876585,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-21",
+      "close": 5.91,
+      "volume": 5711111,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-22",
+      "close": 5.57,
+      "volume": 6091380,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-26",
+      "close": 5.43,
+      "volume": 6513637,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-27",
+      "close": 5.5,
+      "volume": 3962499,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-28",
+      "close": 5.64,
+      "volume": 5346350,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-05-29",
+      "close": 5.75,
+      "volume": 4394651,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-01",
+      "close": 5.49,
+      "volume": 6703042,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-02",
+      "close": 5.42,
+      "volume": 3790555,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-03",
+      "close": 5.3,
+      "volume": 4359526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-04",
+      "close": 5.56,
+      "volume": 4458826,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-05",
+      "close": 5.25,
+      "volume": 4476576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-08",
+      "close": 5.29,
+      "volume": 3038809,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-09",
+      "close": 5.31,
+      "volume": 3205266,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-10",
+      "close": 5.2,
+      "volume": 4282848,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-11",
+      "close": 5.16,
+      "volume": 3417080,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-12",
+      "close": 5.21,
+      "volume": 3077693,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-15",
+      "close": 5.16,
+      "volume": 3310602,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-16",
+      "close": 5.16,
+      "volume": 2788083,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-17",
+      "close": 5.1,
+      "volume": 5783699,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-18",
+      "close": 5.2,
+      "volume": 5126873,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-22",
+      "close": 5.06,
+      "volume": 3547263,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-23",
+      "close": 5.1,
+      "volume": 2458816,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-24",
+      "close": 5.09,
+      "volume": 3365162,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-25",
+      "close": 5.12,
+      "volume": 2488660,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABR",
+      "date": "2026-06-26",
+      "close": 5.4,
+      "volume": 5451124,
+      "market_cap": null
+    }
+  ]
+}

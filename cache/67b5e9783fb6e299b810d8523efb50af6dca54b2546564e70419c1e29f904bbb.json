@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581270.4876678,
+  "data": [
+    {
+      "ticker": "AGNCL",
+      "date": "2026-04-28",
+      "close": 24.98,
+      "volume": 7856,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-04-29",
+      "close": 25.0,
+      "volume": 6180,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-04-30",
+      "close": 25.0,
+      "volume": 14228,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-01",
+      "close": 25.065,
+      "volume": 11102,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-04",
+      "close": 25.0,
+      "volume": 14553,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-05",
+      "close": 25.04,
+      "volume": 10522,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-06",
+      "close": 24.91,
+      "volume": 8084,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-07",
+      "close": 24.815,
+      "volume": 15669,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-08",
+      "close": 24.9974,
+      "volume": 16990,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-11",
+      "close": 24.9399,
+      "volume": 11141,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-12",
+      "close": 25.16,
+      "volume": 17811,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-13",
+      "close": 25.1,
+      "volume": 10975,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-14",
+      "close": 25.02,
+      "volume": 14395,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-15",
+      "close": 24.89,
+      "volume": 3083,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-18",
+      "close": 24.96,
+      "volume": 4540,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-19",
+      "close": 25.01,
+      "volume": 9354,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-20",
+      "close": 25.0,
+      "volume": 8138,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-21",
+      "close": 24.91,
+      "volume": 7703,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-22",
+      "close": 24.84,
+      "volume": 6524,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-26",
+      "close": 24.925,
+      "volume": 10792,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-27",
+      "close": 24.9481,
+      "volume": 2534,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-28",
+      "close": 25.09,
+      "volume": 37599,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-05-29",
+      "close": 25.07,
+      "volume": 5308,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-01",
+      "close": 25.17,
+      "volume": 15177,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-02",
+      "close": 25.05,
+      "volume": 8232,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-03",
+      "close": 25.1,
+      "volume": 10976,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-04",
+      "close": 25.05,
+      "volume": 4509,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-05",
+      "close": 25.15,
+      "volume": 9637,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-08",
+      "close": 25.1424,
+      "volume": 15237,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-09",
+      "close": 25.21,
+      "volume": 14719,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-10",
+      "close": 25.065,
+      "volume": 3593,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-11",
+      "close": 25.0231,
+      "volume": 5741,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-12",
+      "close": 24.9546,
+      "volume": 15437,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-15",
+      "close": 25.1,
+      "volume": 7695,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-16",
+      "close": 25.14,
+      "volume": 3861,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-17",
+      "close": 25.12,
+      "volume": 9936,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-18",
+      "close": 25.0,
+      "volume": 14575,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-22",
+      "close": 25.01,
+      "volume": 16524,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-23",
+      "close": 24.81,
+      "volume": 22524,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-24",
+      "close": 24.92,
+      "volume": 8466,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-25",
+      "close": 24.93,
+      "volume": 9133,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNCL",
+      "date": "2026-06-26",
+      "close": 25.0,
+      "volume": 13628,
+      "market_cap": null
+    }
+  ]
+}

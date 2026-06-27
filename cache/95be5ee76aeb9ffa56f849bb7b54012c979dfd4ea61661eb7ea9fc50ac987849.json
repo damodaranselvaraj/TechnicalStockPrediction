@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580422.462885,
+  "data": [
+    {
+      "ticker": "ACXP",
+      "date": "2026-04-28",
+      "close": 2.06,
+      "volume": 102585,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-04-29",
+      "close": 1.97,
+      "volume": 86136,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-04-30",
+      "close": 2.16,
+      "volume": 223857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-01",
+      "close": 2.16,
+      "volume": 80367,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-04",
+      "close": 2.13,
+      "volume": 99486,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-05",
+      "close": 2.0,
+      "volume": 202098,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-06",
+      "close": 2.09,
+      "volume": 70303,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-07",
+      "close": 2.12,
+      "volume": 76125,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-08",
+      "close": 2.09,
+      "volume": 60400,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-11",
+      "close": 2.18,
+      "volume": 109054,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-12",
+      "close": 2.05,
+      "volume": 250875,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-13",
+      "close": 1.99,
+      "volume": 106966,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-14",
+      "close": 1.94,
+      "volume": 96315,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-15",
+      "close": 1.92,
+      "volume": 112409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-18",
+      "close": 1.8,
+      "volume": 96196,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-19",
+      "close": 1.88,
+      "volume": 155494,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-20",
+      "close": 1.89,
+      "volume": 46258,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-21",
+      "close": 1.93,
+      "volume": 70294,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-22",
+      "close": 1.97,
+      "volume": 250468,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-26",
+      "close": 1.94,
+      "volume": 126109,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-27",
+      "close": 1.99,
+      "volume": 87830,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-28",
+      "close": 1.99,
+      "volume": 73962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-05-29",
+      "close": 1.98,
+      "volume": 62196,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-01",
+      "close": 1.93,
+      "volume": 101494,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-02",
+      "close": 1.8,
+      "volume": 147342,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-03",
+      "close": 1.75,
+      "volume": 115737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-04",
+      "close": 1.77,
+      "volume": 35590,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-05",
+      "close": 1.68,
+      "volume": 96965,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-08",
+      "close": 1.62,
+      "volume": 50632,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-09",
+      "close": 1.61,
+      "volume": 78525,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-10",
+      "close": 1.6,
+      "volume": 48815,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-11",
+      "close": 1.65,
+      "volume": 55962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-12",
+      "close": 1.57,
+      "volume": 52199,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-15",
+      "close": 1.57,
+      "volume": 90101,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-16",
+      "close": 1.54,
+      "volume": 72448,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-17",
+      "close": 1.54,
+      "volume": 79318,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-18",
+      "close": 1.54,
+      "volume": 62782,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-22",
+      "close": 1.51,
+      "volume": 81179,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-23",
+      "close": 1.42,
+      "volume": 94363,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-24",
+      "close": 1.47,
+      "volume": 43212,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-25",
+      "close": 1.42,
+      "volume": 54070,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACXP",
+      "date": "2026-06-26",
+      "close": 1.52,
+      "volume": 44805,
+      "market_cap": null
+    }
+  ]
+}

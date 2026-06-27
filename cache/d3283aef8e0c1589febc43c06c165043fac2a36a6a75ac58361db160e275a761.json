@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580543.5136375,
+  "data": [
+    {
+      "ticker": "ADBE",
+      "date": "2026-04-28",
+      "close": 243.2,
+      "volume": 4641728,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-04-29",
+      "close": 243.57,
+      "volume": 2664518,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-04-30",
+      "close": 246.1,
+      "volume": 5129117,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-01",
+      "close": 250.71,
+      "volume": 5068506,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-04",
+      "close": 253.96,
+      "volume": 5536893,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-05",
+      "close": 255.62,
+      "volume": 3952461,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-06",
+      "close": 250.17,
+      "volume": 4452125,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-07",
+      "close": 256.51,
+      "volume": 4479879,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-08",
+      "close": 253.04,
+      "volume": 3667468,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-11",
+      "close": 246.15,
+      "volume": 3225788,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-12",
+      "close": 240.83,
+      "volume": 3234045,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-13",
+      "close": 236.07,
+      "volume": 3870192,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-14",
+      "close": 237.01,
+      "volume": 4991667,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-15",
+      "close": 247.6,
+      "volume": 6421209,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-18",
+      "close": 255.64,
+      "volume": 5591752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-19",
+      "close": 254.99,
+      "volume": 5854359,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-20",
+      "close": 253.37,
+      "volume": 4789627,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-21",
+      "close": 244.1,
+      "volume": 4130996,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-22",
+      "close": 244.76,
+      "volume": 3783400,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-26",
+      "close": 240.49,
+      "volume": 3217536,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-27",
+      "close": 238.24,
+      "volume": 3408880,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-28",
+      "close": 241.44,
+      "volume": 3396017,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-05-29",
+      "close": 259.21,
+      "volume": 10808921,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-01",
+      "close": 274.03,
+      "volume": 8535314,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-02",
+      "close": 262.11,
+      "volume": 5821801,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-03",
+      "close": 256.24,
+      "volume": 4871308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-04",
+      "close": 258.42,
+      "volume": 5161943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-05",
+      "close": 251.44,
+      "volume": 4909175,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-08",
+      "close": 244.99,
+      "volume": 4728032,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-09",
+      "close": 237.88,
+      "volume": 6747403,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-10",
+      "close": 233.38,
+      "volume": 5176916,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-11",
+      "close": 218.8,
+      "volume": 17786876,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-12",
+      "close": 204.02,
+      "volume": 25063668,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-15",
+      "close": 206.36,
+      "volume": 9676899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-16",
+      "close": 207.32,
+      "volume": 7214557,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-17",
+      "close": 196.28,
+      "volume": 10731469,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-18",
+      "close": 195.16,
+      "volume": 15852478,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-22",
+      "close": 194.9,
+      "volume": 8282579,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-23",
+      "close": 197.43,
+      "volume": 6910453,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-24",
+      "close": 196.57,
+      "volume": 6947366,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-25",
+      "close": 193.41,
+      "volume": 6962337,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADBE",
+      "date": "2026-06-26",
+      "close": 202.73,
+      "volume": 9172074,
+      "market_cap": null
+    }
+  ]
+}

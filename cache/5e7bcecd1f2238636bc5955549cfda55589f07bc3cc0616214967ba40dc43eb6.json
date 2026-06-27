@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583307.0067415,
+  "data": [
+    {
+      "ticker": "AMH",
+      "date": "2026-04-28",
+      "close": 31.48,
+      "volume": 2582234,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-04-29",
+      "close": 31.31,
+      "volume": 2680155,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-04-30",
+      "close": 31.84,
+      "volume": 3164418,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-01",
+      "close": 31.95,
+      "volume": 2481126,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-04",
+      "close": 31.98,
+      "volume": 3704437,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-05",
+      "close": 32.28,
+      "volume": 3169252,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-06",
+      "close": 32.44,
+      "volume": 3895958,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-07",
+      "close": 32.42,
+      "volume": 6434609,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-08",
+      "close": 32.03,
+      "volume": 3416913,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-11",
+      "close": 32.05,
+      "volume": 3380102,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-12",
+      "close": 31.57,
+      "volume": 6234872,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-13",
+      "close": 31.44,
+      "volume": 3622260,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-14",
+      "close": 31.36,
+      "volume": 3968913,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-15",
+      "close": 30.61,
+      "volume": 4233868,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-18",
+      "close": 31.89,
+      "volume": 5564511,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-19",
+      "close": 31.71,
+      "volume": 4380436,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-20",
+      "close": 32.2,
+      "volume": 2704377,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-21",
+      "close": 32.11,
+      "volume": 1995964,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-22",
+      "close": 32.27,
+      "volume": 2146417,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-26",
+      "close": 32.04,
+      "volume": 2205729,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-27",
+      "close": 32.08,
+      "volume": 2077215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-28",
+      "close": 31.99,
+      "volume": 1805642,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-05-29",
+      "close": 32.08,
+      "volume": 6140482,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-01",
+      "close": 32.28,
+      "volume": 3233768,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-02",
+      "close": 32.08,
+      "volume": 2383058,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-03",
+      "close": 32.24,
+      "volume": 2668112,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-04",
+      "close": 32.92,
+      "volume": 2114351,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-05",
+      "close": 33.27,
+      "volume": 2940970,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-08",
+      "close": 32.77,
+      "volume": 2023990,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-09",
+      "close": 33.47,
+      "volume": 2825016,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-10",
+      "close": 33.22,
+      "volume": 1730057,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-11",
+      "close": 33.0,
+      "volume": 1998913,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-12",
+      "close": 33.29,
+      "volume": 1937310,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-15",
+      "close": 32.62,
+      "volume": 3154571,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-16",
+      "close": 32.43,
+      "volume": 2060550,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-17",
+      "close": 31.83,
+      "volume": 2282739,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-18",
+      "close": 31.71,
+      "volume": 5134376,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-22",
+      "close": 31.64,
+      "volume": 2764666,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-23",
+      "close": 32.46,
+      "volume": 2989575,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-24",
+      "close": 32.76,
+      "volume": 2758088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-25",
+      "close": 33.29,
+      "volume": 1974580,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMH",
+      "date": "2026-06-26",
+      "close": 34.09,
+      "volume": 4221873,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "timestamp": 1782579525.9410484,
+  "data": [
+    {
+      "ticker": "AACO",
+      "date": "2026-04-28",
+      "close": 9.9,
+      "volume": 1063,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-04-29",
+      "close": 9.9,
+      "volume": 203,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-01",
+      "close": 9.85,
+      "volume": 204,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-04",
+      "close": 9.9,
+      "volume": 143,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-05",
+      "close": 9.9,
+      "volume": 104,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-06",
+      "close": 9.91,
+      "volume": 950,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-07",
+      "close": 9.91,
+      "volume": 108,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-11",
+      "close": 9.94,
+      "volume": 115,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-27",
+      "close": 9.88,
+      "volume": 15347,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-05-29",
+      "close": 9.89,
+      "volume": 11243,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-01",
+      "close": 9.89,
+      "volume": 6449,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-08",
+      "close": 9.93,
+      "volume": 300,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-10",
+      "close": 9.89,
+      "volume": 200,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-15",
+      "close": 9.91,
+      "volume": 1008,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-16",
+      "close": 9.93,
+      "volume": 719,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-17",
+      "close": 9.9,
+      "volume": 372575,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-18",
+      "close": 9.9,
+      "volume": 51549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-22",
+      "close": 9.89,
+      "volume": 1513,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-23",
+      "close": 9.9,
+      "volume": 3047,
+      "market_cap": null
+    },
+    {
+      "ticker": "AACO",
+      "date": "2026-06-24",
+      "close": 9.9,
+      "volume": 5201,
+      "market_cap": null
+    }
+  ]
+}

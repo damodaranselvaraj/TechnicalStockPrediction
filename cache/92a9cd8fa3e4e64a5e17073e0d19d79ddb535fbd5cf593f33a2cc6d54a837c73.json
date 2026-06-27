@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583305.0065055,
+  "data": [
+    {
+      "ticker": "AMGN",
+      "date": "2026-04-28",
+      "close": 339.57,
+      "volume": 2376361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-04-29",
+      "close": 338.02,
+      "volume": 2516505,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-04-30",
+      "close": 346.25,
+      "volume": 3592568,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-01",
+      "close": 329.82,
+      "volume": 3821061,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-04",
+      "close": 323.85,
+      "volume": 3481360,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-05",
+      "close": 329.59,
+      "volume": 3321411,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-06",
+      "close": 331.11,
+      "volume": 2874747,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-07",
+      "close": 329.09,
+      "volume": 3296982,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-08",
+      "close": 331.7,
+      "volume": 2443294,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-11",
+      "close": 329.59,
+      "volume": 1918848,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-12",
+      "close": 336.29,
+      "volume": 3119091,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-13",
+      "close": 336.45,
+      "volume": 2183792,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-14",
+      "close": 336.23,
+      "volume": 2041584,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-15",
+      "close": 326.31,
+      "volume": 3447804,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-18",
+      "close": 324.39,
+      "volume": 2030276,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-19",
+      "close": 330.75,
+      "volume": 3040404,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-20",
+      "close": 331.57,
+      "volume": 4074397,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-21",
+      "close": 337.42,
+      "volume": 2001113,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-22",
+      "close": 339.3,
+      "volume": 1567235,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-26",
+      "close": 335.94,
+      "volume": 1860952,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-27",
+      "close": 336.06,
+      "volume": 1929982,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-28",
+      "close": 336.48,
+      "volume": 2159406,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-05-29",
+      "close": 336.79,
+      "volume": 2954439,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-01",
+      "close": 329.13,
+      "volume": 2120812,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-02",
+      "close": 328.26,
+      "volume": 1558780,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-03",
+      "close": 338.22,
+      "volume": 2289315,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-04",
+      "close": 345.6,
+      "volume": 2907078,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-05",
+      "close": 349.58,
+      "volume": 3451237,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-08",
+      "close": 345.73,
+      "volume": 2488219,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-09",
+      "close": 344.565,
+      "volume": 3388246,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-10",
+      "close": 337.73,
+      "volume": 3000395,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-11",
+      "close": 354.06,
+      "volume": 4727125,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-12",
+      "close": 355.2,
+      "volume": 2730230,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-15",
+      "close": 350.53,
+      "volume": 4371390,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-16",
+      "close": 347.84,
+      "volume": 3516790,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-17",
+      "close": 341.66,
+      "volume": 3470311,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-18",
+      "close": 337.6,
+      "volume": 8151089,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-22",
+      "close": 344.72,
+      "volume": 2520964,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-23",
+      "close": 347.01,
+      "volume": 2304951,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-24",
+      "close": 351.43,
+      "volume": 2391890,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-25",
+      "close": 352.82,
+      "volume": 2341847,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMGN",
+      "date": "2026-06-26",
+      "close": 358.33,
+      "volume": 3610561,
+      "market_cap": null
+    }
+  ]
+}

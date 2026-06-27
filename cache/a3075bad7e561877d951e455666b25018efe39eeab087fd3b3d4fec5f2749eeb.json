@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583601.2463133,
+  "data": [
+    {
+      "ticker": "AMTB",
+      "date": "2026-04-28",
+      "close": 22.85,
+      "volume": 280242,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-04-29",
+      "close": 22.87,
+      "volume": 306950,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-04-30",
+      "close": 22.97,
+      "volume": 327668,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-01",
+      "close": 22.94,
+      "volume": 187848,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-04",
+      "close": 22.63,
+      "volume": 243132,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-05",
+      "close": 23.0,
+      "volume": 185883,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-06",
+      "close": 23.37,
+      "volume": 262305,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-07",
+      "close": 23.38,
+      "volume": 168481,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-08",
+      "close": 23.43,
+      "volume": 163587,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-11",
+      "close": 23.09,
+      "volume": 176074,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-12",
+      "close": 22.98,
+      "volume": 211060,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-13",
+      "close": 22.5,
+      "volume": 206614,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-14",
+      "close": 22.65,
+      "volume": 200788,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-15",
+      "close": 22.3,
+      "volume": 226206,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-18",
+      "close": 22.51,
+      "volume": 160686,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-19",
+      "close": 22.25,
+      "volume": 164490,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-20",
+      "close": 22.5,
+      "volume": 309586,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-21",
+      "close": 22.4,
+      "volume": 160931,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-22",
+      "close": 22.46,
+      "volume": 141271,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-26",
+      "close": 22.91,
+      "volume": 242447,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-27",
+      "close": 22.58,
+      "volume": 233993,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-28",
+      "close": 22.43,
+      "volume": 220389,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-05-29",
+      "close": 22.72,
+      "volume": 324988,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-01",
+      "close": 22.07,
+      "volume": 190345,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-02",
+      "close": 22.53,
+      "volume": 128541,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-03",
+      "close": 21.61,
+      "volume": 165628,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-04",
+      "close": 22.54,
+      "volume": 266016,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-05",
+      "close": 22.78,
+      "volume": 193501,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-08",
+      "close": 22.87,
+      "volume": 188681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-09",
+      "close": 23.32,
+      "volume": 192256,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-10",
+      "close": 23.54,
+      "volume": 219533,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-11",
+      "close": 23.79,
+      "volume": 212616,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-12",
+      "close": 23.91,
+      "volume": 323943,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-15",
+      "close": 23.31,
+      "volume": 299584,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-16",
+      "close": 23.2,
+      "volume": 224882,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-17",
+      "close": 23.23,
+      "volume": 475176,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-18",
+      "close": 23.6,
+      "volume": 462814,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-22",
+      "close": 23.81,
+      "volume": 233694,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-23",
+      "close": 24.28,
+      "volume": 437804,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-24",
+      "close": 24.67,
+      "volume": 265345,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-25",
+      "close": 24.96,
+      "volume": 411750,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMTB",
+      "date": "2026-06-26",
+      "close": 25.42,
+      "volume": 993140,
+      "market_cap": null
+    }
+  ]
+}

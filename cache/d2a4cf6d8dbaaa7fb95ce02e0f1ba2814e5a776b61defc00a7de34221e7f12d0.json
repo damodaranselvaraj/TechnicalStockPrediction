@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583827.0654025,
+  "data": [
+    {
+      "ticker": "ANIK",
+      "date": "2026-04-28",
+      "close": 15.26,
+      "volume": 144034,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-04-29",
+      "close": 12.39,
+      "volume": 297988,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-04-30",
+      "close": 12.45,
+      "volume": 219837,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-01",
+      "close": 14.85,
+      "volume": 236338,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-04",
+      "close": 14.55,
+      "volume": 157792,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-05",
+      "close": 14.95,
+      "volume": 100299,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-06",
+      "close": 15.12,
+      "volume": 109780,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-07",
+      "close": 15.14,
+      "volume": 83658,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-08",
+      "close": 14.77,
+      "volume": 110678,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-11",
+      "close": 14.54,
+      "volume": 73969,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-12",
+      "close": 14.68,
+      "volume": 50102,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-13",
+      "close": 14.8,
+      "volume": 46049,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-14",
+      "close": 15.34,
+      "volume": 123840,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-15",
+      "close": 14.91,
+      "volume": 71159,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-18",
+      "close": 14.95,
+      "volume": 72842,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-19",
+      "close": 14.82,
+      "volume": 99853,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-20",
+      "close": 15.14,
+      "volume": 59191,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-21",
+      "close": 15.02,
+      "volume": 56456,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-22",
+      "close": 14.88,
+      "volume": 50841,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-26",
+      "close": 14.89,
+      "volume": 56074,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-27",
+      "close": 14.81,
+      "volume": 37558,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-28",
+      "close": 14.9,
+      "volume": 113675,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-05-29",
+      "close": 14.53,
+      "volume": 99745,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-01",
+      "close": 14.63,
+      "volume": 80778,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-02",
+      "close": 14.38,
+      "volume": 57570,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-03",
+      "close": 14.41,
+      "volume": 49347,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-04",
+      "close": 14.79,
+      "volume": 59708,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-05",
+      "close": 14.48,
+      "volume": 42677,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-08",
+      "close": 14.6,
+      "volume": 53845,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-09",
+      "close": 14.57,
+      "volume": 56286,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-10",
+      "close": 14.945,
+      "volume": 117483,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-11",
+      "close": 14.72,
+      "volume": 45257,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-12",
+      "close": 14.72,
+      "volume": 53435,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-15",
+      "close": 14.61,
+      "volume": 52498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-16",
+      "close": 14.3,
+      "volume": 59838,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-17",
+      "close": 14.23,
+      "volume": 89122,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-18",
+      "close": 14.42,
+      "volume": 131908,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-22",
+      "close": 14.2,
+      "volume": 92802,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-23",
+      "close": 14.59,
+      "volume": 54838,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-24",
+      "close": 14.73,
+      "volume": 69547,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-25",
+      "close": 14.62,
+      "volume": 43057,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANIK",
+      "date": "2026-06-26",
+      "close": 15.1,
+      "volume": 166377,
+      "market_cap": null
+    }
+  ]
+}

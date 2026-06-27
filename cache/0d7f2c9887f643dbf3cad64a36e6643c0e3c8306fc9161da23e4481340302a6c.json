@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582234.1433597,
+  "data": [
+    {
+      "ticker": "ALLY",
+      "date": "2026-04-28",
+      "close": 44.41,
+      "volume": 2038079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-04-29",
+      "close": 43.81,
+      "volume": 2383166,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-04-30",
+      "close": 44.39,
+      "volume": 2775211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-01",
+      "close": 43.41,
+      "volume": 2075302,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-04",
+      "close": 43.03,
+      "volume": 2741657,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-05",
+      "close": 43.21,
+      "volume": 3090404,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-06",
+      "close": 44.3,
+      "volume": 3565923,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-07",
+      "close": 43.79,
+      "volume": 3291901,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-08",
+      "close": 44.24,
+      "volume": 4657117,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-11",
+      "close": 42.74,
+      "volume": 3339601,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-12",
+      "close": 42.84,
+      "volume": 2795849,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-13",
+      "close": 41.71,
+      "volume": 2823502,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-14",
+      "close": 42.37,
+      "volume": 1997384,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-15",
+      "close": 41.99,
+      "volume": 2628959,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-18",
+      "close": 42.11,
+      "volume": 1943923,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-19",
+      "close": 40.85,
+      "volume": 3505315,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-20",
+      "close": 42.62,
+      "volume": 2517727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-21",
+      "close": 42.75,
+      "volume": 2778884,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-22",
+      "close": 42.35,
+      "volume": 2566571,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-26",
+      "close": 42.74,
+      "volume": 3124317,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-27",
+      "close": 42.94,
+      "volume": 2952013,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-28",
+      "close": 42.8,
+      "volume": 4822398,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-05-29",
+      "close": 42.81,
+      "volume": 5014452,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-01",
+      "close": 42.05,
+      "volume": 2827666,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-02",
+      "close": 42.17,
+      "volume": 2977111,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-03",
+      "close": 40.93,
+      "volume": 2989623,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-04",
+      "close": 42.41,
+      "volume": 2722579,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-05",
+      "close": 42.77,
+      "volume": 3275952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-08",
+      "close": 42.38,
+      "volume": 3996992,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-09",
+      "close": 43.35,
+      "volume": 5509727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-10",
+      "close": 41.88,
+      "volume": 3993471,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-11",
+      "close": 43.49,
+      "volume": 3688860,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-12",
+      "close": 44.37,
+      "volume": 3410572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-15",
+      "close": 45.44,
+      "volume": 3416405,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-16",
+      "close": 45.66,
+      "volume": 3005707,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-17",
+      "close": 45.5,
+      "volume": 3803970,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-18",
+      "close": 45.49,
+      "volume": 4230341,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-22",
+      "close": 45.57,
+      "volume": 2634065,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-23",
+      "close": 45.23,
+      "volume": 2193787,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-24",
+      "close": 45.56,
+      "volume": 1903740,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-25",
+      "close": 46.32,
+      "volume": 2630774,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLY",
+      "date": "2026-06-26",
+      "close": 47.17,
+      "volume": 5098124,
+      "market_cap": null
+    }
+  ]
+}

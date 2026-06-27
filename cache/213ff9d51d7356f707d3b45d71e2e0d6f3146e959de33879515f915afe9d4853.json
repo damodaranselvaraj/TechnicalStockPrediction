@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582292.211447,
+  "data": [
+    {
+      "ticker": "ALMU",
+      "date": "2026-04-28",
+      "close": 18.91,
+      "volume": 1715880,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-04-29",
+      "close": 19.17,
+      "volume": 865904,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-04-30",
+      "close": 23.29,
+      "volume": 1996903,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-01",
+      "close": 25.58,
+      "volume": 2298008,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-04",
+      "close": 22.96,
+      "volume": 2307609,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-05",
+      "close": 27.375,
+      "volume": 2721031,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-06",
+      "close": 28.425,
+      "volume": 2195600,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-07",
+      "close": 23.97,
+      "volume": 2020638,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-08",
+      "close": 24.41,
+      "volume": 1226028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-11",
+      "close": 28.18,
+      "volume": 2061230,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-12",
+      "close": 27.11,
+      "volume": 1670316,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-13",
+      "close": 31.49,
+      "volume": 2971349,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-14",
+      "close": 26.65,
+      "volume": 5236312,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-15",
+      "close": 24.86,
+      "volume": 1960750,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-18",
+      "close": 20.76,
+      "volume": 2066688,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-19",
+      "close": 21.935,
+      "volume": 1626469,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-20",
+      "close": 20.95,
+      "volume": 1507625,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-21",
+      "close": 23.31,
+      "volume": 1703003,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-22",
+      "close": 22.64,
+      "volume": 983595,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-26",
+      "close": 24.36,
+      "volume": 1944667,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-27",
+      "close": 23.17,
+      "volume": 949181,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-28",
+      "close": 23.09,
+      "volume": 1021095,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-05-29",
+      "close": 21.58,
+      "volume": 1324695,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-01",
+      "close": 26.21,
+      "volume": 2285565,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-02",
+      "close": 26.56,
+      "volume": 1812285,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-03",
+      "close": 26.8,
+      "volume": 1353771,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-04",
+      "close": 27.21,
+      "volume": 1030179,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-05",
+      "close": 22.59,
+      "volume": 1379534,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-08",
+      "close": 24.49,
+      "volume": 882816,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-09",
+      "close": 22.56,
+      "volume": 1307591,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-10",
+      "close": 22.3,
+      "volume": 1019169,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-11",
+      "close": 24.84,
+      "volume": 880522,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-12",
+      "close": 25.2,
+      "volume": 830526,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-15",
+      "close": 24.93,
+      "volume": 1060449,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-16",
+      "close": 23.62,
+      "volume": 598734,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-17",
+      "close": 24.86,
+      "volume": 593281,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-18",
+      "close": 24.19,
+      "volume": 739386,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-22",
+      "close": 23.345,
+      "volume": 845067,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-23",
+      "close": 21.84,
+      "volume": 628748,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-24",
+      "close": 21.025,
+      "volume": 826455,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-25",
+      "close": 20.4,
+      "volume": 693103,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALMU",
+      "date": "2026-06-26",
+      "close": 20.02,
+      "volume": 888188,
+      "market_cap": null
+    }
+  ]
+}

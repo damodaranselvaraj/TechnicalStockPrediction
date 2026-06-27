@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581088.1784585,
+  "data": [
+    {
+      "ticker": "AFRI",
+      "date": "2026-04-28",
+      "close": 10.08,
+      "volume": 6353,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-04-29",
+      "close": 10.09,
+      "volume": 23372,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-04-30",
+      "close": 10.0,
+      "volume": 28170,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-01",
+      "close": 10.2,
+      "volume": 24246,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-04",
+      "close": 9.95,
+      "volume": 10980,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-05",
+      "close": 10.0,
+      "volume": 4710,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-06",
+      "close": 10.18,
+      "volume": 20998,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-07",
+      "close": 10.05,
+      "volume": 13067,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-08",
+      "close": 10.16,
+      "volume": 36135,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-11",
+      "close": 10.0,
+      "volume": 32864,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-12",
+      "close": 10.02,
+      "volume": 55185,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-13",
+      "close": 10.1,
+      "volume": 22354,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-14",
+      "close": 10.2,
+      "volume": 30358,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-15",
+      "close": 10.0,
+      "volume": 9229,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-18",
+      "close": 10.04,
+      "volume": 3055,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-19",
+      "close": 10.12,
+      "volume": 53465,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-20",
+      "close": 10.01,
+      "volume": 10891,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-21",
+      "close": 10.04,
+      "volume": 7161,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-22",
+      "close": 9.87,
+      "volume": 14717,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-26",
+      "close": 10.05,
+      "volume": 11266,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-27",
+      "close": 10.03,
+      "volume": 5178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-28",
+      "close": 10.05,
+      "volume": 4384,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-05-29",
+      "close": 10.17,
+      "volume": 7351,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-01",
+      "close": 9.98,
+      "volume": 24365,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-02",
+      "close": 9.91,
+      "volume": 10402,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-03",
+      "close": 9.92,
+      "volume": 6828,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-04",
+      "close": 9.95,
+      "volume": 6468,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-05",
+      "close": 9.78,
+      "volume": 15752,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-08",
+      "close": 9.89,
+      "volume": 4628,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-09",
+      "close": 9.93,
+      "volume": 11336,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-10",
+      "close": 9.97,
+      "volume": 9550,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-11",
+      "close": 9.98,
+      "volume": 12949,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-12",
+      "close": 10.0,
+      "volume": 10948,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-15",
+      "close": 10.0,
+      "volume": 11878,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-16",
+      "close": 9.97,
+      "volume": 10021,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-17",
+      "close": 9.96,
+      "volume": 6568,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-18",
+      "close": 10.05,
+      "volume": 23198,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-22",
+      "close": 9.95,
+      "volume": 7289,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-23",
+      "close": 10.03,
+      "volume": 6758,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-24",
+      "close": 10.13,
+      "volume": 14448,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-25",
+      "close": 10.05,
+      "volume": 7007,
+      "market_cap": null
+    },
+    {
+      "ticker": "AFRI",
+      "date": "2026-06-26",
+      "close": 10.2,
+      "volume": 392745,
+      "market_cap": null
+    }
+  ]
+}

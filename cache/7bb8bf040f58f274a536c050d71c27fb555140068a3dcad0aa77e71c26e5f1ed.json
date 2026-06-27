@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580843.1881084,
+  "data": [
+    {
+      "ticker": "AEHL",
+      "date": "2026-04-28",
+      "close": 0.5138,
+      "volume": 99633,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-04-29",
+      "close": 0.5075,
+      "volume": 41028,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-04-30",
+      "close": 0.508,
+      "volume": 60928,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-01",
+      "close": 0.5079,
+      "volume": 49190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-04",
+      "close": 0.5075,
+      "volume": 104913,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-05",
+      "close": 0.5044,
+      "volume": 94785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-06",
+      "close": 0.492,
+      "volume": 54803,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-07",
+      "close": 0.5099,
+      "volume": 96511,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-08",
+      "close": 1.2,
+      "volume": 322293055,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-11",
+      "close": 1.43,
+      "volume": 50989741,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-12",
+      "close": 2.11,
+      "volume": 49772939,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-13",
+      "close": 3.62,
+      "volume": 81038486,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-14",
+      "close": 4.53,
+      "volume": 39537515,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-15",
+      "close": 3.61,
+      "volume": 4633707,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-18",
+      "close": 3.84,
+      "volume": 2949364,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-19",
+      "close": 3.74,
+      "volume": 1816623,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-20",
+      "close": 2.91,
+      "volume": 932322,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-21",
+      "close": 1.97,
+      "volume": 1499962,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-22",
+      "close": 1.51,
+      "volume": 804066,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-26",
+      "close": 1.55,
+      "volume": 2855108,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-27",
+      "close": 1.3,
+      "volume": 604370,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-28",
+      "close": 1.26,
+      "volume": 1371102,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-05-29",
+      "close": 1.22,
+      "volume": 668762,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-01",
+      "close": 1.14,
+      "volume": 456549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-02",
+      "close": 1.11,
+      "volume": 171521,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-03",
+      "close": 1.17,
+      "volume": 568655,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-04",
+      "close": 1.07,
+      "volume": 342951,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-05",
+      "close": 1.02,
+      "volume": 1241696,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-08",
+      "close": 1.1,
+      "volume": 1143700,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-09",
+      "close": 1.02,
+      "volume": 286285,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-10",
+      "close": 1.2,
+      "volume": 1339398,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-11",
+      "close": 1.11,
+      "volume": 203499,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-12",
+      "close": 1.04,
+      "volume": 135888,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-15",
+      "close": 1.04,
+      "volume": 146596,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-16",
+      "close": 1.04,
+      "volume": 197581,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-17",
+      "close": 1.02,
+      "volume": 86505,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-18",
+      "close": 1.0,
+      "volume": 289716,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-22",
+      "close": 1.0,
+      "volume": 130709,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-23",
+      "close": 1.02,
+      "volume": 138274,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-24",
+      "close": 1.08,
+      "volume": 297874,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-25",
+      "close": 1.02,
+      "volume": 103182,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEHL",
+      "date": "2026-06-26",
+      "close": 1.07,
+      "volume": 77345,
+      "market_cap": null
+    }
+  ]
+}

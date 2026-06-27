@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580547.4796612,
+  "data": [
+    {
+      "ticker": "ADCT",
+      "date": "2026-04-28",
+      "close": 3.77,
+      "volume": 701403,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-04-29",
+      "close": 3.78,
+      "volume": 946804,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-04-30",
+      "close": 3.78,
+      "volume": 821952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-01",
+      "close": 3.83,
+      "volume": 979903,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-04",
+      "close": 3.68,
+      "volume": 1842474,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-05",
+      "close": 3.76,
+      "volume": 2158277,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-06",
+      "close": 3.86,
+      "volume": 2630420,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-07",
+      "close": 3.75,
+      "volume": 1408378,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-08",
+      "close": 3.5,
+      "volume": 1632490,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-11",
+      "close": 3.48,
+      "volume": 1100240,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-12",
+      "close": 3.43,
+      "volume": 1201444,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-13",
+      "close": 3.48,
+      "volume": 1048156,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-14",
+      "close": 3.36,
+      "volume": 903984,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-15",
+      "close": 3.25,
+      "volume": 1103265,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-18",
+      "close": 3.17,
+      "volume": 1434553,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-19",
+      "close": 3.14,
+      "volume": 885284,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-20",
+      "close": 3.24,
+      "volume": 664922,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-21",
+      "close": 3.4,
+      "volume": 862217,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-22",
+      "close": 3.39,
+      "volume": 648500,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-26",
+      "close": 3.51,
+      "volume": 793909,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-27",
+      "close": 3.43,
+      "volume": 602781,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-28",
+      "close": 3.45,
+      "volume": 454767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-05-29",
+      "close": 3.4,
+      "volume": 689879,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-01",
+      "close": 3.4,
+      "volume": 620444,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-02",
+      "close": 3.17,
+      "volume": 796769,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-03",
+      "close": 3.08,
+      "volume": 1648295,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-04",
+      "close": 1.32,
+      "volume": 12639784,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-05",
+      "close": 1.03,
+      "volume": 7646246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-08",
+      "close": 0.9777,
+      "volume": 12492750,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-09",
+      "close": 1.1,
+      "volume": 8628894,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-10",
+      "close": 1.1,
+      "volume": 3106586,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-11",
+      "close": 1.06,
+      "volume": 1614428,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-12",
+      "close": 1.05,
+      "volume": 1552071,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-15",
+      "close": 1.05,
+      "volume": 1851125,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-16",
+      "close": 0.9963,
+      "volume": 1284089,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-17",
+      "close": 1.11,
+      "volume": 2078345,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-18",
+      "close": 1.09,
+      "volume": 1725034,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-22",
+      "close": 1.09,
+      "volume": 1049831,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-23",
+      "close": 1.15,
+      "volume": 1132709,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-24",
+      "close": 1.07,
+      "volume": 2259007,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-25",
+      "close": 1.04,
+      "volume": 1730608,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADCT",
+      "date": "2026-06-26",
+      "close": 1.02,
+      "volume": 4447685,
+      "market_cap": null
+    }
+  ]
+}

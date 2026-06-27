@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580004.760128,
+  "data": [
+    {
+      "ticker": "ACCS",
+      "date": "2026-04-28",
+      "close": 7.945,
+      "volume": 2824,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-04-29",
+      "close": 8.129,
+      "volume": 22384,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-04-30",
+      "close": 7.9,
+      "volume": 27185,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-01",
+      "close": 8.27,
+      "volume": 3872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-04",
+      "close": 8.41,
+      "volume": 4196,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-05",
+      "close": 8.305,
+      "volume": 3458,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-06",
+      "close": 8.26,
+      "volume": 7511,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-07",
+      "close": 8.426,
+      "volume": 7962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-08",
+      "close": 8.185,
+      "volume": 2188,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-11",
+      "close": 7.872,
+      "volume": 12574,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-12",
+      "close": 8.11,
+      "volume": 17964,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-13",
+      "close": 6.93,
+      "volume": 24531,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-14",
+      "close": 6.9,
+      "volume": 7609,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-15",
+      "close": 6.69,
+      "volume": 24648,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-18",
+      "close": 6.66,
+      "volume": 21731,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-19",
+      "close": 6.45,
+      "volume": 50214,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-20",
+      "close": 6.355,
+      "volume": 5015,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-21",
+      "close": 6.4,
+      "volume": 7112,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-22",
+      "close": 6.48,
+      "volume": 12309,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-26",
+      "close": 6.15,
+      "volume": 23409,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-27",
+      "close": 6.44,
+      "volume": 26134,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-28",
+      "close": 6.32,
+      "volume": 12018,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-05-29",
+      "close": 6.46,
+      "volume": 16598,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-01",
+      "close": 6.24,
+      "volume": 14298,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-02",
+      "close": 6.16,
+      "volume": 5256,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-03",
+      "close": 6.2,
+      "volume": 20166,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-04",
+      "close": 6.29,
+      "volume": 4642,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-05",
+      "close": 6.0321,
+      "volume": 18356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-08",
+      "close": 5.8715,
+      "volume": 18899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-09",
+      "close": 6.04,
+      "volume": 2516,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-10",
+      "close": 6.2,
+      "volume": 13786,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-11",
+      "close": 6.41,
+      "volume": 13238,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-12",
+      "close": 6.37,
+      "volume": 2465,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-15",
+      "close": 6.01,
+      "volume": 14480,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-16",
+      "close": 5.91,
+      "volume": 19221,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-17",
+      "close": 6.2,
+      "volume": 27439,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-18",
+      "close": 5.8,
+      "volume": 79928,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-22",
+      "close": 6.09,
+      "volume": 17174,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-23",
+      "close": 6.62,
+      "volume": 32455,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-24",
+      "close": 6.7,
+      "volume": 31271,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-25",
+      "close": 6.5,
+      "volume": 10163,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCS",
+      "date": "2026-06-26",
+      "close": 6.84,
+      "volume": 18056,
+      "market_cap": null
+    }
+  ]
+}

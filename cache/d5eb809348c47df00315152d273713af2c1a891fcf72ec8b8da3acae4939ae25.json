@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583113.0278742,
+  "data": [
+    {
+      "ticker": "ALVO",
+      "date": "2026-04-28",
+      "close": 3.52,
+      "volume": 509372,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-04-29",
+      "close": 3.3,
+      "volume": 407277,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-04-30",
+      "close": 3.34,
+      "volume": 246982,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-01",
+      "close": 3.46,
+      "volume": 184258,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-04",
+      "close": 3.52,
+      "volume": 155120,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-05",
+      "close": 3.5,
+      "volume": 208436,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-06",
+      "close": 3.57,
+      "volume": 472940,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-07",
+      "close": 3.2,
+      "volume": 716609,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-08",
+      "close": 3.26,
+      "volume": 469973,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-11",
+      "close": 3.59,
+      "volume": 606803,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-12",
+      "close": 3.55,
+      "volume": 377370,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-13",
+      "close": 3.67,
+      "volume": 528253,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-14",
+      "close": 3.43,
+      "volume": 342349,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-15",
+      "close": 3.31,
+      "volume": 683785,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-18",
+      "close": 3.25,
+      "volume": 361832,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-19",
+      "close": 3.28,
+      "volume": 277555,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-20",
+      "close": 3.3,
+      "volume": 423289,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-21",
+      "close": 3.38,
+      "volume": 672637,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-22",
+      "close": 3.34,
+      "volume": 197598,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-26",
+      "close": 3.42,
+      "volume": 468893,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-27",
+      "close": 3.44,
+      "volume": 331551,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-28",
+      "close": 3.43,
+      "volume": 401747,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-05-29",
+      "close": 3.36,
+      "volume": 699179,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-01",
+      "close": 3.22,
+      "volume": 754146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-02",
+      "close": 3.0,
+      "volume": 1311140,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-03",
+      "close": 3.14,
+      "volume": 637459,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-04",
+      "close": 3.74,
+      "volume": 1483037,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-05",
+      "close": 3.54,
+      "volume": 694104,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-08",
+      "close": 4.24,
+      "volume": 2265909,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-09",
+      "close": 4.16,
+      "volume": 1431206,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-10",
+      "close": 4.14,
+      "volume": 617621,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-11",
+      "close": 4.22,
+      "volume": 896655,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-12",
+      "close": 4.17,
+      "volume": 533765,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-15",
+      "close": 4.24,
+      "volume": 641310,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-16",
+      "close": 3.87,
+      "volume": 5493541,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-17",
+      "close": 3.915,
+      "volume": 882238,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-18",
+      "close": 3.92,
+      "volume": 1080458,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-22",
+      "close": 3.65,
+      "volume": 1012041,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-23",
+      "close": 3.7,
+      "volume": 787899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-24",
+      "close": 3.7,
+      "volume": 787083,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-25",
+      "close": 3.48,
+      "volume": 1088290,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALVO",
+      "date": "2026-06-26",
+      "close": 3.68,
+      "volume": 991865,
+      "market_cap": null
+    }
+  ]
+}

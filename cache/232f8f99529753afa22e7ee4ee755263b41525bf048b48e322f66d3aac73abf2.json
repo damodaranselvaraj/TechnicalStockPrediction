@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583661.3351114,
+  "data": [
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-28",
+      "close": 259.7,
+      "volume": 42204447,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-29",
+      "close": 263.04,
+      "volume": 72367910,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-04-30",
+      "close": 265.06,
+      "volume": 100974867,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-01",
+      "close": 268.26,
+      "volume": 50825231,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-04",
+      "close": 272.05,
+      "volume": 49083734,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-05",
+      "close": 273.55,
+      "volume": 41908529,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-06",
+      "close": 274.99,
+      "volume": 44551955,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-07",
+      "close": 271.17,
+      "volume": 35892879,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-08",
+      "close": 272.68,
+      "volume": 34732681,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-11",
+      "close": 268.99,
+      "volume": 38176696,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-12",
+      "close": 265.82,
+      "volume": 36776221,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-13",
+      "close": 270.13,
+      "volume": 39670915,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-14",
+      "close": 267.22,
+      "volume": 31338435,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-15",
+      "close": 264.14,
+      "volume": 40770344,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-18",
+      "close": 264.86,
+      "volume": 33690787,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-19",
+      "close": 259.34,
+      "volume": 40340697,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-20",
+      "close": 265.01,
+      "volume": 34933152,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-21",
+      "close": 268.46,
+      "volume": 36591743,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-22",
+      "close": 266.32,
+      "volume": 27535526,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-26",
+      "close": 265.29,
+      "volume": 38028118,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-27",
+      "close": 271.85,
+      "volume": 40061864,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-28",
+      "close": 274.0,
+      "volume": 40630385,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-05-29",
+      "close": 270.64,
+      "volume": 54749561,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-01",
+      "close": 261.26,
+      "volume": 53604380,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-02",
+      "close": 256.52,
+      "volume": 41810982,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-03",
+      "close": 250.02,
+      "volume": 51394191,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-04",
+      "close": 253.79,
+      "volume": 35609769,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-05",
+      "close": 246.03,
+      "volume": 55607844,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-08",
+      "close": 245.22,
+      "volume": 33899525,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-09",
+      "close": 244.19,
+      "volume": 44425363,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-10",
+      "close": 238.0,
+      "volume": 38590237,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-11",
+      "close": 241.51,
+      "volume": 41335399,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-12",
+      "close": 238.55,
+      "volume": 51251141,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-15",
+      "close": 246.02,
+      "volume": 41711576,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-16",
+      "close": 246.0,
+      "volume": 35187406,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-17",
+      "close": 237.5,
+      "volume": 44780767,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-18",
+      "close": 244.39,
+      "volume": 75624415,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-22",
+      "close": 232.79,
+      "volume": 68388526,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-23",
+      "close": 234.11,
+      "volume": 60492560,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-24",
+      "close": 234.27,
+      "volume": 70282581,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-25",
+      "close": 227.01,
+      "volume": 77858478,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-06-26",
+      "close": 232.69,
+      "volume": 248372085,
+      "market_cap": null
+    }
+  ]
+}

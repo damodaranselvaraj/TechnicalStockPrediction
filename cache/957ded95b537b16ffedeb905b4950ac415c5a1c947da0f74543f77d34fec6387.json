@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582228.2669423,
+  "data": [
+    {
+      "ticker": "ALLO",
+      "date": "2026-04-28",
+      "close": 2.19,
+      "volume": 6250695,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-04-29",
+      "close": 2.11,
+      "volume": 6518228,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-04-30",
+      "close": 2.13,
+      "volume": 5045224,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-01",
+      "close": 2.15,
+      "volume": 4520799,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-04",
+      "close": 2.26,
+      "volume": 7509549,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-05",
+      "close": 2.17,
+      "volume": 5831796,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-06",
+      "close": 2.31,
+      "volume": 7352979,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-07",
+      "close": 2.27,
+      "volume": 5680658,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-08",
+      "close": 2.28,
+      "volume": 4476509,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-11",
+      "close": 2.28,
+      "volume": 4503825,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-12",
+      "close": 2.3,
+      "volume": 10034074,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-13",
+      "close": 2.33,
+      "volume": 6459239,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-14",
+      "close": 2.14,
+      "volume": 9164513,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-15",
+      "close": 2.0,
+      "volume": 7668856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-18",
+      "close": 1.94,
+      "volume": 6373759,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-19",
+      "close": 1.89,
+      "volume": 7155270,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-20",
+      "close": 1.9,
+      "volume": 5201370,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-21",
+      "close": 1.96,
+      "volume": 4333895,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-22",
+      "close": 2.0,
+      "volume": 4127266,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-26",
+      "close": 2.12,
+      "volume": 4770340,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-27",
+      "close": 2.25,
+      "volume": 10690278,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-28",
+      "close": 2.25,
+      "volume": 6515390,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-05-29",
+      "close": 2.17,
+      "volume": 10289549,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-01",
+      "close": 2.15,
+      "volume": 8548525,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-02",
+      "close": 2.05,
+      "volume": 7373806,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-03",
+      "close": 2.0,
+      "volume": 9058858,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-04",
+      "close": 2.04,
+      "volume": 7340789,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-05",
+      "close": 1.88,
+      "volume": 7989079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-08",
+      "close": 1.85,
+      "volume": 9264181,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-09",
+      "close": 1.82,
+      "volume": 7723891,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-10",
+      "close": 1.78,
+      "volume": 7943853,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-11",
+      "close": 1.88,
+      "volume": 6102343,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-12",
+      "close": 1.9,
+      "volume": 8642431,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-15",
+      "close": 1.94,
+      "volume": 5800150,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-16",
+      "close": 1.9,
+      "volume": 5045927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-17",
+      "close": 1.96,
+      "volume": 6362245,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-18",
+      "close": 2.0,
+      "volume": 23548239,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-22",
+      "close": 2.1,
+      "volume": 6573187,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-23",
+      "close": 2.07,
+      "volume": 4811703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-24",
+      "close": 2.05,
+      "volume": 9550777,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-25",
+      "close": 2.06,
+      "volume": 9354159,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALLO",
+      "date": "2026-06-26",
+      "close": 2.13,
+      "volume": 25919246,
+      "market_cap": null
+    }
+  ]
+}

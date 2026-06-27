@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581624.4594197,
+  "data": [
+    {
+      "ticker": "AIIO",
+      "date": "2026-04-28",
+      "close": 0.647,
+      "volume": 88707,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-04-29",
+      "close": 0.5898,
+      "volume": 132197,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-04-30",
+      "close": 0.6249,
+      "volume": 218119,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-01",
+      "close": 0.6163,
+      "volume": 162785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-04",
+      "close": 0.6215,
+      "volume": 177665,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-05",
+      "close": 0.602,
+      "volume": 106529,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-06",
+      "close": 0.5956,
+      "volume": 135272,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-07",
+      "close": 0.5892,
+      "volume": 19129625,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-08",
+      "close": 0.86,
+      "volume": 261482059,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-11",
+      "close": 1.13,
+      "volume": 20933927,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-12",
+      "close": 1.28,
+      "volume": 20281732,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-13",
+      "close": 2.61,
+      "volume": 85701892,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-14",
+      "close": 5.64,
+      "volume": 166489485,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-15",
+      "close": 4.02,
+      "volume": 26663872,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-18",
+      "close": 5.6,
+      "volume": 47651103,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-19",
+      "close": 4.24,
+      "volume": 12359432,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-20",
+      "close": 3.78,
+      "volume": 6594383,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-21",
+      "close": 3.23,
+      "volume": 7958174,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-22",
+      "close": 2.58,
+      "volume": 4968850,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-26",
+      "close": 3.06,
+      "volume": 15988182,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-27",
+      "close": 2.87,
+      "volume": 4374009,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-28",
+      "close": 2.71,
+      "volume": 2074283,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-05-29",
+      "close": 2.37,
+      "volume": 2780219,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-01",
+      "close": 2.92,
+      "volume": 39019716,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-02",
+      "close": 2.76,
+      "volume": 5017140,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-03",
+      "close": 2.82,
+      "volume": 2581809,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-04",
+      "close": 3.2,
+      "volume": 4133713,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-05",
+      "close": 2.94,
+      "volume": 1727189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-08",
+      "close": 2.7,
+      "volume": 1359661,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-09",
+      "close": 2.83,
+      "volume": 2680069,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-10",
+      "close": 2.81,
+      "volume": 1594226,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-11",
+      "close": 3.02,
+      "volume": 1824482,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-12",
+      "close": 2.72,
+      "volume": 1518849,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-15",
+      "close": 2.76,
+      "volume": 1133254,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-16",
+      "close": 2.53,
+      "volume": 1287610,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-17",
+      "close": 2.52,
+      "volume": 760755,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-18",
+      "close": 2.98,
+      "volume": 6504933,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-22",
+      "close": 3.21,
+      "volume": 4056135,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-23",
+      "close": 3.16,
+      "volume": 1948794,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-24",
+      "close": 3.04,
+      "volume": 2076033,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-25",
+      "close": 3.9,
+      "volume": 13308802,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIIO",
+      "date": "2026-06-26",
+      "close": 4.37,
+      "volume": 5988767,
+      "market_cap": null
+    }
+  ]
+}

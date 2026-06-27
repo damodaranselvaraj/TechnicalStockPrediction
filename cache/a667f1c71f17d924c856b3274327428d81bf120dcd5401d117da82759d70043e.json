@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583765.9717665,
+  "data": [
+    {
+      "ticker": "ANET",
+      "date": "2026-04-28",
+      "close": 165.29,
+      "volume": 7414052,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-04-29",
+      "close": 168.68,
+      "volume": 6270538,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-04-30",
+      "close": 172.71,
+      "volume": 6141684,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-01",
+      "close": 172.7,
+      "volume": 7652433,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-04",
+      "close": 172.62,
+      "volume": 7167905,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-05",
+      "close": 170.22,
+      "volume": 15684758,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-06",
+      "close": 147.06,
+      "volume": 35627189,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-07",
+      "close": 141.75,
+      "volume": 18255654,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-08",
+      "close": 141.77,
+      "volume": 20371603,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-11",
+      "close": 136.43,
+      "volume": 18520885,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-12",
+      "close": 142.54,
+      "volume": 12796118,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-13",
+      "close": 140.69,
+      "volume": 14164576,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-14",
+      "close": 147.81,
+      "volume": 15728189,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-15",
+      "close": 141.97,
+      "volume": 10833005,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-18",
+      "close": 141.71,
+      "volume": 8634498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-19",
+      "close": 141.58,
+      "volume": 8800776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-20",
+      "close": 140.49,
+      "volume": 9617034,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-21",
+      "close": 148.59,
+      "volume": 11620557,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-22",
+      "close": 154.03,
+      "volume": 10562370,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-26",
+      "close": 158.01,
+      "volume": 11835307,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-27",
+      "close": 154.31,
+      "volume": 6990659,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-28",
+      "close": 155.27,
+      "volume": 7194331,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-05-29",
+      "close": 159.47,
+      "volume": 15393768,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-01",
+      "close": 170.68,
+      "volume": 9991468,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-02",
+      "close": 175.33,
+      "volume": 9144322,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-03",
+      "close": 174.37,
+      "volume": 8069719,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-04",
+      "close": 166.01,
+      "volume": 10213951,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-05",
+      "close": 154.27,
+      "volume": 9094700,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-08",
+      "close": 156.4,
+      "volume": 6043132,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-09",
+      "close": 152.16,
+      "volume": 7334063,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-10",
+      "close": 151.76,
+      "volume": 6867366,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-11",
+      "close": 156.4,
+      "volume": 5326676,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-12",
+      "close": 163.24,
+      "volume": 6052481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-15",
+      "close": 169.09,
+      "volume": 7240757,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-16",
+      "close": 168.01,
+      "volume": 8090874,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-17",
+      "close": 164.93,
+      "volume": 6229503,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-18",
+      "close": 169.67,
+      "volume": 11130444,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-22",
+      "close": 174.56,
+      "volume": 9494374,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-23",
+      "close": 162.2,
+      "volume": 7770051,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-24",
+      "close": 161.74,
+      "volume": 6350625,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-25",
+      "close": 165.45,
+      "volume": 8231153,
+      "market_cap": null
+    },
+    {
+      "ticker": "ANET",
+      "date": "2026-06-26",
+      "close": 157.6,
+      "volume": 11865246,
+      "market_cap": null
+    }
+  ]
+}

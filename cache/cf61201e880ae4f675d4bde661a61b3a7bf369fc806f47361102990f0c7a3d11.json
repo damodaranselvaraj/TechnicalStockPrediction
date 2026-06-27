@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581390.6883168,
+  "data": [
+    {
+      "ticker": "AHMA",
+      "date": "2026-04-28",
+      "close": 1.02,
+      "volume": 97765,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-04-29",
+      "close": 1.02,
+      "volume": 85916,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-04-30",
+      "close": 1.12,
+      "volume": 211842,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-01",
+      "close": 1.16,
+      "volume": 145456,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-04",
+      "close": 1.12,
+      "volume": 91001,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-05",
+      "close": 1.1,
+      "volume": 87497,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-06",
+      "close": 1.6,
+      "volume": 85656862,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-07",
+      "close": 1.76,
+      "volume": 4310223,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-08",
+      "close": 1.41,
+      "volume": 752634,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-11",
+      "close": 1.25,
+      "volume": 365729,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-12",
+      "close": 1.23,
+      "volume": 318400,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-13",
+      "close": 1.23,
+      "volume": 137091,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-14",
+      "close": 1.15,
+      "volume": 169986,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-15",
+      "close": 1.19,
+      "volume": 122671,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-18",
+      "close": 1.15,
+      "volume": 95420,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-19",
+      "close": 1.15,
+      "volume": 122772,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-20",
+      "close": 1.1,
+      "volume": 149902,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-21",
+      "close": 1.13,
+      "volume": 77677,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-22",
+      "close": 1.15,
+      "volume": 129459,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-26",
+      "close": 1.14,
+      "volume": 105238,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-27",
+      "close": 1.23,
+      "volume": 356866,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-28",
+      "close": 1.2,
+      "volume": 120838,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-05-29",
+      "close": 1.2,
+      "volume": 133951,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-01",
+      "close": 1.26,
+      "volume": 109785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-02",
+      "close": 1.2,
+      "volume": 144773,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-03",
+      "close": 1.06,
+      "volume": 159518,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-04",
+      "close": 1.06,
+      "volume": 92296,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-05",
+      "close": 1.03,
+      "volume": 105250,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-08",
+      "close": 1.08,
+      "volume": 117792,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-09",
+      "close": 1.47,
+      "volume": 73324640,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-10",
+      "close": 1.5,
+      "volume": 1567998,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-11",
+      "close": 1.4,
+      "volume": 366568,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-12",
+      "close": 1.35,
+      "volume": 541410,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-15",
+      "close": 1.93,
+      "volume": 49683660,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-16",
+      "close": 2.69,
+      "volume": 39379293,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-17",
+      "close": 2.51,
+      "volume": 1791186,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-18",
+      "close": 2.37,
+      "volume": 910124,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-22",
+      "close": 1.85,
+      "volume": 540784,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-23",
+      "close": 1.86,
+      "volume": 224335,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-24",
+      "close": 1.94,
+      "volume": 575793,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-25",
+      "close": 1.77,
+      "volume": 140963,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHMA",
+      "date": "2026-06-26",
+      "close": 1.71,
+      "volume": 105573,
+      "market_cap": null
+    }
+  ]
+}

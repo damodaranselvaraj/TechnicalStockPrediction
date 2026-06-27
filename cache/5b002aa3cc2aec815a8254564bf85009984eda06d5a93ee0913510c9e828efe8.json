@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581568.9718783,
+  "data": [
+    {
+      "ticker": "AIHS",
+      "date": "2026-04-28",
+      "close": 1.255,
+      "volume": 11685,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-04-29",
+      "close": 1.2,
+      "volume": 8735,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-04-30",
+      "close": 1.21,
+      "volume": 9148,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-01",
+      "close": 1.1999,
+      "volume": 7484,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-04",
+      "close": 1.17,
+      "volume": 7955,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-05",
+      "close": 1.18,
+      "volume": 5210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-06",
+      "close": 1.21,
+      "volume": 5257,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-07",
+      "close": 1.19,
+      "volume": 5062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-08",
+      "close": 1.18,
+      "volume": 2778,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-11",
+      "close": 1.14,
+      "volume": 4279,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-12",
+      "close": 1.12,
+      "volume": 46666,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-13",
+      "close": 1.08,
+      "volume": 46811,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-14",
+      "close": 1.13,
+      "volume": 6331,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-15",
+      "close": 1.19,
+      "volume": 4904,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-18",
+      "close": 1.18,
+      "volume": 10357,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-19",
+      "close": 1.185,
+      "volume": 3873,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-20",
+      "close": 1.17,
+      "volume": 2695,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-21",
+      "close": 1.185,
+      "volume": 1695,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-22",
+      "close": 1.17,
+      "volume": 13035,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-26",
+      "close": 1.1701,
+      "volume": 19637,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-27",
+      "close": 1.1701,
+      "volume": 1358,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-28",
+      "close": 1.1702,
+      "volume": 4134,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-05-29",
+      "close": 1.17,
+      "volume": 4764,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-01",
+      "close": 1.26,
+      "volume": 8607,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-02",
+      "close": 1.24,
+      "volume": 1616,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-03",
+      "close": 1.175,
+      "volume": 1087,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-04",
+      "close": 1.19,
+      "volume": 3622,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-05",
+      "close": 1.1501,
+      "volume": 2618,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-08",
+      "close": 1.2275,
+      "volume": 27768,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-09",
+      "close": 1.33,
+      "volume": 720509,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-10",
+      "close": 1.44,
+      "volume": 96611,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-11",
+      "close": 1.36,
+      "volume": 39434,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-12",
+      "close": 1.36,
+      "volume": 95574,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-15",
+      "close": 1.34,
+      "volume": 106585,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-16",
+      "close": 1.29,
+      "volume": 34147,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-17",
+      "close": 1.31,
+      "volume": 7141,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-18",
+      "close": 1.39,
+      "volume": 8074,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-22",
+      "close": 1.38,
+      "volume": 35714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-23",
+      "close": 1.31,
+      "volume": 65875,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-24",
+      "close": 1.47,
+      "volume": 276092,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-25",
+      "close": 1.46,
+      "volume": 34824,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIHS",
+      "date": "2026-06-26",
+      "close": 1.42,
+      "volume": 12267,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581633.108316,
+  "data": [
+    {
+      "ticker": "AIN",
+      "date": "2026-04-28",
+      "close": 55.1,
+      "volume": 151238,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-04-29",
+      "close": 58.02,
+      "volume": 470833,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-04-30",
+      "close": 58.04,
+      "volume": 566159,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-01",
+      "close": 58.27,
+      "volume": 273665,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-04",
+      "close": 57.2,
+      "volume": 242386,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-05",
+      "close": 58.48,
+      "volume": 173572,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-06",
+      "close": 60.81,
+      "volume": 150454,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-07",
+      "close": 61.63,
+      "volume": 274887,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-08",
+      "close": 62.55,
+      "volume": 211004,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-11",
+      "close": 61.42,
+      "volume": 283103,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-12",
+      "close": 61.73,
+      "volume": 238453,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-13",
+      "close": 63.27,
+      "volume": 277673,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-14",
+      "close": 63.43,
+      "volume": 196438,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-15",
+      "close": 60.65,
+      "volume": 226391,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-18",
+      "close": 61.17,
+      "volume": 204245,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-19",
+      "close": 60.22,
+      "volume": 181935,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-20",
+      "close": 60.26,
+      "volume": 189236,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-21",
+      "close": 60.96,
+      "volume": 191365,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-22",
+      "close": 62.13,
+      "volume": 155473,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-26",
+      "close": 63.48,
+      "volume": 199712,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-27",
+      "close": 63.74,
+      "volume": 208688,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-28",
+      "close": 64.66,
+      "volume": 193401,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-05-29",
+      "close": 64.69,
+      "volume": 141970,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-01",
+      "close": 63.92,
+      "volume": 225616,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-02",
+      "close": 64.92,
+      "volume": 152038,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-03",
+      "close": 63.78,
+      "volume": 304705,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-04",
+      "close": 68.69,
+      "volume": 354292,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-05",
+      "close": 67.74,
+      "volume": 554748,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-08",
+      "close": 69.1,
+      "volume": 303077,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-09",
+      "close": 69.52,
+      "volume": 229799,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-10",
+      "close": 67.63,
+      "volume": 405623,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-11",
+      "close": 70.95,
+      "volume": 180326,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-12",
+      "close": 70.95,
+      "volume": 308727,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-15",
+      "close": 70.71,
+      "volume": 204660,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-16",
+      "close": 70.29,
+      "volume": 179299,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-17",
+      "close": 70.37,
+      "volume": 306317,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-18",
+      "close": 71.08,
+      "volume": 446594,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-22",
+      "close": 71.99,
+      "volume": 176135,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-23",
+      "close": 70.37,
+      "volume": 152958,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-24",
+      "close": 71.96,
+      "volume": 194276,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-25",
+      "close": 75.06,
+      "volume": 225798,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIN",
+      "date": "2026-06-26",
+      "close": 76.29,
+      "volume": 1012918,
+      "market_cap": null
+    }
+  ]
+}

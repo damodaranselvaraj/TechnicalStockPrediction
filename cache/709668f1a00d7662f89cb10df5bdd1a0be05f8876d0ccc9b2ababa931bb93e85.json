@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583425.570437,
+  "data": [
+    {
+      "ticker": "AMPL",
+      "date": "2026-04-28",
+      "close": 7.06,
+      "volume": 912735,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-04-29",
+      "close": 7.18,
+      "volume": 1006646,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-04-30",
+      "close": 7.11,
+      "volume": 1102582,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-01",
+      "close": 7.79,
+      "volume": 1447280,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-04",
+      "close": 8.04,
+      "volume": 1678169,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-05",
+      "close": 7.95,
+      "volume": 1634290,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-06",
+      "close": 7.52,
+      "volume": 3074966,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-07",
+      "close": 5.91,
+      "volume": 8075126,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-08",
+      "close": 6.39,
+      "volume": 4386960,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-11",
+      "close": 6.36,
+      "volume": 3409070,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-12",
+      "close": 6.18,
+      "volume": 3331021,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-13",
+      "close": 5.98,
+      "volume": 2518651,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-14",
+      "close": 6.13,
+      "volume": 2677520,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-15",
+      "close": 6.06,
+      "volume": 2922850,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-18",
+      "close": 6.35,
+      "volume": 3114989,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-19",
+      "close": 6.36,
+      "volume": 2640210,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-20",
+      "close": 6.49,
+      "volume": 2502336,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-21",
+      "close": 6.52,
+      "volume": 2382472,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-22",
+      "close": 6.7,
+      "volume": 2026868,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-26",
+      "close": 6.84,
+      "volume": 2743796,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-27",
+      "close": 6.88,
+      "volume": 2501453,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-28",
+      "close": 6.88,
+      "volume": 2238599,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-05-29",
+      "close": 7.82,
+      "volume": 5761570,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-01",
+      "close": 8.78,
+      "volume": 4582966,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-02",
+      "close": 8.34,
+      "volume": 3659714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-03",
+      "close": 8.11,
+      "volume": 2634980,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-04",
+      "close": 7.75,
+      "volume": 2661011,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-05",
+      "close": 7.66,
+      "volume": 2847828,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-08",
+      "close": 7.17,
+      "volume": 3888551,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-09",
+      "close": 6.96,
+      "volume": 2528540,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-10",
+      "close": 6.9,
+      "volume": 1881102,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-11",
+      "close": 6.88,
+      "volume": 2062160,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-12",
+      "close": 6.89,
+      "volume": 2427425,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-15",
+      "close": 6.84,
+      "volume": 1583606,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-16",
+      "close": 6.65,
+      "volume": 1921285,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-17",
+      "close": 6.53,
+      "volume": 3615232,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-18",
+      "close": 6.53,
+      "volume": 1771037,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-22",
+      "close": 6.46,
+      "volume": 1606354,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-23",
+      "close": 6.66,
+      "volume": 2070053,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-24",
+      "close": 6.83,
+      "volume": 1848189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-25",
+      "close": 6.76,
+      "volume": 1667185,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMPL",
+      "date": "2026-06-26",
+      "close": 7.41,
+      "volume": 3457490,
+      "market_cap": null
+    }
+  ]
+}

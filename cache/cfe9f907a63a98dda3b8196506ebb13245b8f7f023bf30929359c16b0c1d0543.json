@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581691.2010572,
+  "data": [
+    {
+      "ticker": "AIR",
+      "date": "2026-04-28",
+      "close": 108.86,
+      "volume": 443461,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-04-29",
+      "close": 105.69,
+      "volume": 314680,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-04-30",
+      "close": 110.37,
+      "volume": 368360,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-01",
+      "close": 110.35,
+      "volume": 234133,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-04",
+      "close": 109.56,
+      "volume": 300449,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-05",
+      "close": 111.9,
+      "volume": 246540,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-06",
+      "close": 118.71,
+      "volume": 513841,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-07",
+      "close": 117.82,
+      "volume": 340074,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-08",
+      "close": 117.78,
+      "volume": 487014,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-11",
+      "close": 117.57,
+      "volume": 389841,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-12",
+      "close": 111.51,
+      "volume": 424169,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-13",
+      "close": 107.47,
+      "volume": 585976,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-14",
+      "close": 108.64,
+      "volume": 371611,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-15",
+      "close": 104.55,
+      "volume": 433239,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-18",
+      "close": 103.79,
+      "volume": 350361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-19",
+      "close": 100.89,
+      "volume": 531070,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-20",
+      "close": 107.51,
+      "volume": 523607,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-21",
+      "close": 108.44,
+      "volume": 346489,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-22",
+      "close": 108.41,
+      "volume": 176233,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-26",
+      "close": 112.74,
+      "volume": 224147,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-27",
+      "close": 112.82,
+      "volume": 210322,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-28",
+      "close": 114.97,
+      "volume": 349838,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-05-29",
+      "close": 112.62,
+      "volume": 360734,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-01",
+      "close": 109.99,
+      "volume": 347145,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-02",
+      "close": 110.61,
+      "volume": 293220,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-03",
+      "close": 111.36,
+      "volume": 467727,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-04",
+      "close": 115.53,
+      "volume": 432333,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-05",
+      "close": 116.65,
+      "volume": 359715,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-08",
+      "close": 114.72,
+      "volume": 388168,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-09",
+      "close": 120.13,
+      "volume": 328662,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-10",
+      "close": 117.36,
+      "volume": 369526,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-11",
+      "close": 127.23,
+      "volume": 326048,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-12",
+      "close": 129.01,
+      "volume": 362215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-15",
+      "close": 131.18,
+      "volume": 425057,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-16",
+      "close": 129.96,
+      "volume": 352518,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-17",
+      "close": 132.14,
+      "volume": 412995,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-18",
+      "close": 134.88,
+      "volume": 717187,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-22",
+      "close": 134.28,
+      "volume": 486743,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-23",
+      "close": 132.26,
+      "volume": 322872,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-24",
+      "close": 132.94,
+      "volume": 511797,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-25",
+      "close": 138.51,
+      "volume": 394176,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIR",
+      "date": "2026-06-26",
+      "close": 143.14,
+      "volume": 2143036,
+      "market_cap": null
+    }
+  ]
+}

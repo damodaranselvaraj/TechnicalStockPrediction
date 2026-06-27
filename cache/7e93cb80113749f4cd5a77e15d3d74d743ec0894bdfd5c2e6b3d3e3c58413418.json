@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581146.4301705,
+  "data": [
+    {
+      "ticker": "AGBK",
+      "date": "2026-04-28",
+      "close": 7.52,
+      "volume": 176504,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-04-29",
+      "close": 7.39,
+      "volume": 293136,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-04-30",
+      "close": 7.09,
+      "volume": 886336,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-01",
+      "close": 6.82,
+      "volume": 199701,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-04",
+      "close": 6.81,
+      "volume": 612929,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-05",
+      "close": 6.57,
+      "volume": 1206071,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-06",
+      "close": 6.89,
+      "volume": 931613,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-07",
+      "close": 7.39,
+      "volume": 886982,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-08",
+      "close": 7.01,
+      "volume": 717250,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-11",
+      "close": 7.3,
+      "volume": 522286,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-12",
+      "close": 7.57,
+      "volume": 592376,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-13",
+      "close": 7.18,
+      "volume": 1691042,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-14",
+      "close": 7.12,
+      "volume": 514104,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-15",
+      "close": 7.25,
+      "volume": 346367,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-18",
+      "close": 7.05,
+      "volume": 256513,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-19",
+      "close": 7.0,
+      "volume": 466815,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-20",
+      "close": 7.01,
+      "volume": 251628,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-21",
+      "close": 7.17,
+      "volume": 139702,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-22",
+      "close": 7.11,
+      "volume": 629121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-26",
+      "close": 7.16,
+      "volume": 185858,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-27",
+      "close": 7.26,
+      "volume": 170090,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-28",
+      "close": 7.06,
+      "volume": 209365,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-05-29",
+      "close": 7.2,
+      "volume": 378995,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-01",
+      "close": 7.3,
+      "volume": 244253,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-02",
+      "close": 7.0,
+      "volume": 201177,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-03",
+      "close": 6.76,
+      "volume": 826450,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-04",
+      "close": 6.85,
+      "volume": 487225,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-05",
+      "close": 6.71,
+      "volume": 514016,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-08",
+      "close": 6.37,
+      "volume": 384619,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-09",
+      "close": 6.61,
+      "volume": 290202,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-10",
+      "close": 6.59,
+      "volume": 672676,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-11",
+      "close": 6.86,
+      "volume": 468771,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-12",
+      "close": 7.17,
+      "volume": 236698,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-15",
+      "close": 6.94,
+      "volume": 251802,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-16",
+      "close": 7.0,
+      "volume": 152497,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-17",
+      "close": 7.16,
+      "volume": 186779,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-18",
+      "close": 6.93,
+      "volume": 595468,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-22",
+      "close": 6.94,
+      "volume": 294127,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-23",
+      "close": 6.91,
+      "volume": 222594,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-24",
+      "close": 6.88,
+      "volume": 444414,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-25",
+      "close": 6.87,
+      "volume": 261643,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGBK",
+      "date": "2026-06-26",
+      "close": 6.95,
+      "volume": 421415,
+      "market_cap": null
+    }
+  ]
+}

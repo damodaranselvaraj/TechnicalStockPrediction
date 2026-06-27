@@ -1,0 +1,257 @@
+{
+  "timestamp": 1782582047.9629974,
+  "data": [
+    {
+      "ticker": "ALF",
+      "date": "2026-04-28",
+      "close": 10.81,
+      "volume": 50417,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-04-29",
+      "close": 10.81,
+      "volume": 298870,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-01",
+      "close": 10.81,
+      "volume": 50081,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-04",
+      "close": 10.83,
+      "volume": 1922,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-05",
+      "close": 10.83,
+      "volume": 33566,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-06",
+      "close": 10.835,
+      "volume": 12593,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-07",
+      "close": 10.8,
+      "volume": 5713,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-08",
+      "close": 10.83,
+      "volume": 25141,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-11",
+      "close": 10.85,
+      "volume": 991,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-12",
+      "close": 10.84,
+      "volume": 7694,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-14",
+      "close": 10.84,
+      "volume": 306051,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-15",
+      "close": 10.84,
+      "volume": 8578,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-18",
+      "close": 10.88,
+      "volume": 239,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-19",
+      "close": 10.865,
+      "volume": 138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-20",
+      "close": 10.841,
+      "volume": 161,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-21",
+      "close": 10.865,
+      "volume": 237,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-22",
+      "close": 10.89,
+      "volume": 412861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-26",
+      "close": 10.86,
+      "volume": 188520,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-27",
+      "close": 10.86,
+      "volume": 133290,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-05-29",
+      "close": 10.85,
+      "volume": 1422877,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-01",
+      "close": 10.85,
+      "volume": 553,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-02",
+      "close": 10.85,
+      "volume": 90918,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-03",
+      "close": 10.87,
+      "volume": 554923,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-04",
+      "close": 10.86,
+      "volume": 48872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-05",
+      "close": 10.87,
+      "volume": 4850,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-08",
+      "close": 10.87,
+      "volume": 3948,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-09",
+      "close": 10.86,
+      "volume": 2055,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-10",
+      "close": 10.8,
+      "volume": 2358,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-11",
+      "close": 10.8,
+      "volume": 580,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-12",
+      "close": 10.78,
+      "volume": 1002036,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-15",
+      "close": 10.78,
+      "volume": 14706,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-16",
+      "close": 10.85,
+      "volume": 476,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-17",
+      "close": 10.84,
+      "volume": 1329,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-18",
+      "close": 10.791,
+      "volume": 351,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-22",
+      "close": 10.8,
+      "volume": 2650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALF",
+      "date": "2026-06-25",
+      "close": 10.88,
+      "volume": 190,
+      "market_cap": null
+    }
+  ]
+}

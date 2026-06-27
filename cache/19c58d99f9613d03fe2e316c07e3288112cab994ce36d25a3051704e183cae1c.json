@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583113.9856768,
+  "data": [
+    {
+      "ticker": "ALX",
+      "date": "2026-04-28",
+      "close": 249.08,
+      "volume": 25064,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-04-29",
+      "close": 250.11,
+      "volume": 50367,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-04-30",
+      "close": 251.96,
+      "volume": 30053,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-01",
+      "close": 244.34,
+      "volume": 48922,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-04",
+      "close": 243.82,
+      "volume": 110757,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-05",
+      "close": 251.27,
+      "volume": 52878,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-06",
+      "close": 253.98,
+      "volume": 33116,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-07",
+      "close": 244.75,
+      "volume": 65086,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-08",
+      "close": 246.0,
+      "volume": 34238,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-11",
+      "close": 236.7,
+      "volume": 36344,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-12",
+      "close": 233.13,
+      "volume": 45053,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-13",
+      "close": 226.85,
+      "volume": 29209,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-14",
+      "close": 231.18,
+      "volume": 48736,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-15",
+      "close": 229.88,
+      "volume": 33883,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-18",
+      "close": 236.69,
+      "volume": 44648,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-19",
+      "close": 236.93,
+      "volume": 86696,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-20",
+      "close": 247.08,
+      "volume": 55517,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-21",
+      "close": 250.04,
+      "volume": 44928,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-22",
+      "close": 246.22,
+      "volume": 25776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-26",
+      "close": 252.19,
+      "volume": 31198,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-27",
+      "close": 248.65,
+      "volume": 17175,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-28",
+      "close": 249.77,
+      "volume": 20829,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-05-29",
+      "close": 246.11,
+      "volume": 30479,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-01",
+      "close": 247.05,
+      "volume": 24355,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-02",
+      "close": 246.83,
+      "volume": 21547,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-03",
+      "close": 250.02,
+      "volume": 24071,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-04",
+      "close": 255.94,
+      "volume": 47308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-05",
+      "close": 258.59,
+      "volume": 20208,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-08",
+      "close": 265.73,
+      "volume": 40777,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-09",
+      "close": 265.84,
+      "volume": 113820,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-10",
+      "close": 267.89,
+      "volume": 24094,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-11",
+      "close": 261.22,
+      "volume": 33857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-12",
+      "close": 262.6,
+      "volume": 24217,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-15",
+      "close": 263.05,
+      "volume": 25615,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-16",
+      "close": 257.8,
+      "volume": 57912,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-17",
+      "close": 255.12,
+      "volume": 43234,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-18",
+      "close": 259.37,
+      "volume": 26656,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-22",
+      "close": 261.89,
+      "volume": 17856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-23",
+      "close": 265.44,
+      "volume": 48697,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-24",
+      "close": 265.83,
+      "volume": 26468,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-25",
+      "close": 266.37,
+      "volume": 37667,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALX",
+      "date": "2026-06-26",
+      "close": 274.86,
+      "volume": 64950,
+      "market_cap": null
+    }
+  ]
+}

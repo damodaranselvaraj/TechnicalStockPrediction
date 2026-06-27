@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580186.8116891,
+  "data": [
+    {
+      "ticker": "ACLS",
+      "date": "2026-04-28",
+      "close": 134.02,
+      "volume": 835808,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-04-29",
+      "close": 133.61,
+      "volume": 424646,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-04-30",
+      "close": 139.11,
+      "volume": 798672,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-01",
+      "close": 139.99,
+      "volume": 320655,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-04",
+      "close": 141.87,
+      "volume": 446069,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-05",
+      "close": 139.7,
+      "volume": 1017941,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-06",
+      "close": 171.0,
+      "volume": 1884647,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-07",
+      "close": 158.66,
+      "volume": 1421698,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-08",
+      "close": 163.03,
+      "volume": 1033547,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-11",
+      "close": 165.08,
+      "volume": 639246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-12",
+      "close": 161.64,
+      "volume": 751722,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-13",
+      "close": 162.15,
+      "volume": 573042,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-14",
+      "close": 161.64,
+      "volume": 393553,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-15",
+      "close": 155.18,
+      "volume": 556391,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-18",
+      "close": 146.24,
+      "volume": 609014,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-19",
+      "close": 143.23,
+      "volume": 640445,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-20",
+      "close": 149.56,
+      "volume": 386254,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-21",
+      "close": 152.51,
+      "volume": 349810,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-22",
+      "close": 156.94,
+      "volume": 477373,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-26",
+      "close": 164.27,
+      "volume": 478952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-27",
+      "close": 157.91,
+      "volume": 540072,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-28",
+      "close": 155.55,
+      "volume": 318727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-05-29",
+      "close": 150.41,
+      "volume": 518060,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-01",
+      "close": 150.42,
+      "volume": 417445,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-02",
+      "close": 158.78,
+      "volume": 272315,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-03",
+      "close": 159.19,
+      "volume": 450504,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-04",
+      "close": 161.87,
+      "volume": 719758,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-05",
+      "close": 147.16,
+      "volume": 442016,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-08",
+      "close": 154.76,
+      "volume": 520893,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-09",
+      "close": 164.57,
+      "volume": 1247955,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-10",
+      "close": 157.43,
+      "volume": 822186,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-11",
+      "close": 173.57,
+      "volume": 695870,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-12",
+      "close": 180.12,
+      "volume": 641307,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-15",
+      "close": 191.6,
+      "volume": 1005237,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-16",
+      "close": 176.845,
+      "volume": 661302,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-17",
+      "close": 175.445,
+      "volume": 426657,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-18",
+      "close": 187.53,
+      "volume": 688836,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-22",
+      "close": 183.92,
+      "volume": 503872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-23",
+      "close": 171.06,
+      "volume": 562663,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-24",
+      "close": 168.91,
+      "volume": 541302,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-25",
+      "close": 180.7,
+      "volume": 606199,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACLS",
+      "date": "2026-06-26",
+      "close": 173.23,
+      "volume": 1774869,
+      "market_cap": null
+    }
+  ]
+}

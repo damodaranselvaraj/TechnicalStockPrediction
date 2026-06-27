@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583052.9896858,
+  "data": [
+    {
+      "ticker": "ALTG",
+      "date": "2026-04-28",
+      "close": 8.08,
+      "volume": 176956,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-04-29",
+      "close": 7.45,
+      "volume": 382838,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-04-30",
+      "close": 7.75,
+      "volume": 178782,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-01",
+      "close": 7.98,
+      "volume": 233036,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-04",
+      "close": 7.76,
+      "volume": 218938,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-05",
+      "close": 8.05,
+      "volume": 202498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-06",
+      "close": 8.3,
+      "volume": 244737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-07",
+      "close": 8.19,
+      "volume": 264456,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-08",
+      "close": 7.24,
+      "volume": 1181927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-11",
+      "close": 6.43,
+      "volume": 1310562,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-12",
+      "close": 6.43,
+      "volume": 526462,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-13",
+      "close": 6.51,
+      "volume": 347896,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-14",
+      "close": 6.53,
+      "volume": 176060,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-15",
+      "close": 6.39,
+      "volume": 315206,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-18",
+      "close": 6.49,
+      "volume": 165928,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-19",
+      "close": 5.54,
+      "volume": 403718,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-20",
+      "close": 5.5,
+      "volume": 308522,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-21",
+      "close": 5.04,
+      "volume": 462814,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-22",
+      "close": 5.44,
+      "volume": 390286,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-26",
+      "close": 5.91,
+      "volume": 491662,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-27",
+      "close": 6.46,
+      "volume": 461902,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-28",
+      "close": 6.26,
+      "volume": 543594,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-05-29",
+      "close": 6.16,
+      "volume": 247003,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-01",
+      "close": 6.44,
+      "volume": 273793,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-02",
+      "close": 6.44,
+      "volume": 249843,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-03",
+      "close": 6.36,
+      "volume": 277347,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-04",
+      "close": 6.94,
+      "volume": 264234,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-05",
+      "close": 6.42,
+      "volume": 305534,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-08",
+      "close": 6.43,
+      "volume": 149172,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-09",
+      "close": 6.47,
+      "volume": 177915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-10",
+      "close": 6.42,
+      "volume": 154683,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-11",
+      "close": 6.75,
+      "volume": 231957,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-12",
+      "close": 7.05,
+      "volume": 241733,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-15",
+      "close": 7.12,
+      "volume": 203025,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-16",
+      "close": 7.24,
+      "volume": 302583,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-17",
+      "close": 7.22,
+      "volume": 237287,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-18",
+      "close": 7.67,
+      "volume": 478595,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-22",
+      "close": 7.52,
+      "volume": 221045,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-23",
+      "close": 7.16,
+      "volume": 156666,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-24",
+      "close": 7.2,
+      "volume": 162848,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-25",
+      "close": 7.65,
+      "volume": 225498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALTG",
+      "date": "2026-06-26",
+      "close": 7.39,
+      "volume": 605384,
+      "market_cap": null
+    }
+  ]
+}

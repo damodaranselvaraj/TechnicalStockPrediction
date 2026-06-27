@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580490.297881,
+  "data": [
+    {
+      "ticker": "ADAMO",
+      "date": "2026-04-28",
+      "close": 24.875,
+      "volume": 28131,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-04-29",
+      "close": 24.895,
+      "volume": 11142,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-04-30",
+      "close": 24.97,
+      "volume": 21311,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-01",
+      "close": 25.04,
+      "volume": 32489,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-04",
+      "close": 25.05,
+      "volume": 43246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-05",
+      "close": 25.1209,
+      "volume": 35448,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-06",
+      "close": 25.1236,
+      "volume": 46280,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-07",
+      "close": 25.2,
+      "volume": 20483,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-08",
+      "close": 25.23,
+      "volume": 34042,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-11",
+      "close": 25.3,
+      "volume": 73580,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-12",
+      "close": 25.2788,
+      "volume": 22353,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-13",
+      "close": 25.25,
+      "volume": 5245,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-14",
+      "close": 25.23,
+      "volume": 9352,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-15",
+      "close": 25.31,
+      "volume": 14558,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-18",
+      "close": 25.21,
+      "volume": 11593,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-19",
+      "close": 25.155,
+      "volume": 23691,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-20",
+      "close": 25.11,
+      "volume": 7020,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-21",
+      "close": 25.34,
+      "volume": 10654,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-22",
+      "close": 25.28,
+      "volume": 4430,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-26",
+      "close": 25.21,
+      "volume": 5266,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-27",
+      "close": 25.26,
+      "volume": 2338,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-28",
+      "close": 25.27,
+      "volume": 11282,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-05-29",
+      "close": 25.279,
+      "volume": 3840,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-01",
+      "close": 25.32,
+      "volume": 8804,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-02",
+      "close": 25.38,
+      "volume": 7600,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-03",
+      "close": 25.4,
+      "volume": 11143,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-04",
+      "close": 25.39,
+      "volume": 2733,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-05",
+      "close": 25.36,
+      "volume": 2839,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-08",
+      "close": 25.38,
+      "volume": 4990,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-09",
+      "close": 25.31,
+      "volume": 14986,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-10",
+      "close": 25.335,
+      "volume": 17211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-11",
+      "close": 25.35,
+      "volume": 19302,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-12",
+      "close": 25.305,
+      "volume": 19072,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-15",
+      "close": 24.96,
+      "volume": 37320,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-16",
+      "close": 25.1,
+      "volume": 22417,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-17",
+      "close": 25.1,
+      "volume": 10947,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-18",
+      "close": 25.13,
+      "volume": 19480,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-22",
+      "close": 25.085,
+      "volume": 7534,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-23",
+      "close": 25.06,
+      "volume": 7530,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-24",
+      "close": 25.07,
+      "volume": 11079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-25",
+      "close": 25.15,
+      "volume": 9167,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMO",
+      "date": "2026-06-26",
+      "close": 25.15,
+      "volume": 11167,
+      "market_cap": null
+    }
+  ]
+}

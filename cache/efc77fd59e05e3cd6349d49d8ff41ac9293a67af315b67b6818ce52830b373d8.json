@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782579821.6719368,
+  "data": [
+    {
+      "ticker": "ABM",
+      "date": "2026-04-28",
+      "close": 40.44,
+      "volume": 359091,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-04-29",
+      "close": 39.78,
+      "volume": 331131,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-04-30",
+      "close": 40.8,
+      "volume": 500517,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-01",
+      "close": 40.99,
+      "volume": 330996,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-04",
+      "close": 40.16,
+      "volume": 422190,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-05",
+      "close": 40.7,
+      "volume": 298617,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-06",
+      "close": 40.64,
+      "volume": 347950,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-07",
+      "close": 40.76,
+      "volume": 311666,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-08",
+      "close": 40.2,
+      "volume": 382209,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-11",
+      "close": 39.39,
+      "volume": 370138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-12",
+      "close": 39.25,
+      "volume": 482913,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-13",
+      "close": 38.77,
+      "volume": 467761,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-14",
+      "close": 39.63,
+      "volume": 458365,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-15",
+      "close": 39.38,
+      "volume": 435761,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-18",
+      "close": 40.17,
+      "volume": 374789,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-19",
+      "close": 38.88,
+      "volume": 365766,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-20",
+      "close": 39.55,
+      "volume": 386138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-21",
+      "close": 40.12,
+      "volume": 530471,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-22",
+      "close": 40.19,
+      "volume": 390856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-26",
+      "close": 40.03,
+      "volume": 393542,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-27",
+      "close": 40.02,
+      "volume": 348637,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-28",
+      "close": 39.83,
+      "volume": 380876,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-05-29",
+      "close": 39.06,
+      "volume": 672941,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-01",
+      "close": 39.1,
+      "volume": 721200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-02",
+      "close": 39.35,
+      "volume": 533679,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-03",
+      "close": 39.19,
+      "volume": 562592,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-04",
+      "close": 39.88,
+      "volume": 754481,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-05",
+      "close": 42.54,
+      "volume": 1388106,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-08",
+      "close": 42.43,
+      "volume": 1306693,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-09",
+      "close": 44.22,
+      "volume": 862643,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-10",
+      "close": 44.87,
+      "volume": 831503,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-11",
+      "close": 46.16,
+      "volume": 907727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-12",
+      "close": 45.93,
+      "volume": 1041899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-15",
+      "close": 44.0,
+      "volume": 656787,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-16",
+      "close": 43.98,
+      "volume": 695650,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-17",
+      "close": 43.48,
+      "volume": 816480,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-18",
+      "close": 44.15,
+      "volume": 1026986,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-22",
+      "close": 43.86,
+      "volume": 877952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-23",
+      "close": 43.91,
+      "volume": 545192,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-24",
+      "close": 44.57,
+      "volume": 519974,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-25",
+      "close": 44.83,
+      "volume": 392283,
+      "market_cap": null
+    },
+    {
+      "ticker": "ABM",
+      "date": "2026-06-26",
+      "close": 45.47,
+      "volume": 2385935,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580363.9292996,
+  "data": [
+    {
+      "ticker": "ACTG",
+      "date": "2026-04-28",
+      "close": 4.95,
+      "volume": 160249,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-04-29",
+      "close": 4.96,
+      "volume": 194952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-04-30",
+      "close": 5.08,
+      "volume": 279671,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-01",
+      "close": 5.13,
+      "volume": 184437,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-04",
+      "close": 5.16,
+      "volume": 244051,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-05",
+      "close": 5.12,
+      "volume": 211952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-06",
+      "close": 5.07,
+      "volume": 294101,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-07",
+      "close": 4.705,
+      "volume": 550356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-08",
+      "close": 4.66,
+      "volume": 277420,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-11",
+      "close": 4.64,
+      "volume": 335504,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-12",
+      "close": 4.69,
+      "volume": 239989,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-13",
+      "close": 4.72,
+      "volume": 232597,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-14",
+      "close": 4.67,
+      "volume": 227431,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-15",
+      "close": 4.58,
+      "volume": 179902,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-18",
+      "close": 4.64,
+      "volume": 319508,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-19",
+      "close": 4.59,
+      "volume": 195592,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-20",
+      "close": 4.59,
+      "volume": 154026,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-21",
+      "close": 4.58,
+      "volume": 155680,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-22",
+      "close": 4.66,
+      "volume": 192446,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-26",
+      "close": 4.65,
+      "volume": 196498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-27",
+      "close": 4.67,
+      "volume": 180819,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-28",
+      "close": 4.7,
+      "volume": 142063,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-05-29",
+      "close": 4.65,
+      "volume": 238056,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-01",
+      "close": 4.63,
+      "volume": 180257,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-02",
+      "close": 4.73,
+      "volume": 250584,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-03",
+      "close": 4.64,
+      "volume": 233955,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-04",
+      "close": 4.7,
+      "volume": 227922,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-05",
+      "close": 4.62,
+      "volume": 293890,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-08",
+      "close": 4.64,
+      "volume": 218994,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-09",
+      "close": 4.73,
+      "volume": 341961,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-10",
+      "close": 4.66,
+      "volume": 211833,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-11",
+      "close": 4.66,
+      "volume": 210623,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-12",
+      "close": 4.68,
+      "volume": 222624,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-15",
+      "close": 4.7,
+      "volume": 199241,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-16",
+      "close": 4.68,
+      "volume": 491028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-17",
+      "close": 4.71,
+      "volume": 239033,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-18",
+      "close": 4.86,
+      "volume": 256405,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-22",
+      "close": 4.74,
+      "volume": 172271,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-23",
+      "close": 4.79,
+      "volume": 298755,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-24",
+      "close": 4.7,
+      "volume": 186115,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-25",
+      "close": 4.7,
+      "volume": 129668,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACTG",
+      "date": "2026-06-26",
+      "close": 4.69,
+      "volume": 786735,
+      "market_cap": null
+    }
+  ]
+}

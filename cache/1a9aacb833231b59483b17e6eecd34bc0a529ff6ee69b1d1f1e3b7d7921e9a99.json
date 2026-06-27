@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580246.9198308,
+  "data": [
+    {
+      "ticker": "ACNT",
+      "date": "2026-04-28",
+      "close": 14.7,
+      "volume": 94889,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-04-29",
+      "close": 14.5,
+      "volume": 49736,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-04-30",
+      "close": 14.57,
+      "volume": 56190,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-01",
+      "close": 14.74,
+      "volume": 44572,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-04",
+      "close": 14.92,
+      "volume": 85429,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-05",
+      "close": 14.94,
+      "volume": 57806,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-06",
+      "close": 14.59,
+      "volume": 92238,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-07",
+      "close": 13.39,
+      "volume": 236803,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-08",
+      "close": 13.84,
+      "volume": 91519,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-11",
+      "close": 13.53,
+      "volume": 89013,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-12",
+      "close": 13.76,
+      "volume": 90021,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-13",
+      "close": 13.93,
+      "volume": 48641,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-14",
+      "close": 14.02,
+      "volume": 30437,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-15",
+      "close": 13.9,
+      "volume": 60544,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-18",
+      "close": 14.13,
+      "volume": 52967,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-19",
+      "close": 14.02,
+      "volume": 64074,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-20",
+      "close": 14.16,
+      "volume": 67924,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-21",
+      "close": 14.29,
+      "volume": 51562,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-22",
+      "close": 14.45,
+      "volume": 60245,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-26",
+      "close": 14.21,
+      "volume": 49190,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-27",
+      "close": 14.01,
+      "volume": 54578,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-28",
+      "close": 13.61,
+      "volume": 58396,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-05-29",
+      "close": 13.55,
+      "volume": 80251,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-01",
+      "close": 13.42,
+      "volume": 88635,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-02",
+      "close": 13.71,
+      "volume": 75814,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-03",
+      "close": 13.52,
+      "volume": 63708,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-04",
+      "close": 13.61,
+      "volume": 35354,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-05",
+      "close": 13.55,
+      "volume": 32400,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-08",
+      "close": 13.55,
+      "volume": 54224,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-09",
+      "close": 13.73,
+      "volume": 62536,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-10",
+      "close": 13.76,
+      "volume": 71923,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-11",
+      "close": 13.89,
+      "volume": 60724,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-12",
+      "close": 14.05,
+      "volume": 51943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-15",
+      "close": 13.78,
+      "volume": 52807,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-16",
+      "close": 13.68,
+      "volume": 59830,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-17",
+      "close": 13.84,
+      "volume": 62882,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-18",
+      "close": 13.96,
+      "volume": 67113,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-22",
+      "close": 13.65,
+      "volume": 52831,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-23",
+      "close": 13.97,
+      "volume": 67693,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-24",
+      "close": 14.47,
+      "volume": 167783,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-25",
+      "close": 14.44,
+      "volume": 80825,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACNT",
+      "date": "2026-06-26",
+      "close": 13.9,
+      "volume": 984634,
+      "market_cap": null
+    }
+  ]
+}

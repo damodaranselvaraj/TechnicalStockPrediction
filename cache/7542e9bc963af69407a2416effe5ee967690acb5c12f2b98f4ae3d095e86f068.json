@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782583114.9190457,
+  "data": [
+    {
+      "ticker": "ALXO",
+      "date": "2026-04-28",
+      "close": 1.64,
+      "volume": 768260,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-04-29",
+      "close": 1.58,
+      "volume": 394276,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-04-30",
+      "close": 1.7,
+      "volume": 567302,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-01",
+      "close": 1.69,
+      "volume": 1241028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-04",
+      "close": 1.88,
+      "volume": 708456,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-05",
+      "close": 1.93,
+      "volume": 673239,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-06",
+      "close": 2.09,
+      "volume": 691043,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-07",
+      "close": 1.87,
+      "volume": 652024,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-08",
+      "close": 2.08,
+      "volume": 998765,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-11",
+      "close": 2.08,
+      "volume": 891797,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-12",
+      "close": 2.03,
+      "volume": 595764,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-13",
+      "close": 2.03,
+      "volume": 565063,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-14",
+      "close": 2.04,
+      "volume": 406044,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-15",
+      "close": 2.03,
+      "volume": 468128,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-18",
+      "close": 2.0,
+      "volume": 827334,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-19",
+      "close": 1.96,
+      "volume": 628975,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-20",
+      "close": 1.99,
+      "volume": 438872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-21",
+      "close": 1.99,
+      "volume": 531152,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-22",
+      "close": 1.98,
+      "volume": 1168012,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-26",
+      "close": 1.93,
+      "volume": 2096534,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-27",
+      "close": 1.96,
+      "volume": 4239117,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-28",
+      "close": 1.89,
+      "volume": 1132496,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-05-29",
+      "close": 1.9,
+      "volume": 704830,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-01",
+      "close": 1.8,
+      "volume": 1016290,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-02",
+      "close": 1.78,
+      "volume": 859915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-03",
+      "close": 1.67,
+      "volume": 710233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-04",
+      "close": 1.56,
+      "volume": 2844000,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-05",
+      "close": 1.54,
+      "volume": 858473,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-08",
+      "close": 1.57,
+      "volume": 664068,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-09",
+      "close": 1.55,
+      "volume": 502044,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-10",
+      "close": 1.46,
+      "volume": 708108,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-11",
+      "close": 1.52,
+      "volume": 529233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-12",
+      "close": 1.58,
+      "volume": 642637,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-15",
+      "close": 1.58,
+      "volume": 1638392,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-16",
+      "close": 1.38,
+      "volume": 2946927,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-17",
+      "close": 1.45,
+      "volume": 1294432,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-18",
+      "close": 1.53,
+      "volume": 5048971,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-22",
+      "close": 1.63,
+      "volume": 958625,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-23",
+      "close": 1.76,
+      "volume": 1015691,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-24",
+      "close": 1.79,
+      "volume": 932657,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-25",
+      "close": 1.79,
+      "volume": 936798,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALXO",
+      "date": "2026-06-26",
+      "close": 2.04,
+      "volume": 14472419,
+      "market_cap": null
+    }
+  ]
+}

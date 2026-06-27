@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580911.957635,
+  "data": [
+    {
+      "ticker": "AEP",
+      "date": "2026-04-28",
+      "close": 135.59,
+      "volume": 2367984,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-04-29",
+      "close": 134.44,
+      "volume": 2912721,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-04-30",
+      "close": 137.11,
+      "volume": 3691308,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-01",
+      "close": 136.91,
+      "volume": 2390271,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-04",
+      "close": 134.66,
+      "volume": 3314936,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-05",
+      "close": 137.04,
+      "volume": 4078248,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-06",
+      "close": 132.56,
+      "volume": 4245714,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-07",
+      "close": 131.76,
+      "volume": 3107193,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-08",
+      "close": 130.16,
+      "volume": 2660248,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-11",
+      "close": 130.7,
+      "volume": 3179201,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-12",
+      "close": 131.94,
+      "volume": 2756532,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-13",
+      "close": 127.95,
+      "volume": 15607555,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-14",
+      "close": 128.6,
+      "volume": 6382633,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-15",
+      "close": 125.15,
+      "volume": 9225450,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-18",
+      "close": 127.68,
+      "volume": 5462907,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-19",
+      "close": 128.92,
+      "volume": 4494772,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-20",
+      "close": 128.87,
+      "volume": 5813008,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-21",
+      "close": 129.61,
+      "volume": 5244851,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-22",
+      "close": 131.59,
+      "volume": 3280669,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-26",
+      "close": 130.9,
+      "volume": 5997022,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-27",
+      "close": 129.57,
+      "volume": 3183331,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-28",
+      "close": 127.76,
+      "volume": 4533394,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-05-29",
+      "close": 126.67,
+      "volume": 5664378,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-01",
+      "close": 123.79,
+      "volume": 3274193,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-02",
+      "close": 127.11,
+      "volume": 4360866,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-03",
+      "close": 126.31,
+      "volume": 4951837,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-04",
+      "close": 127.79,
+      "volume": 4821258,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-05",
+      "close": 129.14,
+      "volume": 3544574,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-08",
+      "close": 126.77,
+      "volume": 5406045,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-09",
+      "close": 127.76,
+      "volume": 5572003,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-10",
+      "close": 128.53,
+      "volume": 5817603,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-11",
+      "close": 128.48,
+      "volume": 4625646,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-12",
+      "close": 129.23,
+      "volume": 4156120,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-15",
+      "close": 129.31,
+      "volume": 5286098,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-16",
+      "close": 129.75,
+      "volume": 5200063,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-17",
+      "close": 128.27,
+      "volume": 6105001,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-18",
+      "close": 127.69,
+      "volume": 10158201,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-22",
+      "close": 130.3,
+      "volume": 6591566,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-23",
+      "close": 133.74,
+      "volume": 10421576,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-24",
+      "close": 134.96,
+      "volume": 6011411,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-25",
+      "close": 137.0,
+      "volume": 4486769,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEP",
+      "date": "2026-06-26",
+      "close": 138.69,
+      "volume": 8131852,
+      "market_cap": null
+    }
+  ]
+}

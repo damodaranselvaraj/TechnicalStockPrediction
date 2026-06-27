@@ -1,0 +1,243 @@
+{
+  "timestamp": 1782581323.9461675,
+  "data": [
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-08",
+      "close": 6.6,
+      "volume": 1327002,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-11",
+      "close": 6.04,
+      "volume": 1883602,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-12",
+      "close": 5.215,
+      "volume": 1566777,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-13",
+      "close": 5.015,
+      "volume": 1383878,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-14",
+      "close": 4.92,
+      "volume": 1966106,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-15",
+      "close": 4.75,
+      "volume": 1769455,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-18",
+      "close": 4.73,
+      "volume": 1280188,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-19",
+      "close": 4.72,
+      "volume": 1038443,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-20",
+      "close": 4.91,
+      "volume": 1741465,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-21",
+      "close": 5.06,
+      "volume": 1173394,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-22",
+      "close": 5.05,
+      "volume": 819450,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-26",
+      "close": 4.81,
+      "volume": 1114051,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-27",
+      "close": 4.74,
+      "volume": 1814536,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-28",
+      "close": 4.88,
+      "volume": 1689580,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-05-29",
+      "close": 4.92,
+      "volume": 2092522,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-01",
+      "close": 4.77,
+      "volume": 1237522,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-02",
+      "close": 4.81,
+      "volume": 1136824,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-03",
+      "close": 4.58,
+      "volume": 1070185,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-04",
+      "close": 4.78,
+      "volume": 1109227,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-05",
+      "close": 4.75,
+      "volume": 997490,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-08",
+      "close": 4.73,
+      "volume": 1163290,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-09",
+      "close": 4.84,
+      "volume": 1072190,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-10",
+      "close": 4.7,
+      "volume": 981996,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-11",
+      "close": 4.69,
+      "volume": 993522,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-12",
+      "close": 4.63,
+      "volume": 841436,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-15",
+      "close": 4.74,
+      "volume": 1158700,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-16",
+      "close": 4.92,
+      "volume": 1670799,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-17",
+      "close": 4.67,
+      "volume": 1558596,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-18",
+      "close": 4.69,
+      "volume": 3518218,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-22",
+      "close": 4.52,
+      "volume": 1506401,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-23",
+      "close": 4.76,
+      "volume": 1707521,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-24",
+      "close": 5.22,
+      "volume": 1751815,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-25",
+      "close": 5.15,
+      "volume": 1161127,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGNT",
+      "date": "2026-06-26",
+      "close": 5.53,
+      "volume": 3253638,
+      "market_cap": null
+    }
+  ]
+}

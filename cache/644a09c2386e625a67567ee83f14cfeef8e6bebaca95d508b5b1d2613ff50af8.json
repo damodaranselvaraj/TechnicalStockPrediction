@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580302.318439,
+  "data": [
+    {
+      "ticker": "ACON",
+      "date": "2026-04-28",
+      "close": 3.37,
+      "volume": 35537,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-04-29",
+      "close": 3.26,
+      "volume": 36912,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-04-30",
+      "close": 3.32,
+      "volume": 62505,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-01",
+      "close": 3.42,
+      "volume": 59242,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-04",
+      "close": 3.31,
+      "volume": 59231,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-05",
+      "close": 3.2,
+      "volume": 68408,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-06",
+      "close": 3.28,
+      "volume": 32394,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-07",
+      "close": 3.16,
+      "volume": 45947,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-08",
+      "close": 3.185,
+      "volume": 30037,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-11",
+      "close": 3.1,
+      "volume": 59151,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-12",
+      "close": 3.15,
+      "volume": 81201,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-13",
+      "close": 3.28,
+      "volume": 51213,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-14",
+      "close": 3.22,
+      "volume": 33668,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-15",
+      "close": 3.16,
+      "volume": 32138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-18",
+      "close": 3.2,
+      "volume": 16762,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-19",
+      "close": 3.2,
+      "volume": 9229,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-20",
+      "close": 3.19,
+      "volume": 23124,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-21",
+      "close": 3.26,
+      "volume": 15906,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-22",
+      "close": 3.21,
+      "volume": 25073,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-26",
+      "close": 3.16,
+      "volume": 64027,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-27",
+      "close": 3.12,
+      "volume": 20080,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-28",
+      "close": 3.15,
+      "volume": 827740,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-05-29",
+      "close": 3.28,
+      "volume": 133723,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-01",
+      "close": 3.37,
+      "volume": 74730,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-02",
+      "close": 3.5,
+      "volume": 63649,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-03",
+      "close": 3.49,
+      "volume": 55762,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-04",
+      "close": 3.53,
+      "volume": 47747,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-05",
+      "close": 3.57,
+      "volume": 74709,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-08",
+      "close": 3.36,
+      "volume": 28745,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-09",
+      "close": 3.26,
+      "volume": 83655,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-10",
+      "close": 3.165,
+      "volume": 20962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-11",
+      "close": 3.21,
+      "volume": 16492,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-12",
+      "close": 3.12,
+      "volume": 25229,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-15",
+      "close": 3.03,
+      "volume": 58381,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-16",
+      "close": 2.94,
+      "volume": 22268,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-17",
+      "close": 3.11,
+      "volume": 341211,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-18",
+      "close": 3.12,
+      "volume": 227837,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-22",
+      "close": 3.04,
+      "volume": 103602,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-23",
+      "close": 2.89,
+      "volume": 57957,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-24",
+      "close": 2.74,
+      "volume": 151482,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-25",
+      "close": 2.71,
+      "volume": 83764,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACON",
+      "date": "2026-06-26",
+      "close": 2.85,
+      "volume": 40793,
+      "market_cap": null
+    }
+  ]
+}

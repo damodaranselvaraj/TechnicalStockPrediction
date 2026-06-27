@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580428.3341937,
+  "data": [
+    {
+      "ticker": "ADAMG",
+      "date": "2026-04-28",
+      "close": 25.06,
+      "volume": 13712,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-04-29",
+      "close": 24.9,
+      "volume": 12204,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-04-30",
+      "close": 25.04,
+      "volume": 17300,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-01",
+      "close": 25.17,
+      "volume": 15119,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-04",
+      "close": 25.13,
+      "volume": 20808,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-05",
+      "close": 25.3,
+      "volume": 33099,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-06",
+      "close": 25.255,
+      "volume": 14605,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-07",
+      "close": 25.25,
+      "volume": 8737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-08",
+      "close": 25.23,
+      "volume": 7770,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-11",
+      "close": 25.33,
+      "volume": 18933,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-12",
+      "close": 25.305,
+      "volume": 24255,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-13",
+      "close": 25.22,
+      "volume": 5856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-14",
+      "close": 25.2401,
+      "volume": 7135,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-15",
+      "close": 25.23,
+      "volume": 4497,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-18",
+      "close": 25.22,
+      "volume": 8325,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-19",
+      "close": 25.22,
+      "volume": 4645,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-20",
+      "close": 25.22,
+      "volume": 5581,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-21",
+      "close": 25.21,
+      "volume": 6754,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-22",
+      "close": 25.3602,
+      "volume": 5181,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-26",
+      "close": 25.3049,
+      "volume": 2111,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-27",
+      "close": 25.17,
+      "volume": 9918,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-28",
+      "close": 25.1799,
+      "volume": 4849,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-05-29",
+      "close": 25.221,
+      "volume": 7427,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-01",
+      "close": 25.325,
+      "volume": 12775,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-02",
+      "close": 25.35,
+      "volume": 14196,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-03",
+      "close": 25.37,
+      "volume": 3831,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-04",
+      "close": 25.365,
+      "volume": 11684,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-05",
+      "close": 25.298,
+      "volume": 5235,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-08",
+      "close": 25.325,
+      "volume": 3952,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-09",
+      "close": 25.345,
+      "volume": 3654,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-10",
+      "close": 25.32,
+      "volume": 2651,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-11",
+      "close": 25.34,
+      "volume": 10552,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-12",
+      "close": 25.31,
+      "volume": 8397,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-15",
+      "close": 24.91,
+      "volume": 19104,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-16",
+      "close": 25.0215,
+      "volume": 11827,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-17",
+      "close": 25.0401,
+      "volume": 4840,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-18",
+      "close": 25.05,
+      "volume": 11467,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-22",
+      "close": 25.06,
+      "volume": 9495,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-23",
+      "close": 25.1,
+      "volume": 5231,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-24",
+      "close": 25.1908,
+      "volume": 9220,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-25",
+      "close": 25.3,
+      "volume": 6184,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADAMG",
+      "date": "2026-06-26",
+      "close": 25.2901,
+      "volume": 4230,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580662.8501575,
+  "data": [
+    {
+      "ticker": "ADP",
+      "date": "2026-04-28",
+      "close": 199.17,
+      "volume": 3644118,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-04-29",
+      "close": 215.06,
+      "volume": 4441607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-04-30",
+      "close": 211.94,
+      "volume": 4253634,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-01",
+      "close": 214.21,
+      "volume": 2621759,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-04",
+      "close": 211.32,
+      "volume": 2986897,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-05",
+      "close": 210.6,
+      "volume": 2113945,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-06",
+      "close": 207.2,
+      "volume": 2237657,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-07",
+      "close": 214.09,
+      "volume": 3462763,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-08",
+      "close": 212.995,
+      "volume": 2804143,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-11",
+      "close": 211.67,
+      "volume": 2260138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-12",
+      "close": 213.81,
+      "volume": 4018271,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-13",
+      "close": 208.63,
+      "volume": 3251563,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-14",
+      "close": 208.37,
+      "volume": 2818569,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-15",
+      "close": 214.48,
+      "volume": 2922000,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-18",
+      "close": 222.94,
+      "volume": 3256794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-19",
+      "close": 220.44,
+      "volume": 3575991,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-20",
+      "close": 220.69,
+      "volume": 2846778,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-21",
+      "close": 220.075,
+      "volume": 2248980,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-22",
+      "close": 225.31,
+      "volume": 2282739,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-26",
+      "close": 218.35,
+      "volume": 2374525,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-27",
+      "close": 217.65,
+      "volume": 2061789,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-28",
+      "close": 219.86,
+      "volume": 1784737,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-05-29",
+      "close": 221.84,
+      "volume": 3377827,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-01",
+      "close": 233.74,
+      "volume": 3970306,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-02",
+      "close": 231.18,
+      "volume": 3550454,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-03",
+      "close": 227.75,
+      "volume": 2728888,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-04",
+      "close": 231.31,
+      "volume": 2319033,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-05",
+      "close": 231.95,
+      "volume": 2980685,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-08",
+      "close": 229.075,
+      "volume": 1620094,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-09",
+      "close": 231.17,
+      "volume": 2088890,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-10",
+      "close": 231.1,
+      "volume": 2155146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-11",
+      "close": 225.77,
+      "volume": 2748011,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-12",
+      "close": 226.21,
+      "volume": 2189791,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-15",
+      "close": 223.22,
+      "volume": 2314781,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-16",
+      "close": 222.0,
+      "volume": 2615376,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-17",
+      "close": 218.76,
+      "volume": 2743782,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-18",
+      "close": 218.41,
+      "volume": 6501703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-22",
+      "close": 214.6,
+      "volume": 2999057,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-23",
+      "close": 220.5,
+      "volume": 2551205,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-24",
+      "close": 219.855,
+      "volume": 2695249,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-25",
+      "close": 216.31,
+      "volume": 2287102,
+      "market_cap": null
+    },
+    {
+      "ticker": "ADP",
+      "date": "2026-06-26",
+      "close": 223.55,
+      "volume": 8664089,
+      "market_cap": null
+    }
+  ]
+}

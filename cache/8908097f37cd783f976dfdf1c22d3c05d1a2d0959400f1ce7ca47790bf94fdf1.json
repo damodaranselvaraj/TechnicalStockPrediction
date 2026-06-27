@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582051.833674,
+  "data": [
+    {
+      "ticker": "ALGM",
+      "date": "2026-04-28",
+      "close": 41.12,
+      "volume": 2405962,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-04-29",
+      "close": 44.07,
+      "volume": 2696012,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-04-30",
+      "close": 48.5,
+      "volume": 3475146,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-01",
+      "close": 48.98,
+      "volume": 2473290,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-04",
+      "close": 49.48,
+      "volume": 2283943,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-05",
+      "close": 49.68,
+      "volume": 2970246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-06",
+      "close": 51.37,
+      "volume": 3575439,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-07",
+      "close": 47.93,
+      "volume": 5318787,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-08",
+      "close": 48.95,
+      "volume": 2540502,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-11",
+      "close": 48.39,
+      "volume": 3466848,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-12",
+      "close": 45.87,
+      "volume": 3507461,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-13",
+      "close": 45.97,
+      "volume": 2104970,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-14",
+      "close": 44.97,
+      "volume": 1989024,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-15",
+      "close": 43.1,
+      "volume": 3526125,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-18",
+      "close": 41.35,
+      "volume": 2378607,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-19",
+      "close": 41.65,
+      "volume": 2005342,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-20",
+      "close": 44.33,
+      "volume": 2462241,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-21",
+      "close": 44.7,
+      "volume": 1786186,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-22",
+      "close": 45.95,
+      "volume": 1943925,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-26",
+      "close": 50.76,
+      "volume": 3013857,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-27",
+      "close": 49.0,
+      "volume": 1994599,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-28",
+      "close": 51.1,
+      "volume": 2037904,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-05-29",
+      "close": 47.87,
+      "volume": 3650881,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-01",
+      "close": 47.13,
+      "volume": 2144396,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-02",
+      "close": 50.33,
+      "volume": 2339427,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-03",
+      "close": 53.11,
+      "volume": 2881801,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-04",
+      "close": 53.62,
+      "volume": 2090763,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-05",
+      "close": 46.39,
+      "volume": 2137386,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-08",
+      "close": 48.19,
+      "volume": 2070514,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-09",
+      "close": 46.63,
+      "volume": 1810984,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-10",
+      "close": 44.54,
+      "volume": 1598880,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-11",
+      "close": 47.96,
+      "volume": 1424764,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-12",
+      "close": 50.405,
+      "volume": 1621894,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-15",
+      "close": 55.0,
+      "volume": 2663057,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-16",
+      "close": 53.29,
+      "volume": 3534583,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-17",
+      "close": 53.98,
+      "volume": 4039724,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-18",
+      "close": 59.0,
+      "volume": 4705453,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-22",
+      "close": 61.58,
+      "volume": 3463977,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-23",
+      "close": 55.52,
+      "volume": 3406711,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-24",
+      "close": 55.42,
+      "volume": 2614879,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-25",
+      "close": 60.16,
+      "volume": 3606003,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALGM",
+      "date": "2026-06-26",
+      "close": 57.89,
+      "volume": 12165472,
+      "market_cap": null
+    }
+  ]
+}

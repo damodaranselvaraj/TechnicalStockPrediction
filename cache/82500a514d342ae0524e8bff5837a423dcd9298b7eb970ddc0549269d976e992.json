@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580001.985351,
+  "data": [
+    {
+      "ticker": "ACCL",
+      "date": "2026-04-28",
+      "close": 1.465,
+      "volume": 26274,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-04-29",
+      "close": 1.45,
+      "volume": 22193,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-04-30",
+      "close": 1.5,
+      "volume": 22014,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-01",
+      "close": 1.54,
+      "volume": 9334,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-04",
+      "close": 1.49,
+      "volume": 15920,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-05",
+      "close": 1.5,
+      "volume": 15333,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-06",
+      "close": 1.465,
+      "volume": 14797,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-07",
+      "close": 1.48,
+      "volume": 9767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-08",
+      "close": 1.44,
+      "volume": 12757,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-11",
+      "close": 1.45,
+      "volume": 21231,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-12",
+      "close": 1.4106,
+      "volume": 11858,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-13",
+      "close": 1.44,
+      "volume": 8424,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-14",
+      "close": 1.47,
+      "volume": 5838,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-15",
+      "close": 1.42,
+      "volume": 11948,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-18",
+      "close": 1.4,
+      "volume": 8837,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-19",
+      "close": 1.42,
+      "volume": 35440,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-20",
+      "close": 1.4004,
+      "volume": 7924,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-21",
+      "close": 1.48,
+      "volume": 30873,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-22",
+      "close": 1.43,
+      "volume": 17188,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-26",
+      "close": 1.4372,
+      "volume": 7827,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-27",
+      "close": 1.46,
+      "volume": 13140,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-28",
+      "close": 1.47,
+      "volume": 15727,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-05-29",
+      "close": 1.5,
+      "volume": 40660,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-01",
+      "close": 1.45,
+      "volume": 18915,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-02",
+      "close": 1.4401,
+      "volume": 7844,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-03",
+      "close": 1.48,
+      "volume": 2410045,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-04",
+      "close": 1.31,
+      "volume": 15559023,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-05",
+      "close": 1.55,
+      "volume": 5544200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-08",
+      "close": 1.55,
+      "volume": 332290,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-09",
+      "close": 1.52,
+      "volume": 1221869,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-10",
+      "close": 1.55,
+      "volume": 211540,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-11",
+      "close": 1.81,
+      "volume": 640046,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-12",
+      "close": 1.61,
+      "volume": 229489,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-15",
+      "close": 1.55,
+      "volume": 85028,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-16",
+      "close": 1.64,
+      "volume": 145176,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-17",
+      "close": 1.71,
+      "volume": 52836,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-18",
+      "close": 1.66,
+      "volume": 27362,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-22",
+      "close": 1.73,
+      "volume": 37951,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-23",
+      "close": 1.68,
+      "volume": 106561,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-24",
+      "close": 1.72,
+      "volume": 54902,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-25",
+      "close": 1.69,
+      "volume": 21913,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACCL",
+      "date": "2026-06-26",
+      "close": 1.68,
+      "volume": 11590,
+      "market_cap": null
+    }
+  ]
+}

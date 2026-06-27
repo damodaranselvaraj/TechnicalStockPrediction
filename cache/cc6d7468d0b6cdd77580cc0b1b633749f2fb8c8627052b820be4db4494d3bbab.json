@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581212.4415784,
+  "data": [
+    {
+      "ticker": "AGM",
+      "date": "2026-04-28",
+      "close": 174.76,
+      "volume": 71464,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-04-29",
+      "close": 172.34,
+      "volume": 104207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-04-30",
+      "close": 173.8,
+      "volume": 78201,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-01",
+      "close": 174.75,
+      "volume": 169848,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-04",
+      "close": 170.53,
+      "volume": 112939,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-05",
+      "close": 171.28,
+      "volume": 118303,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-06",
+      "close": 178.9,
+      "volume": 167233,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-07",
+      "close": 182.63,
+      "volume": 83115,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-08",
+      "close": 180.99,
+      "volume": 104623,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-11",
+      "close": 176.95,
+      "volume": 123897,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-12",
+      "close": 178.4,
+      "volume": 82959,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-13",
+      "close": 171.28,
+      "volume": 115125,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-14",
+      "close": 175.71,
+      "volume": 125214,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-15",
+      "close": 173.31,
+      "volume": 112467,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-18",
+      "close": 174.73,
+      "volume": 146376,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-19",
+      "close": 171.42,
+      "volume": 108678,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-20",
+      "close": 175.31,
+      "volume": 109448,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-21",
+      "close": 177.01,
+      "volume": 107025,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-22",
+      "close": 177.61,
+      "volume": 52831,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-26",
+      "close": 179.04,
+      "volume": 109438,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-27",
+      "close": 177.85,
+      "volume": 88640,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-28",
+      "close": 179.5,
+      "volume": 149245,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-05-29",
+      "close": 177.79,
+      "volume": 193978,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-01",
+      "close": 178.35,
+      "volume": 140980,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-02",
+      "close": 181.05,
+      "volume": 257392,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-03",
+      "close": 174.7,
+      "volume": 160810,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-04",
+      "close": 182.12,
+      "volume": 207893,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-05",
+      "close": 180.99,
+      "volume": 164677,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-08",
+      "close": 181.59,
+      "volume": 159894,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-09",
+      "close": 173.8,
+      "volume": 143618,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-10",
+      "close": 179.9,
+      "volume": 133938,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-11",
+      "close": 181.37,
+      "volume": 121550,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-12",
+      "close": 182.11,
+      "volume": 58194,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-15",
+      "close": 183.46,
+      "volume": 114361,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-16",
+      "close": 184.01,
+      "volume": 110571,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-17",
+      "close": 183.21,
+      "volume": 112741,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-18",
+      "close": 183.47,
+      "volume": 121691,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-22",
+      "close": 183.07,
+      "volume": 83979,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-23",
+      "close": 189.38,
+      "volume": 208088,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-24",
+      "close": 192.66,
+      "volume": 178582,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-25",
+      "close": 193.28,
+      "volume": 100380,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGM",
+      "date": "2026-06-26",
+      "close": 194.94,
+      "volume": 388441,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581687.3512094,
+  "data": [
+    {
+      "ticker": "AIOT",
+      "date": "2026-04-28",
+      "close": 3.09,
+      "volume": 1753481,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-04-29",
+      "close": 3.05,
+      "volume": 2147510,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-04-30",
+      "close": 3.22,
+      "volume": 1636330,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-01",
+      "close": 3.26,
+      "volume": 946705,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-04",
+      "close": 3.28,
+      "volume": 854952,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-05",
+      "close": 3.33,
+      "volume": 1424212,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-06",
+      "close": 3.31,
+      "volume": 923429,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-07",
+      "close": 3.4,
+      "volume": 953913,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-08",
+      "close": 3.41,
+      "volume": 1096205,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-11",
+      "close": 3.29,
+      "volume": 1300845,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-12",
+      "close": 3.24,
+      "volume": 876063,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-13",
+      "close": 3.29,
+      "volume": 1206994,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-14",
+      "close": 3.26,
+      "volume": 960682,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-15",
+      "close": 3.23,
+      "volume": 1594974,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-18",
+      "close": 3.24,
+      "volume": 981351,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-19",
+      "close": 3.14,
+      "volume": 1419523,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-20",
+      "close": 3.22,
+      "volume": 2350207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-21",
+      "close": 3.28,
+      "volume": 1242686,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-22",
+      "close": 3.41,
+      "volume": 1437260,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-26",
+      "close": 3.56,
+      "volume": 1446215,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-27",
+      "close": 3.46,
+      "volume": 1610640,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-28",
+      "close": 3.61,
+      "volume": 1319145,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-05-29",
+      "close": 3.91,
+      "volume": 4633754,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-01",
+      "close": 3.93,
+      "volume": 1947330,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-02",
+      "close": 3.91,
+      "volume": 1487836,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-03",
+      "close": 3.81,
+      "volume": 1612404,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-04",
+      "close": 4.23,
+      "volume": 2415244,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-05",
+      "close": 3.84,
+      "volume": 2261294,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-08",
+      "close": 3.86,
+      "volume": 1087554,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-09",
+      "close": 3.91,
+      "volume": 1493738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-10",
+      "close": 3.84,
+      "volume": 1275189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-11",
+      "close": 4.21,
+      "volume": 2381070,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-12",
+      "close": 4.22,
+      "volume": 2375109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-15",
+      "close": 4.14,
+      "volume": 4539537,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-16",
+      "close": 4.14,
+      "volume": 2472015,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-17",
+      "close": 4.09,
+      "volume": 2018391,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-18",
+      "close": 3.98,
+      "volume": 2877258,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-22",
+      "close": 3.91,
+      "volume": 1400112,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-23",
+      "close": 3.85,
+      "volume": 1192477,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-24",
+      "close": 3.79,
+      "volume": 1078498,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-25",
+      "close": 3.71,
+      "volume": 999526,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIOT",
+      "date": "2026-06-26",
+      "close": 3.74,
+      "volume": 3695727,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581446.9253852,
+  "data": [
+    {
+      "ticker": "AHT",
+      "date": "2026-04-28",
+      "close": 3.0,
+      "volume": 3073,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-04-29",
+      "close": 2.91,
+      "volume": 13918,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-04-30",
+      "close": 2.91,
+      "volume": 24653,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-01",
+      "close": 2.97,
+      "volume": 11389,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-04",
+      "close": 2.93,
+      "volume": 36849,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-05",
+      "close": 2.945,
+      "volume": 15845,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-06",
+      "close": 3.0,
+      "volume": 17062,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-07",
+      "close": 3.11,
+      "volume": 17428,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-08",
+      "close": 3.08,
+      "volume": 18798,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-11",
+      "close": 3.04,
+      "volume": 32942,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-12",
+      "close": 2.95,
+      "volume": 30155,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-13",
+      "close": 2.99,
+      "volume": 20471,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-14",
+      "close": 2.95,
+      "volume": 14806,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-15",
+      "close": 2.89,
+      "volume": 12149,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-18",
+      "close": 2.89,
+      "volume": 11107,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-19",
+      "close": 2.92,
+      "volume": 20527,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-20",
+      "close": 2.9,
+      "volume": 4725,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-21",
+      "close": 2.9,
+      "volume": 10822,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-22",
+      "close": 2.98,
+      "volume": 26917,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-26",
+      "close": 2.9,
+      "volume": 27074,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-27",
+      "close": 2.92,
+      "volume": 11760,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-28",
+      "close": 2.95,
+      "volume": 16769,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-05-29",
+      "close": 3.08,
+      "volume": 40185,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-01",
+      "close": 3.07,
+      "volume": 17130,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-02",
+      "close": 3.05,
+      "volume": 33876,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-03",
+      "close": 3.04,
+      "volume": 16645,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-04",
+      "close": 3.07,
+      "volume": 9720,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-05",
+      "close": 3.01,
+      "volume": 24035,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-08",
+      "close": 3.05,
+      "volume": 10192,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-09",
+      "close": 3.09,
+      "volume": 26036,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-10",
+      "close": 3.06,
+      "volume": 33526,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-11",
+      "close": 3.05,
+      "volume": 6785,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-12",
+      "close": 2.96,
+      "volume": 18178,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-15",
+      "close": 3.06,
+      "volume": 151256,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-16",
+      "close": 2.97,
+      "volume": 21508,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-17",
+      "close": 3.0,
+      "volume": 20318,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-18",
+      "close": 3.17,
+      "volume": 158988,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-22",
+      "close": 3.22,
+      "volume": 216041,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-23",
+      "close": 3.24,
+      "volume": 201434,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-24",
+      "close": 3.22,
+      "volume": 44196,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-25",
+      "close": 3.21,
+      "volume": 43463,
+      "market_cap": null
+    },
+    {
+      "ticker": "AHT",
+      "date": "2026-06-26",
+      "close": 3.11,
+      "volume": 128372,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582172.0073283,
+  "data": [
+    {
+      "ticker": "ALKT",
+      "date": "2026-04-28",
+      "close": 16.27,
+      "volume": 1897529,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-04-29",
+      "close": 16.42,
+      "volume": 2231297,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-04-30",
+      "close": 15.78,
+      "volume": 3157505,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-01",
+      "close": 16.16,
+      "volume": 1826437,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-04",
+      "close": 17.17,
+      "volume": 2213771,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-05",
+      "close": 16.85,
+      "volume": 2076776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-06",
+      "close": 16.75,
+      "volume": 2373746,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-07",
+      "close": 17.43,
+      "volume": 2582356,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-08",
+      "close": 17.97,
+      "volume": 1503884,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-11",
+      "close": 17.22,
+      "volume": 1226914,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-12",
+      "close": 16.79,
+      "volume": 2527732,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-13",
+      "close": 16.57,
+      "volume": 2553894,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-14",
+      "close": 16.62,
+      "volume": 2815720,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-15",
+      "close": 16.61,
+      "volume": 1193463,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-18",
+      "close": 16.99,
+      "volume": 1703165,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-19",
+      "close": 16.76,
+      "volume": 1557056,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-20",
+      "close": 16.84,
+      "volume": 707333,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-21",
+      "close": 16.87,
+      "volume": 907843,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-22",
+      "close": 16.8,
+      "volume": 852625,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-26",
+      "close": 16.8,
+      "volume": 958884,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-27",
+      "close": 16.8,
+      "volume": 974648,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-28",
+      "close": 17.59,
+      "volume": 1425720,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-05-29",
+      "close": 18.17,
+      "volume": 1813861,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-01",
+      "close": 18.95,
+      "volume": 2105420,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-02",
+      "close": 17.79,
+      "volume": 1765027,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-03",
+      "close": 16.62,
+      "volume": 2311229,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-04",
+      "close": 16.18,
+      "volume": 1425020,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-05",
+      "close": 15.89,
+      "volume": 1316883,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-08",
+      "close": 15.85,
+      "volume": 1700249,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-09",
+      "close": 15.31,
+      "volume": 2044059,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-10",
+      "close": 15.01,
+      "volume": 2214718,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-11",
+      "close": 14.91,
+      "volume": 1312477,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-12",
+      "close": 15.19,
+      "volume": 1299283,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-15",
+      "close": 15.31,
+      "volume": 856703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-16",
+      "close": 15.55,
+      "volume": 910318,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-17",
+      "close": 15.09,
+      "volume": 2296787,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-18",
+      "close": 14.68,
+      "volume": 2071522,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-22",
+      "close": 14.59,
+      "volume": 3588617,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-23",
+      "close": 15.05,
+      "volume": 1712229,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-24",
+      "close": 15.95,
+      "volume": 2501246,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-25",
+      "close": 15.84,
+      "volume": 2125263,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALKT",
+      "date": "2026-06-26",
+      "close": 16.42,
+      "volume": 4906873,
+      "market_cap": null
+    }
+  ]
+}

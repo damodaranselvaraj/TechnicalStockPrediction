@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580188.145799,
+  "data": [
+    {
+      "ticker": "ACM",
+      "date": "2026-04-28",
+      "close": 81.06,
+      "volume": 957564,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-04-29",
+      "close": 81.96,
+      "volume": 1336425,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-04-30",
+      "close": 84.1,
+      "volume": 1263760,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-01",
+      "close": 84.1,
+      "volume": 816898,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-04",
+      "close": 84.03,
+      "volume": 1084690,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-05",
+      "close": 84.59,
+      "volume": 1029035,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-06",
+      "close": 83.92,
+      "volume": 1340623,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-07",
+      "close": 81.47,
+      "volume": 1607684,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-08",
+      "close": 80.59,
+      "volume": 1175393,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-11",
+      "close": 79.5,
+      "volume": 1687469,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-12",
+      "close": 69.95,
+      "volume": 3702899,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-13",
+      "close": 70.52,
+      "volume": 3180598,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-14",
+      "close": 71.0,
+      "volume": 1478138,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-15",
+      "close": 71.31,
+      "volume": 1312706,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-18",
+      "close": 71.49,
+      "volume": 1608581,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-19",
+      "close": 71.18,
+      "volume": 2022358,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-20",
+      "close": 71.47,
+      "volume": 2032344,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-21",
+      "close": 70.18,
+      "volume": 4183678,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-22",
+      "close": 72.04,
+      "volume": 1944283,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-26",
+      "close": 72.47,
+      "volume": 1529284,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-27",
+      "close": 71.66,
+      "volume": 1611435,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-28",
+      "close": 70.87,
+      "volume": 2075065,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-05-29",
+      "close": 69.37,
+      "volume": 16335027,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-01",
+      "close": 72.25,
+      "volume": 2621636,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-02",
+      "close": 71.44,
+      "volume": 2661033,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-03",
+      "close": 72.41,
+      "volume": 1950032,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-04",
+      "close": 72.68,
+      "volume": 2284535,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-05",
+      "close": 71.14,
+      "volume": 1289794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-08",
+      "close": 70.85,
+      "volume": 1348806,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-09",
+      "close": 71.29,
+      "volume": 1004074,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-10",
+      "close": 68.58,
+      "volume": 1543024,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-11",
+      "close": 69.59,
+      "volume": 1099841,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-12",
+      "close": 70.12,
+      "volume": 1011946,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-15",
+      "close": 69.59,
+      "volume": 3539701,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-16",
+      "close": 71.07,
+      "volume": 1301368,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-17",
+      "close": 69.42,
+      "volume": 1357801,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-18",
+      "close": 68.81,
+      "volume": 3888017,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-22",
+      "close": 67.86,
+      "volume": 2264563,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-23",
+      "close": 69.07,
+      "volume": 2122498,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-24",
+      "close": 69.84,
+      "volume": 2375266,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-25",
+      "close": 70.14,
+      "volume": 1949455,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACM",
+      "date": "2026-06-26",
+      "close": 71.02,
+      "volume": 2682162,
+      "market_cap": null
+    }
+  ]
+}

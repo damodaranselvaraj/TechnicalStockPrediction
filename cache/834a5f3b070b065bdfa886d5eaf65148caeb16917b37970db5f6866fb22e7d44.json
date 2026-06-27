@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580972.0189476,
+  "data": [
+    {
+      "ticker": "AEVA",
+      "date": "2026-04-28",
+      "close": 15.61,
+      "volume": 968427,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-04-29",
+      "close": 14.74,
+      "volume": 1192092,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-04-30",
+      "close": 15.99,
+      "volume": 1224922,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-01",
+      "close": 16.48,
+      "volume": 1041253,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-04",
+      "close": 15.73,
+      "volume": 1821815,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-05",
+      "close": 15.24,
+      "volume": 1967890,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-06",
+      "close": 16.57,
+      "volume": 2066869,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-07",
+      "close": 13.66,
+      "volume": 5768044,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-08",
+      "close": 13.57,
+      "volume": 1962002,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-11",
+      "close": 15.53,
+      "volume": 3246328,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-12",
+      "close": 19.09,
+      "volume": 4601822,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-13",
+      "close": 20.26,
+      "volume": 4031011,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-14",
+      "close": 21.23,
+      "volume": 3673133,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-15",
+      "close": 20.475,
+      "volume": 1964753,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-18",
+      "close": 19.45,
+      "volume": 2073604,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-19",
+      "close": 19.0,
+      "volume": 1828945,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-20",
+      "close": 21.11,
+      "volume": 1912234,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-21",
+      "close": 21.49,
+      "volume": 1843085,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-22",
+      "close": 25.32,
+      "volume": 3887204,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-26",
+      "close": 28.13,
+      "volume": 3573847,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-27",
+      "close": 29.29,
+      "volume": 5004168,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-28",
+      "close": 25.84,
+      "volume": 4184529,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-05-29",
+      "close": 28.18,
+      "volume": 2535364,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-01",
+      "close": 27.81,
+      "volume": 1949583,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-02",
+      "close": 27.76,
+      "volume": 1726726,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-03",
+      "close": 25.31,
+      "volume": 2018589,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-04",
+      "close": 24.4,
+      "volume": 4143279,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-05",
+      "close": 23.01,
+      "volume": 2990729,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-08",
+      "close": 23.09,
+      "volume": 2103559,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-09",
+      "close": 22.17,
+      "volume": 2370077,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-10",
+      "close": 22.69,
+      "volume": 1742811,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-11",
+      "close": 23.51,
+      "volume": 2217295,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-12",
+      "close": 24.89,
+      "volume": 1825703,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-15",
+      "close": 26.87,
+      "volume": 2181152,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-16",
+      "close": 23.93,
+      "volume": 3050585,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-17",
+      "close": 23.49,
+      "volume": 1406872,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-18",
+      "close": 24.39,
+      "volume": 2397171,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-22",
+      "close": 25.27,
+      "volume": 1807073,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-23",
+      "close": 23.54,
+      "volume": 1445782,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-24",
+      "close": 20.04,
+      "volume": 2701795,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-25",
+      "close": 20.15,
+      "volume": 1524545,
+      "market_cap": null
+    },
+    {
+      "ticker": "AEVA",
+      "date": "2026-06-26",
+      "close": 20.89,
+      "volume": 3219154,
+      "market_cap": null
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "timestamp": 1782582113.9226532,
+  "data": [
+    {
+      "ticker": "ALIS",
+      "date": "2026-04-30",
+      "close": 10.05,
+      "volume": 1499,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-01",
+      "close": 10.05,
+      "volume": 429,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-04",
+      "close": 10.0696,
+      "volume": 13767,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-05",
+      "close": 10.07,
+      "volume": 12713,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-06",
+      "close": 10.0554,
+      "volume": 1482,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-08",
+      "close": 10.075,
+      "volume": 2568,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-11",
+      "close": 10.08,
+      "volume": 1828,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-12",
+      "close": 10.075,
+      "volume": 301,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-15",
+      "close": 10.05,
+      "volume": 25404,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-18",
+      "close": 10.09,
+      "volume": 103,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-19",
+      "close": 10.08,
+      "volume": 2213,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-20",
+      "close": 10.08,
+      "volume": 127,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-21",
+      "close": 10.07,
+      "volume": 12220,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-22",
+      "close": 10.06,
+      "volume": 13374,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-26",
+      "close": 10.1,
+      "volume": 144,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-27",
+      "close": 10.08,
+      "volume": 233,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-28",
+      "close": 10.099,
+      "volume": 560,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-05-29",
+      "close": 10.08,
+      "volume": 15000,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-01",
+      "close": 10.08,
+      "volume": 101,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-02",
+      "close": 10.09,
+      "volume": 133385,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-03",
+      "close": 10.09,
+      "volume": 54502,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-04",
+      "close": 10.09,
+      "volume": 7659,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-05",
+      "close": 10.1,
+      "volume": 5762,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-08",
+      "close": 10.11,
+      "volume": 11950,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-09",
+      "close": 10.11,
+      "volume": 5321,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-10",
+      "close": 10.105,
+      "volume": 4621,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-11",
+      "close": 10.11,
+      "volume": 11473,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-12",
+      "close": 10.1252,
+      "volume": 4841,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-15",
+      "close": 10.15,
+      "volume": 8486,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-16",
+      "close": 10.12,
+      "volume": 7703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-17",
+      "close": 10.11,
+      "volume": 3249,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-18",
+      "close": 10.14,
+      "volume": 9433,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-22",
+      "close": 10.15,
+      "volume": 7029,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-23",
+      "close": 10.135,
+      "volume": 3599,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-24",
+      "close": 10.12,
+      "volume": 2606,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-25",
+      "close": 10.12,
+      "volume": 4189,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALIS",
+      "date": "2026-06-26",
+      "close": 10.15,
+      "volume": 2869,
+      "market_cap": null
+    }
+  ]
+}

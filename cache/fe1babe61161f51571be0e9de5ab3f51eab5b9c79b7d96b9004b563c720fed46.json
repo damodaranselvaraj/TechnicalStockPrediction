@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581871.4904337,
+  "data": [
+    {
+      "ticker": "AKAM",
+      "date": "2026-04-28",
+      "close": 95.43,
+      "volume": 2784615,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-04-29",
+      "close": 99.8,
+      "volume": 3683880,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-04-30",
+      "close": 102.98,
+      "volume": 5278395,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-01",
+      "close": 103.87,
+      "volume": 2875376,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-04",
+      "close": 105.78,
+      "volume": 3131024,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-05",
+      "close": 117.94,
+      "volume": 8613099,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-06",
+      "close": 121.99,
+      "volume": 5979304,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-07",
+      "close": 116.69,
+      "volume": 10595205,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-08",
+      "close": 147.71,
+      "volume": 21492867,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-11",
+      "close": 153.01,
+      "volume": 9873892,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-12",
+      "close": 149.56,
+      "volume": 6551984,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-13",
+      "close": 161.14,
+      "volume": 10932219,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-14",
+      "close": 155.67,
+      "volume": 4079269,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-15",
+      "close": 150.88,
+      "volume": 4156067,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-18",
+      "close": 150.77,
+      "volume": 3093191,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-19",
+      "close": 141.34,
+      "volume": 13987039,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-20",
+      "close": 143.55,
+      "volume": 18000493,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-21",
+      "close": 146.24,
+      "volume": 4569535,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-22",
+      "close": 147.23,
+      "volume": 3738024,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-26",
+      "close": 148.21,
+      "volume": 3664102,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-27",
+      "close": 144.43,
+      "volume": 4176396,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-28",
+      "close": 143.13,
+      "volume": 4218760,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-05-29",
+      "close": 149.54,
+      "volume": 5655596,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-01",
+      "close": 154.01,
+      "volume": 3981963,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-02",
+      "close": 160.32,
+      "volume": 4190663,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-03",
+      "close": 160.36,
+      "volume": 3618289,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-04",
+      "close": 158.98,
+      "volume": 4890886,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-05",
+      "close": 149.32,
+      "volume": 3023531,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-08",
+      "close": 141.87,
+      "volume": 5428189,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-09",
+      "close": 137.81,
+      "volume": 4526120,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-10",
+      "close": 129.97,
+      "volume": 4764627,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-11",
+      "close": 132.46,
+      "volume": 3935363,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-12",
+      "close": 133.5,
+      "volume": 2662499,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-15",
+      "close": 134.2,
+      "volume": 2852370,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-16",
+      "close": 132.31,
+      "volume": 2401998,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-17",
+      "close": 127.855,
+      "volume": 3439614,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-18",
+      "close": 124.91,
+      "volume": 6468424,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-22",
+      "close": 120.74,
+      "volume": 4490867,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-23",
+      "close": 119.87,
+      "volume": 2885751,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-24",
+      "close": 119.48,
+      "volume": 6133461,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-25",
+      "close": 112.89,
+      "volume": 4592600,
+      "market_cap": null
+    },
+    {
+      "ticker": "AKAM",
+      "date": "2026-06-26",
+      "close": 113.29,
+      "volume": 4427407,
+      "market_cap": null
+    }
+  ]
+}

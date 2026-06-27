@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782582345.6673126,
+  "data": [
+    {
+      "ticker": "ALNY",
+      "date": "2026-04-28",
+      "close": 302.11,
+      "volume": 996287,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-04-29",
+      "close": 301.19,
+      "volume": 1569856,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-04-30",
+      "close": 309.49,
+      "volume": 2192132,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-01",
+      "close": 296.11,
+      "volume": 1132872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-04",
+      "close": 297.925,
+      "volume": 1590519,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-05",
+      "close": 301.11,
+      "volume": 823895,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-06",
+      "close": 303.0,
+      "volume": 1012334,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-07",
+      "close": 295.91,
+      "volume": 1144021,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-08",
+      "close": 295.05,
+      "volume": 926772,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-11",
+      "close": 284.84,
+      "volume": 1287797,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-12",
+      "close": 292.03,
+      "volume": 826171,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-13",
+      "close": 291.48,
+      "volume": 975853,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-14",
+      "close": 293.45,
+      "volume": 889670,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-15",
+      "close": 286.98,
+      "volume": 1149640,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-18",
+      "close": 286.27,
+      "volume": 873361,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-19",
+      "close": 294.3,
+      "volume": 770339,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-20",
+      "close": 298.48,
+      "volume": 799240,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-21",
+      "close": 300.51,
+      "volume": 650366,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-22",
+      "close": 297.45,
+      "volume": 681308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-26",
+      "close": 295.5,
+      "volume": 649732,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-27",
+      "close": 295.63,
+      "volume": 629519,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-28",
+      "close": 305.06,
+      "volume": 1020772,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-05-29",
+      "close": 301.98,
+      "volume": 2278069,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-01",
+      "close": 295.63,
+      "volume": 1186174,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-02",
+      "close": 286.12,
+      "volume": 1042633,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-03",
+      "close": 292.58,
+      "volume": 988833,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-04",
+      "close": 303.64,
+      "volume": 1081496,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-05",
+      "close": 303.05,
+      "volume": 1004445,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-08",
+      "close": 292.16,
+      "volume": 1651435,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-09",
+      "close": 297.69,
+      "volume": 1260043,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-10",
+      "close": 291.22,
+      "volume": 927374,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-11",
+      "close": 289.39,
+      "volume": 1061496,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-12",
+      "close": 282.85,
+      "volume": 1420050,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-15",
+      "close": 287.8,
+      "volume": 1118586,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-16",
+      "close": 281.9,
+      "volume": 1213288,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-17",
+      "close": 282.72,
+      "volume": 1322216,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-18",
+      "close": 278.09,
+      "volume": 2204703,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-22",
+      "close": 286.41,
+      "volume": 1420699,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-23",
+      "close": 288.18,
+      "volume": 1087832,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-24",
+      "close": 294.06,
+      "volume": 1299635,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-25",
+      "close": 293.17,
+      "volume": 1128203,
+      "market_cap": null
+    },
+    {
+      "ticker": "ALNY",
+      "date": "2026-06-26",
+      "close": 291.37,
+      "volume": 1490610,
+      "market_cap": null
+    }
+  ]
+}

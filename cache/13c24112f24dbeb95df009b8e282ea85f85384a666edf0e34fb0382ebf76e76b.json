@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581512.9183896,
+  "data": [
+    {
+      "ticker": "AIFF",
+      "date": "2026-04-28",
+      "close": 2.12,
+      "volume": 813468,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-04-29",
+      "close": 1.98,
+      "volume": 318675,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-04-30",
+      "close": 2.24,
+      "volume": 529259,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-01",
+      "close": 2.27,
+      "volume": 299559,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-04",
+      "close": 2.16,
+      "volume": 261549,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-05",
+      "close": 2.06,
+      "volume": 429054,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-06",
+      "close": 1.93,
+      "volume": 382005,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-07",
+      "close": 1.9,
+      "volume": 356109,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-08",
+      "close": 1.89,
+      "volume": 210704,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-11",
+      "close": 1.8,
+      "volume": 276032,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-12",
+      "close": 1.8,
+      "volume": 198940,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-13",
+      "close": 1.8,
+      "volume": 176891,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-14",
+      "close": 1.78,
+      "volume": 439496,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-15",
+      "close": 1.7,
+      "volume": 324480,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-18",
+      "close": 1.66,
+      "volume": 227879,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-19",
+      "close": 1.66,
+      "volume": 135765,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-20",
+      "close": 1.68,
+      "volume": 282885,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-21",
+      "close": 1.71,
+      "volume": 187402,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-22",
+      "close": 1.75,
+      "volume": 167343,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-26",
+      "close": 1.69,
+      "volume": 181523,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-27",
+      "close": 1.73,
+      "volume": 215448,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-28",
+      "close": 1.8,
+      "volume": 186396,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-05-29",
+      "close": 1.77,
+      "volume": 175680,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-01",
+      "close": 1.71,
+      "volume": 209915,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-02",
+      "close": 1.78,
+      "volume": 3346605,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-03",
+      "close": 1.65,
+      "volume": 351404,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-04",
+      "close": 1.71,
+      "volume": 191066,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-05",
+      "close": 1.58,
+      "volume": 304481,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-08",
+      "close": 1.6,
+      "volume": 160922,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-09",
+      "close": 1.61,
+      "volume": 187132,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-10",
+      "close": 1.6,
+      "volume": 97435,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-11",
+      "close": 1.61,
+      "volume": 138116,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-12",
+      "close": 1.52,
+      "volume": 139240,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-15",
+      "close": 1.52,
+      "volume": 165551,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-16",
+      "close": 1.48,
+      "volume": 242339,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-17",
+      "close": 1.44,
+      "volume": 125873,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-18",
+      "close": 1.37,
+      "volume": 183467,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-22",
+      "close": 1.33,
+      "volume": 339175,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-23",
+      "close": 1.31,
+      "volume": 112570,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-24",
+      "close": 1.19,
+      "volume": 371147,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-25",
+      "close": 1.25,
+      "volume": 182416,
+      "market_cap": null
+    },
+    {
+      "ticker": "AIFF",
+      "date": "2026-06-26",
+      "close": 1.32,
+      "volume": 235988,
+      "market_cap": null
+    }
+  ]
+}

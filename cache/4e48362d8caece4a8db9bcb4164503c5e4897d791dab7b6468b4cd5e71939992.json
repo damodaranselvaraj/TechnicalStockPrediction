@@ -1,0 +1,187 @@
+{
+  "timestamp": 1782583546.077103,
+  "data": [
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-20",
+      "close": 11.35,
+      "volume": 80372,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-21",
+      "close": 6.43,
+      "volume": 188302,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-22",
+      "close": 4.32,
+      "volume": 152752,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-26",
+      "close": 3.58,
+      "volume": 222806,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-27",
+      "close": 5.7,
+      "volume": 17344017,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-28",
+      "close": 4.25,
+      "volume": 914357,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-05-29",
+      "close": 4.1,
+      "volume": 398685,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-01",
+      "close": 3.81,
+      "volume": 233381,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-02",
+      "close": 3.96,
+      "volume": 166970,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-03",
+      "close": 3.98,
+      "volume": 145657,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-04",
+      "close": 3.75,
+      "volume": 102341,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-05",
+      "close": 3.38,
+      "volume": 184121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-08",
+      "close": 3.54,
+      "volume": 106121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-09",
+      "close": 3.115,
+      "volume": 200220,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-10",
+      "close": 2.66,
+      "volume": 1612680,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-11",
+      "close": 2.81,
+      "volume": 173654,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-12",
+      "close": 2.58,
+      "volume": 108303,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-15",
+      "close": 2.33,
+      "volume": 190207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-16",
+      "close": 2.25,
+      "volume": 141786,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-17",
+      "close": 1.81,
+      "volume": 217066,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-18",
+      "close": 2.11,
+      "volume": 492078,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-22",
+      "close": 1.86,
+      "volume": 123385,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-23",
+      "close": 1.9,
+      "volume": 73047,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-24",
+      "close": 2.05,
+      "volume": 342021,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-25",
+      "close": 1.95,
+      "volume": 62697,
+      "market_cap": null
+    },
+    {
+      "ticker": "AMSS",
+      "date": "2026-06-26",
+      "close": 2.04,
+      "volume": 92318,
+      "market_cap": null
+    }
+  ]
+}

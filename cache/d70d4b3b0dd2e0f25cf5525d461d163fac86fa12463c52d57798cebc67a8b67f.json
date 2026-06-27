@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580125.0592985,
+  "data": [
+    {
+      "ticker": "ACHR",
+      "date": "2026-04-28",
+      "close": 5.84,
+      "volume": 18407296,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-04-29",
+      "close": 5.6,
+      "volume": 23429794,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-04-30",
+      "close": 5.74,
+      "volume": 27121820,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-01",
+      "close": 5.87,
+      "volume": 31328331,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-04",
+      "close": 5.77,
+      "volume": 29717348,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-05",
+      "close": 5.84,
+      "volume": 52485339,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-06",
+      "close": 6.41,
+      "volume": 54790519,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-07",
+      "close": 6.28,
+      "volume": 59688716,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-08",
+      "close": 6.48,
+      "volume": 45655746,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-11",
+      "close": 6.54,
+      "volume": 67789966,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-12",
+      "close": 6.39,
+      "volume": 54266111,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-13",
+      "close": 6.52,
+      "volume": 44824645,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-14",
+      "close": 6.41,
+      "volume": 47575700,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-15",
+      "close": 6.05,
+      "volume": 45962307,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-18",
+      "close": 5.92,
+      "volume": 57973421,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-19",
+      "close": 5.91,
+      "volume": 49584399,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-20",
+      "close": 5.78,
+      "volume": 47082421,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-21",
+      "close": 6.12,
+      "volume": 64120200,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-22",
+      "close": 6.36,
+      "volume": 79302266,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-26",
+      "close": 6.51,
+      "volume": 75154227,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-27",
+      "close": 6.55,
+      "volume": 58174097,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-28",
+      "close": 6.81,
+      "volume": 58482964,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-05-29",
+      "close": 6.81,
+      "volume": 56889622,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-01",
+      "close": 6.84,
+      "volume": 62985799,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-02",
+      "close": 6.74,
+      "volume": 48600751,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-03",
+      "close": 6.53,
+      "volume": 51682079,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-04",
+      "close": 6.38,
+      "volume": 57258137,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-05",
+      "close": 5.54,
+      "volume": 54259354,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-08",
+      "close": 5.73,
+      "volume": 39266769,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-09",
+      "close": 5.32,
+      "volume": 56978330,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-10",
+      "close": 5.05,
+      "volume": 36823567,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-11",
+      "close": 5.3,
+      "volume": 42626407,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-12",
+      "close": 5.08,
+      "volume": 29959680,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-15",
+      "close": 5.55,
+      "volume": 57338132,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-16",
+      "close": 5.44,
+      "volume": 59509781,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-17",
+      "close": 5.36,
+      "volume": 47480254,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-18",
+      "close": 5.57,
+      "volume": 40987169,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-22",
+      "close": 5.43,
+      "volume": 34249271,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-23",
+      "close": 5.25,
+      "volume": 38508309,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-24",
+      "close": 5.05,
+      "volume": 40887133,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-25",
+      "close": 4.79,
+      "volume": 39668274,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACHR",
+      "date": "2026-06-26",
+      "close": 4.87,
+      "volume": 53566076,
+      "market_cap": null
+    }
+  ]
+}

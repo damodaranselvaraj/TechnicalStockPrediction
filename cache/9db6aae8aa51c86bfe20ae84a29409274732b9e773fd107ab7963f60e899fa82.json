@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782580308.3585045,
+  "data": [
+    {
+      "ticker": "ACRV",
+      "date": "2026-04-28",
+      "close": 1.9,
+      "volume": 489752,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-04-29",
+      "close": 1.81,
+      "volume": 329648,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-04-30",
+      "close": 1.85,
+      "volume": 357976,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-01",
+      "close": 2.09,
+      "volume": 867352,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-04",
+      "close": 2.17,
+      "volume": 1139798,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-05",
+      "close": 2.08,
+      "volume": 531155,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-06",
+      "close": 2.09,
+      "volume": 424776,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-07",
+      "close": 2.03,
+      "volume": 454129,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-08",
+      "close": 1.98,
+      "volume": 541909,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-11",
+      "close": 1.91,
+      "volume": 549441,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-12",
+      "close": 1.89,
+      "volume": 274873,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-13",
+      "close": 1.92,
+      "volume": 162325,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-14",
+      "close": 1.92,
+      "volume": 599455,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-15",
+      "close": 1.77,
+      "volume": 696692,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-18",
+      "close": 1.65,
+      "volume": 681343,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-19",
+      "close": 1.6,
+      "volume": 533463,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-20",
+      "close": 1.76,
+      "volume": 403507,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-21",
+      "close": 1.79,
+      "volume": 355563,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-22",
+      "close": 1.75,
+      "volume": 825872,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-26",
+      "close": 1.67,
+      "volume": 245908,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-27",
+      "close": 1.66,
+      "volume": 415947,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-28",
+      "close": 1.63,
+      "volume": 348308,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-05-29",
+      "close": 1.6,
+      "volume": 366751,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-01",
+      "close": 1.56,
+      "volume": 405989,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-02",
+      "close": 1.57,
+      "volume": 629809,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-03",
+      "close": 1.51,
+      "volume": 300799,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-04",
+      "close": 1.55,
+      "volume": 259049,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-05",
+      "close": 1.43,
+      "volume": 546250,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-08",
+      "close": 1.41,
+      "volume": 195679,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-09",
+      "close": 1.42,
+      "volume": 246800,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-10",
+      "close": 1.38,
+      "volume": 216117,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-11",
+      "close": 1.44,
+      "volume": 330907,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-12",
+      "close": 1.48,
+      "volume": 297322,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-15",
+      "close": 1.52,
+      "volume": 394860,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-16",
+      "close": 1.49,
+      "volume": 318372,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-17",
+      "close": 1.52,
+      "volume": 208680,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-18",
+      "close": 1.57,
+      "volume": 713718,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-22",
+      "close": 1.58,
+      "volume": 572768,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-23",
+      "close": 1.63,
+      "volume": 350360,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-24",
+      "close": 1.62,
+      "volume": 293172,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-25",
+      "close": 1.58,
+      "volume": 312567,
+      "market_cap": null
+    },
+    {
+      "ticker": "ACRV",
+      "date": "2026-06-26",
+      "close": 1.68,
+      "volume": 274344,
+      "market_cap": null
+    }
+  ]
+}

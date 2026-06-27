@@ -1,0 +1,299 @@
+{
+  "timestamp": 1782581203.7328932,
+  "data": [
+    {
+      "ticker": "AGI",
+      "date": "2026-04-28",
+      "close": 41.71,
+      "volume": 3863974,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-04-29",
+      "close": 40.93,
+      "volume": 4900121,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-04-30",
+      "close": 39.94,
+      "volume": 6497610,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-01",
+      "close": 39.42,
+      "volume": 3891670,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-04",
+      "close": 39.06,
+      "volume": 3317703,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-05",
+      "close": 38.88,
+      "volume": 2139738,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-06",
+      "close": 42.0,
+      "volume": 4776342,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-07",
+      "close": 42.37,
+      "volume": 6206181,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-08",
+      "close": 43.38,
+      "volume": 2942793,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-11",
+      "close": 43.9,
+      "volume": 3125722,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-12",
+      "close": 44.47,
+      "volume": 2185618,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-13",
+      "close": 43.65,
+      "volume": 2674675,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-14",
+      "close": 43.46,
+      "volume": 1800566,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-15",
+      "close": 40.23,
+      "volume": 3282698,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-18",
+      "close": 40.3,
+      "volume": 1229918,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-19",
+      "close": 38.56,
+      "volume": 2768290,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-20",
+      "close": 39.52,
+      "volume": 3457555,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-21",
+      "close": 39.25,
+      "volume": 1843868,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-22",
+      "close": 38.34,
+      "volume": 2207971,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-26",
+      "close": 40.24,
+      "volume": 2349202,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-27",
+      "close": 38.48,
+      "volume": 2405378,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-28",
+      "close": 39.52,
+      "volume": 3304214,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-05-29",
+      "close": 40.8,
+      "volume": 3293128,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-01",
+      "close": 39.55,
+      "volume": 3936377,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-02",
+      "close": 39.61,
+      "volume": 2470029,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-03",
+      "close": 37.8,
+      "volume": 2824207,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-04",
+      "close": 38.61,
+      "volume": 2746979,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-05",
+      "close": 35.52,
+      "volume": 5220341,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-08",
+      "close": 35.87,
+      "volume": 4604678,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-09",
+      "close": 35.0,
+      "volume": 5539870,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-10",
+      "close": 33.01,
+      "volume": 4831364,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-11",
+      "close": 34.49,
+      "volume": 6032569,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-12",
+      "close": 35.2,
+      "volume": 3682397,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-15",
+      "close": 37.64,
+      "volume": 6020810,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-16",
+      "close": 38.42,
+      "volume": 2920845,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-17",
+      "close": 37.31,
+      "volume": 5418622,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-18",
+      "close": 36.34,
+      "volume": 5937153,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-22",
+      "close": 32.04,
+      "volume": 17290345,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-23",
+      "close": 30.88,
+      "volume": 6736057,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-24",
+      "close": 30.1,
+      "volume": 8469092,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-25",
+      "close": 31.11,
+      "volume": 5969873,
+      "market_cap": null
+    },
+    {
+      "ticker": "AGI",
+      "date": "2026-06-26",
+      "close": 31.32,
+      "volume": 4990681,
+      "market_cap": null
+    }
+  ]
+}
