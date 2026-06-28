@@ -143,6 +143,7 @@ def execute_scan(
         'insufficient_history': 0,
         'price_too_low': 0,
         'volume_too_low': 0,
+        'market_cap_too_low': 0,
         'api_error': 0
     }
     
@@ -196,6 +197,37 @@ def execute_scan(
                 excluded_reasons['volume_too_low'] += 1
                 continue
             
+            # Get market cap from ticker details (with caching)
+            market_cap = None
+            if min_market_cap > 0:  # Only fetch if filter is active
+                details_cache_key = f"details:{ticker}"
+                cached_details = cache.get(details_cache_key)
+                
+                if cached_details:
+                    logger.debug(f"Using cached ticker details for {ticker}")
+                    ticker_details = cached_details
+                else:
+                    logger.debug(f"Fetching fresh ticker details for {ticker}")
+                    ticker_details = polygon.get_ticker_details(ticker)
+                    
+                    # Cache the details (valid for 24 hours)
+                    if ticker_details:
+                        cache.set(details_cache_key, ticker_details)
+                
+                # Extract market cap from details
+                if ticker_details:
+                    market_cap = ticker_details.get('market_cap')
+                
+                # Apply market cap filter
+                if market_cap is None or market_cap < min_market_cap:
+                    logger.debug(
+                        f"Excluded {ticker}: Market cap "
+                        f"${market_cap if market_cap else 'N/A'} < ${min_market_cap}"
+                    )
+                    excluded_count += 1
+                    excluded_reasons['market_cap_too_low'] = excluded_reasons.get('market_cap_too_low', 0) + 1
+                    continue
+            
             # Calculate SMAs
             smas = sma_calc.calculate_stock_smas(price_history)
             if smas is None:
@@ -223,6 +255,7 @@ def execute_scan(
             
             logger.debug(
                 f"{ticker}: price=${current_price:.2f}, vol={avg_volume:.0f}, "
+                f"mkt_cap=${market_cap if market_cap else 'N/A'}, "
                 f"sma_20=${smas['sma_20']:.2f}, sma_50=${smas['sma_50']:.2f}, score={score:.2f}"
             )
             
@@ -241,6 +274,7 @@ def execute_scan(
         f"Exclusion breakdown: no_price_history={excluded_reasons['no_price_history']}, "
         f"price_too_low={excluded_reasons['price_too_low']}, "
         f"volume_too_low={excluded_reasons['volume_too_low']}, "
+        f"market_cap_too_low={excluded_reasons['market_cap_too_low']}, "
         f"insufficient_history={excluded_reasons['insufficient_history']}, "
         f"api_error={excluded_reasons['api_error']}"
     )

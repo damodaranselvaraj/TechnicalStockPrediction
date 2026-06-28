@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580122.0973463,
+  "timestamp": 1782614854.5399678,
   "data": [
-    {
-      "ticker": "ACH",
-      "date": "2026-04-28",
-      "close": 3.83,
-      "volume": 589894,
-      "market_cap": null
-    },
     {
       "ticker": "ACH",
       "date": "2026-04-29",

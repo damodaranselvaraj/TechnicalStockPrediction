@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580492.2565303,
+  "timestamp": 1782615453.411384,
   "data": [
-    {
-      "ticker": "ADAMZ",
-      "date": "2026-04-28",
-      "close": 18.72,
-      "volume": 1357,
-      "market_cap": null
-    },
     {
       "ticker": "ADAMZ",
       "date": "2026-04-29",

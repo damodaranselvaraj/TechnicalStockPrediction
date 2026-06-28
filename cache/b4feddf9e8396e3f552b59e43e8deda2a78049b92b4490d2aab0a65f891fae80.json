@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581869.479491,
+  "timestamp": 1782617558.2120073,
   "data": [
-    {
-      "ticker": "AKA",
-      "date": "2026-04-28",
-      "close": 10.59,
-      "volume": 4306,
-      "market_cap": null
-    },
     {
       "ticker": "AKA",
       "date": "2026-04-29",

@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782615872.645049,
+  "data": {
+    "ticker": "ADV",
+    "name": "Advantage Solutions Inc. Class A Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001776661",
+    "composite_figi": "BBG00PPWZ8C7",
+    "share_class_figi": "BBG00PPWZ8G3",
+    "market_cap": 559731288.0,
+    "phone_number": "(314) 655-9333",
+    "address": {
+      "address1": "C/O ADVANTAGE SOLUTIONS, INC.",
+      "address2": "7676 FORSYTH BOULEVARD, 5TH FLOOR",
+      "city": "ST. LOUIS",
+      "state": "MO",
+      "postal_code": "63105"
+    },
+    "description": "Advantage Solutions Inc provides outsourced sales, marketing, merchandising, sampling, and retailer support services to consumer packaged goods manufacturers and retailers across North America. Its services are designed to support distribution, retail execution, shopper engagement, and private brand development across both physical and digital commerce environments. The company serves various clients across grocery, mass, club, retail pharmacy, convenience, and other channels. It operates through three reportable segments: Branded Services, Experiential Services, and Retailer Services. The majority of the revenue is derived from the Experiential Services segment, which provides in-store and digital sampling programs, demonstrations, and experiential events for manufacturers and retailers.",
+    "sic_code": "7389",
+    "sic_description": "SERVICES-BUSINESS SERVICES, NEC",
+    "ticker_root": "ADV",
+    "homepage_url": "https://www.youradv.com",
+    "total_employees": 73000,
+    "list_date": "2020-10-29",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/eW91cmFkdi5jb20/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/eW91cmFkdi5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 13295280,
+    "weighted_shares_outstanding": 13295280,
+    "round_lot": 100
+  }
+}

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581446.9253852,
+  "timestamp": 1782617010.5447562,
   "data": [
-    {
-      "ticker": "AHT",
-      "date": "2026-04-28",
-      "close": 3.0,
-      "volume": 3073,
-      "market_cap": null
-    },
     {
       "ticker": "AHT",
       "date": "2026-04-29",

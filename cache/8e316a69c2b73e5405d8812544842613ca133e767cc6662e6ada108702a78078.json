@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580731.6459198,
+  "timestamp": 1782615874.5027018,
   "data": [
-    {
-      "ticker": "ADVB",
-      "date": "2026-04-28",
-      "close": 5.3,
-      "volume": 5130,
-      "market_cap": null
-    },
     {
       "ticker": "ADVB",
       "date": "2026-04-29",

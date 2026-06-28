@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579761.3633807,
+  "timestamp": 1782588710.3615847,
   "data": [
-    {
-      "ticker": "ABCB",
-      "date": "2026-04-28",
-      "close": 85.66,
-      "volume": 456975,
-      "market_cap": null
-    },
     {
       "ticker": "ABCB",
       "date": "2026-04-29",

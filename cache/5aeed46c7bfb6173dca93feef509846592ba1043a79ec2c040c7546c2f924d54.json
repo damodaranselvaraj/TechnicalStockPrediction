@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581326.7246566,
+  "timestamp": 1782616774.4770188,
   "data": [
-    {
-      "ticker": "AGO",
-      "date": "2026-04-28",
-      "close": 83.52,
-      "volume": 311701,
-      "market_cap": null
-    },
     {
       "ticker": "AGO",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580669.5399592,
+  "timestamp": 1782615750.2171187,
   "data": [
-    {
-      "ticker": "ADSK",
-      "date": "2026-04-28",
-      "close": 234.85,
-      "volume": 1705825,
-      "market_cap": null
-    },
     {
       "ticker": "ADSK",
       "date": "2026-04-29",

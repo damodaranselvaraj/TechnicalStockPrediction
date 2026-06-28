@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581633.108316,
+  "timestamp": 1782617257.1290765,
   "data": [
-    {
-      "ticker": "AIN",
-      "date": "2026-04-28",
-      "close": 55.1,
-      "volume": 151238,
-      "market_cap": null
-    },
     {
       "ticker": "AIN",
       "date": "2026-04-29",

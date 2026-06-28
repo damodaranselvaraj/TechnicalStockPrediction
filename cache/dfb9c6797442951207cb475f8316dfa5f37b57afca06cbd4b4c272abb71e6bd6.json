@@ -1,0 +1,37 @@
+{
+  "timestamp": 1782616776.423856,
+  "data": {
+    "ticker": "AGO",
+    "name": "Assured Guaranty, LTD",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001273813",
+    "market_cap": 3418163396.16,
+    "phone_number": "441-279-5700",
+    "address": {
+      "address1": "30 WOODBOURNE AVE",
+      "address2": "5TH FLOOR",
+      "city": "HAMILTON BERMUDA",
+      "state": "D0",
+      "postal_code": "HM08"
+    },
+    "description": "Assured Guaranty Ltd. provides credit protection products to the United States and international public finance and structured finance markets and manages assets across collateralized loan obligations as well as opportunity funds and liquid funds that build on its corporate credit, asset-based finance, municipal, and healthcare experience. The company operates in two segments: the Insurance segment and the Asset Management segment. The majority of the revenue earned by the company is from the Insurance segment.",
+    "sic_code": "6351",
+    "sic_description": "SURETY INSURANCE",
+    "ticker_root": "AGO",
+    "homepage_url": "https://www.assuredguaranty.com",
+    "total_employees": 367,
+    "list_date": "2004-04-23",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXNzdXJlZGd1YXJhbnR5LmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YXNzdXJlZGd1YXJhbnR5LmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 44205489,
+    "weighted_shares_outstanding": 44282464,
+    "round_lot": 100
+  }
+}

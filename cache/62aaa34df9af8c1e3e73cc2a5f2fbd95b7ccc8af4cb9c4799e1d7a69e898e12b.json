@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782588597.0262182,
+  "data": {
+    "ticker": "AAUC",
+    "name": "Allied Gold Corporation",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001993344",
+    "composite_figi": "BBG01K0WWT59",
+    "share_class_figi": "BBG01J3PPZ58",
+    "market_cap": 2876386082.65,
+    "description": "Allied Gold Corp is a company focused on gold mining activities in Africa. Allied has three mines and several development and exploration projects in Africa, where it has operating experience. Operations are located in Cote d'Ivoire, Mali, and Ethiopia. The company expands and optimizes initiatives at existing operating mines, develops new mines, advances its exploration properties, and targets other consolidation opportunities, with a focus on Africa.",
+    "ticker_root": "AAUC",
+    "homepage_url": "https://www.alliedgold.com",
+    "total_employees": 2095,
+    "list_date": "2023-11-02",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWxsaWVkZ29sZC5jb20/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWxsaWVkZ29sZC5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 126547893,
+    "weighted_shares_outstanding": 125881229,
+    "round_lot": 100
+  }
+}

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581392.7497582,
+  "timestamp": 1782616952.8159108,
   "data": [
-    {
-      "ticker": "AHR",
-      "date": "2026-04-28",
-      "close": 50.32,
-      "volume": 1893823,
-      "market_cap": null
-    },
     {
       "ticker": "AHR",
       "date": "2026-04-29",

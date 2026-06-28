@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782617194.9696767,
+  "data": {
+    "ticker": "AII",
+    "name": "American Integrity Insurance Group, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002007587",
+    "composite_figi": "BBG000BN06C9",
+    "share_class_figi": "BBG001SC1H65",
+    "market_cap": 346757460.9,
+    "phone_number": "(813) 880-7000",
+    "address": {
+      "address1": "3000 BAYPORT DRIVE, SUITE 500",
+      "city": "TAMPA",
+      "state": "FL",
+      "postal_code": "33607"
+    },
+    "description": "American Integrity Insurance Group Inc is engaged in the property and casualty insurance business. It provides personal residential property insurance for single-family homeowners and condominium owners as well as coverage for vacant dwellings and investment properties, predominantly in Florida. The Company's property and casualty insurance is currently offered in Florida, North Carolina, South Carolina, and Georgia.",
+    "sic_code": "6331",
+    "sic_description": "FIRE, MARINE & CASUALTY INSURANCE",
+    "ticker_root": "AII",
+    "homepage_url": "https://www.aiicfl.com",
+    "total_employees": 313,
+    "list_date": "2025-05-08",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWlpY2ZsLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWlpY2ZsLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 19590817,
+    "weighted_shares_outstanding": 19590817,
+    "round_lot": 100
+  }
+}

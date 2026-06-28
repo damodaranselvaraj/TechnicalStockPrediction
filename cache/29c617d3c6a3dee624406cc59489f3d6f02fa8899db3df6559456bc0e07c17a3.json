@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782588168.4309933,
+  "data": {
+    "ticker": "AAMI",
+    "name": "Acadian Asset Management Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001748824",
+    "composite_figi": "BBG00P2HLNY3",
+    "share_class_figi": "BBG00P2HLNZ2",
+    "market_cap": 2485834492.7599998,
+    "phone_number": "(617) 369-7300",
+    "address": {
+      "address1": "200 STATE STREET",
+      "address2": "SUITE 601A",
+      "city": "BOSTON",
+      "state": "MA",
+      "postal_code": "02109"
+    },
+    "description": "Acadian Asset Management Inc is a holding company that operates a systematic investment management business through its subsidiary, that offers institutional investors across the globe access to a diversified array of systematic investment strategies designed to meet a range of risk and return objectives.",
+    "sic_code": "6282",
+    "sic_description": "INVESTMENT ADVICE",
+    "ticker_root": "AAMI",
+    "homepage_url": "https://www.acadian-inc.com",
+    "total_employees": 396,
+    "list_date": "2014-10-09",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWNhZGlhbi1pbmMuY29t/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 35628988,
+    "weighted_shares_outstanding": 35628988,
+    "round_lot": 100
+  }
+}

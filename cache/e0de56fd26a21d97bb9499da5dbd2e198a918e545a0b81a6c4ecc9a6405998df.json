@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615151.420358,
+  "data": {
+    "ticker": "ACNT",
+    "name": "Ascent Industries Co. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000095953",
+    "composite_figi": "BBG000CLRHW7",
+    "share_class_figi": "BBG001S6Z1R3",
+    "market_cap": 130511824.6,
+    "phone_number": "(630) 884-9181",
+    "address": {
+      "address1": "20 N. MARTINGALE RD",
+      "address2": "SUITE 430",
+      "city": "SCHAUMBURG",
+      "state": "IL",
+      "postal_code": "60173"
+    },
+    "description": "Ascent Industries Co is a specialty chemicals company focused on the development, production, and distribution of tailored, performance-driven chemical solutions. Its customers are spread across energy, household, industrial and institutional (HII), personal care, coatings, adhesives, sealants and elastomers (CASE), agriculture, water treatment, pulp and paper, construction, automotive, and other industrial markets. The company's core product portfolio includes surfactants, defoamers, lubricating agents, flame retardants, and specialty intermediates, offered in both petroleum-based and bio-based formulations. Geographically, it generates maximum revenue from the United States, followed by Mexico, Canada, Honduras, Colombia, the Netherlands, Costa Rica, Japan, and other markets.",
+    "sic_code": "2800",
+    "sic_description": "CHEMICALS & ALLIED PRODUCTS",
+    "ticker_root": "ACNT",
+    "homepage_url": "https://www.ascentco.com",
+    "total_employees": 198,
+    "list_date": "1972-06-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXNjZW50Y28uY29t/images/2026-06-01_logo.svg"
+    },
+    "share_class_shares_outstanding": 9038215,
+    "weighted_shares_outstanding": 9038215,
+    "round_lot": 100
+  }
+}

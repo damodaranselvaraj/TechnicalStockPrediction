@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580428.3341937,
+  "timestamp": 1782615392.6950324,
   "data": [
-    {
-      "ticker": "ADAMG",
-      "date": "2026-04-28",
-      "close": 25.06,
-      "volume": 13712,
-      "market_cap": null
-    },
     {
       "ticker": "ADAMG",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581864.8610628,
+  "timestamp": 1782617500.3757157,
   "data": [
-    {
-      "ticker": "AIZ",
-      "date": "2026-04-28",
-      "close": 235.4,
-      "volume": 469916,
-      "market_cap": null
-    },
     {
       "ticker": "AIZ",
       "date": "2026-04-29",

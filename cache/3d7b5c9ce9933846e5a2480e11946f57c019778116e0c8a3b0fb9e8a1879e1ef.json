@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782588770.9115093,
+  "data": {
+    "ticker": "ABEO",
+    "name": "Abeona Therapeutics Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000318306",
+    "composite_figi": "BBG000DT5D52",
+    "share_class_figi": "BBG001S8T7K0",
+    "market_cap": 316893000.64,
+    "phone_number": "646-813-4701",
+    "address": {
+      "address1": "6555 CARNEGIE AVE, 4TH FLOOR",
+      "city": "CLEVELAND",
+      "state": "OH",
+      "postal_code": "44103"
+    },
+    "description": "Abeona Therapeutics Inc is a commercial-stage biopharmaceutical company. The company is focused on developing cell and gene therapies for life-threatening diseases. The company's ZEVASKYN (prademagene zamikeracel) is an autologous cell-based gene therapy for the treatment of wounds in adults and pediatric patients with recessive dystrophic epidermolysis bullosa (RDEB). The company's development portfolio includes adeno-associated virus (AAV)-based gene therapies for ophthalmic diseases with high unmet medical need.",
+    "sic_code": "2834",
+    "sic_description": "PHARMACEUTICAL PREPARATIONS",
+    "ticker_root": "ABEO",
+    "homepage_url": "https://www.abeonatherapeutics.com",
+    "total_employees": 226,
+    "list_date": "1980-09-19",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWJlb25hdGhlcmFwZXV0aWNzLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWJlb25hdGhlcmFwZXV0aWNzLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 56995144,
+    "weighted_shares_outstanding": 56995144,
+    "round_lot": 100
+  }
+}

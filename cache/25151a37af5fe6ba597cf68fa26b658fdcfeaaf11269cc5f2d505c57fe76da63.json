@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782588471.2008407,
+  "data": {
+    "ticker": "AAOI",
+    "name": "Applied Optoelectronics, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001158114",
+    "composite_figi": "BBG000D6VW15",
+    "share_class_figi": "BBG001SG47G4",
+    "market_cap": 11116832940.18,
+    "phone_number": "281-295-1800",
+    "address": {
+      "address1": "13139 JESS PIRTLE BLVD",
+      "city": "SUGAR LAND",
+      "state": "TX",
+      "postal_code": "77478"
+    },
+    "description": "Applied Optoelectronics Inc is a provider of fiber-optic networking products, for four networking end-markets; internet data center, CATV, telecom, and FTTH. The Company designs and manufactures a wide range of optical communications products at varying levels of integration, from components, subassemblies, and modules to meet turn-key equipment. Through direct sales personnel, and manufacturing teams in the United States, China, and Taiwan, the company coordinates with customers to determine product design, qualifications, and performance. The Company has manufacturing and research and development facilities located in the U.S., Taiwan, and China.",
+    "sic_code": "3674",
+    "sic_description": "SEMICONDUCTORS & RELATED DEVICES",
+    "ticker_root": "AAOI",
+    "homepage_url": "https://www.ao-inc.com",
+    "total_employees": 4691,
+    "list_date": "2013-09-26",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YW8taW5jLmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YW8taW5jLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 80242767,
+    "weighted_shares_outstanding": 80242767,
+    "round_lot": 100
+  }
+}

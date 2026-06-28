@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782614909.0155108,
+  "data": {
+    "ticker": "ACHC",
+    "name": "Acadia Healthcare Company, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001520697",
+    "composite_figi": "BBG000FPNN38",
+    "share_class_figi": "BBG001SNNWL7",
+    "market_cap": 2413214788.48,
+    "phone_number": "615-861-6000",
+    "address": {
+      "address1": "6100 TOWER CIRCLE",
+      "address2": "SUITE 1000",
+      "city": "FRANKLIN",
+      "state": "TN",
+      "postal_code": "37067"
+    },
+    "description": "Acadia Healthcare Co Inc acquires and develops behavioral healthcare facilities. Its facilities and services are classified into the following categories: acute inpatient psychiatric facilities; specialty treatment facilities; CTCs; and residential treatment centers. In which Acute inpatient psychiatric facilities contribute the majority of revenue in the United States. The Company has one reportable segment, behavioral healthcare services. The behavioral healthcare services segment provides inpatient and outpatient behavioral healthcare services.",
+    "sic_code": "8093",
+    "sic_description": "SERVICES-SPECIALTY OUTPATIENT FACILITIES, NEC",
+    "ticker_root": "ACHC",
+    "homepage_url": "https://www.acadiahealthcare.com",
+    "total_employees": 25000,
+    "list_date": "2011-11-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWNhZGlhaGVhbHRoY2FyZS5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWNhZGlhaGVhbHRoY2FyZS5jb20/images/2026-06-01_icon.png"
+    },
+    "share_class_shares_outstanding": 91967027,
+    "weighted_shares_outstanding": 91967027,
+    "round_lot": 100
+  }
+}

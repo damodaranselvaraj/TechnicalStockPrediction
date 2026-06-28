@@ -1,0 +1,23 @@
+{
+  "timestamp": 1782588106.8868616,
+  "data": {
+    "ticker": "AADX",
+    "name": "Applied Aerospace & Defense, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002118195",
+    "composite_figi": "BBG0226FC4Q3",
+    "share_class_figi": "BBG0226FC5Z0",
+    "market_cap": 3201440962.5,
+    "description": "Applied Aerospace & Defense Inc specializes in providing engineering and vertically integrated manufacturing solutions for space and defense technology companies. The company builds complex hardware for extreme operating environments, combining deep material science and IP-enabled process expertise with the ability to enable rapid prototyping, enhance new product development, and responsively scale production. The majority of the company's revenue is derived from the sales of Defense Aviation and Airborne Systems, followed by Space and Launch Systems, C5ISR and Precision Strike Systems.",
+    "ticker_root": "AADX",
+    "homepage_url": "https://www.applied-ad.com",
+    "list_date": "2026-06-03",
+    "weighted_shares_outstanding": 170743518,
+    "round_lot": 100
+  }
+}

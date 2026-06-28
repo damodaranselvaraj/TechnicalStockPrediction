@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580851.8068364,
+  "timestamp": 1782616055.0351636,
   "data": [
-    {
-      "ticker": "AEM",
-      "date": "2026-04-28",
-      "close": 189.23,
-      "volume": 2973723,
-      "market_cap": null
-    },
     {
       "ticker": "AEM",
       "date": "2026-04-29",

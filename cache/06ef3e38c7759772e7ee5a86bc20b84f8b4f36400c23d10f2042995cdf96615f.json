@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580062.157145,
+  "timestamp": 1782614790.713156,
   "data": [
-    {
-      "ticker": "ACET",
-      "date": "2026-04-28",
-      "close": 7.67,
-      "volume": 71490,
-      "market_cap": null
-    },
     {
       "ticker": "ACET",
       "date": "2026-04-29",

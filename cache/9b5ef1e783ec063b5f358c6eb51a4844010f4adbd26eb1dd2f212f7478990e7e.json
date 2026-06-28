@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580546.3530602,
+  "timestamp": 1782615509.2476864,
   "data": [
-    {
-      "ticker": "ADC",
-      "date": "2026-04-28",
-      "close": 76.85,
-      "volume": 1106468,
-      "market_cap": null
-    },
     {
       "ticker": "ADC",
       "date": "2026-04-29",

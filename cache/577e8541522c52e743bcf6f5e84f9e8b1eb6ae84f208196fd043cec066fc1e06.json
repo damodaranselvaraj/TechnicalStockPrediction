@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782616417.8680117,
+  "data": {
+    "ticker": "AFRM",
+    "name": "Affirm Holdings, Inc. Class A Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001820953",
+    "composite_figi": "BBG00Y7BP8Y1",
+    "share_class_figi": "BBG00Y7BP8Z0",
+    "market_cap": 25736954720.25,
+    "phone_number": "(415) 960-1518",
+    "address": {
+      "address1": "650 CALIFORNIA STREET",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "postal_code": "94108"
+    },
+    "description": "Founded in 2012, Affirm is a market leader in the buy now, pay later space with around $36 billion in transaction volume in fiscal 2025. Affirm offers both zero-interest financing, which is merchant subsidized, and interest-bearing loans, which function as personal loans that are approved on a per-transaction basis. Over 70% of Affirm's transaction volume comes from its interest-bearing loans, which also constitute the majority of its revenue. Affirm primarily operates in the United States, which accounted for more than 95% of its revenue in 2025, but it has also expanded to Canada and the United Kingdom.",
+    "sic_code": "6141",
+    "sic_description": "PERSONAL CREDIT INSTITUTIONS",
+    "ticker_root": "AFRM",
+    "homepage_url": "https://www.affirm.com",
+    "total_employees": 2206,
+    "list_date": "2021-01-13",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWZmaXJtLmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWZmaXJtLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 294357801,
+    "weighted_shares_outstanding": 334898565,
+    "round_lot": 100
+  }
+}

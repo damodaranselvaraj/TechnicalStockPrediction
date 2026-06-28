@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782588899.0691085,
+  "data": {
+    "ticker": "ABSI",
+    "name": "Absci Corporation Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001672688",
+    "composite_figi": "BBG011N54CJ8",
+    "share_class_figi": "BBG011N54DC3",
+    "market_cap": 1591790621.7600002,
+    "phone_number": "(360) 949-1041",
+    "address": {
+      "address1": "18105 SE MILL PLAIN BLVD",
+      "city": "VANCOUVER",
+      "state": "WA",
+      "postal_code": "98683"
+    },
+    "description": "Absci Corp is the Artificial intelligence powered synthetic biology company unlocking the potential of proteins as the next generation of therapeutics. It enables the creation of novel biologics by unifying biologic drug discovery and cell line development into one simultaneous process. Its lead product candidate, ABS-201, is an anti-prolactin receptor (PRLR) antibody engineered with an extended half-life to support a patient-friendly dosing interval.",
+    "sic_code": "8731",
+    "sic_description": "SERVICES-COMMERCIAL PHYSICAL & BIOLOGICAL RESEARCH",
+    "ticker_root": "ABSI",
+    "homepage_url": "https://www.absci.com",
+    "total_employees": 140,
+    "list_date": "2021-07-22",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWJzY2kuY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWJzY2kuY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 155905056,
+    "weighted_shares_outstanding": 155905056,
+    "round_lot": 100
+  }
+}

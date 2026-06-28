@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581452.8531272,
+  "timestamp": 1782617070.5829837,
   "data": [
-    {
-      "ticker": "AIB",
-      "date": "2026-04-28",
-      "close": 1.48,
-      "volume": 189751,
-      "market_cap": null
-    },
     {
       "ticker": "AIB",
       "date": "2026-04-29",

@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782588529.6421201,
+  "data": {
+    "ticker": "AAP",
+    "name": "ADVANCE AUTO PARTS INC",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001158449",
+    "composite_figi": "BBG000F7RCJ1",
+    "share_class_figi": "BBG001SD2SB2",
+    "market_cap": 3571489113.6000004,
+    "phone_number": "(540) 362-4911",
+    "address": {
+      "address1": "4200 SIX FORKS ROAD",
+      "city": "RALEIGH",
+      "state": "NC",
+      "postal_code": "27609"
+    },
+    "description": "Advance Auto Parts is a leading auto-parts retailer in North America with more than 4,000 store and branch locations. About half of the firm's sales are geared toward the professional channel, with the remaining sales in the do-it-yourself market. Through its vast store footprint and distribution network, Advance manages thousands of stock-keeping units for various vehicle makes and models. The retailer primarily competes on inventory availability and service speed, making the operating efficiency of its hub-and-spoke distribution model critical to meeting customer needs.",
+    "sic_code": "5531",
+    "sic_description": "RETAIL-AUTO & HOME SUPPLY STORES",
+    "ticker_root": "AAP",
+    "homepage_url": "https://www.advanceautoparts.com",
+    "total_employees": 54007,
+    "list_date": "2001-11-29",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWR2YW5jZWF1dG9wYXJ0cy5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWR2YW5jZWF1dG9wYXJ0cy5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 60300000,
+    "weighted_shares_outstanding": 60329208,
+    "round_lot": 100
+  }
+}

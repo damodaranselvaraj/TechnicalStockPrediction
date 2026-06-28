@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782614972.5465708,
+  "data": {
+    "ticker": "ACIC",
+    "name": "American Coastal Insurance Corporation Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001401521",
+    "composite_figi": "BBG000TKFJQ7",
+    "share_class_figi": "BBG001T09W05",
+    "market_cap": 521473145.71999997,
+    "phone_number": "727-633-0851",
+    "address": {
+      "address1": "570 CARILLON PARKWAY",
+      "address2": "SUITE 100",
+      "city": "SAINT PETERSBURG",
+      "state": "FL",
+      "postal_code": "33716"
+    },
+    "description": "American Coastal Insurance Corp is a holding company that underwrites commercial residential property and casualty insurance policies in the United States through its wholly-owned insurance subsidiary.",
+    "sic_code": "6331",
+    "sic_description": "FIRE, MARINE & CASUALTY INSURANCE",
+    "ticker_root": "ACIC",
+    "homepage_url": "https://www.amcoastal.com",
+    "total_employees": 68,
+    "list_date": "2007-11-07",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YW1jb2FzdGFsLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YW1jb2FzdGFsLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 48464047,
+    "weighted_shares_outstanding": 48464047,
+    "round_lot": 100
+  }
+}

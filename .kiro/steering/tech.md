@@ -10,6 +10,7 @@
 - Fixed universe filtering workflow to handle Polygon.io API structure
 - Added volume type conversion for API float values
 - Added performance optimization: `max_stocks` parameter to control scan time
+- **Enabled market cap filtering with ticker details API integration**
 
 ## Quick Start
 
@@ -242,14 +243,47 @@ class CacheEntry(BaseModel):
 - Polygon.io API returns different response types: `/v3/reference/tickers` returns list, price endpoints return dict
 - Union type allows caching both formats
 
+### Market Cap Integration
+
+**Ticker Details Fetching** (`backend/services/polygon_client.py`):
+```python
+def get_ticker_details(self, ticker: str) -> Optional[Dict[str, Any]]:
+    """Retrieve detailed information for a specific ticker including market cap."""
+    url = f"{self.base_url}/v3/reference/tickers/{ticker}"
+    # Returns: market_cap, shares outstanding, description, industry, sector, etc.
+```
+
+**Implementation Notes**:
+- Uses `/v3/reference/tickers/{ticker}` endpoint (1 API call per ticker)
+- Returns full ticker details including market cap, shares outstanding, company info
+- Handles 404 errors gracefully (returns None if ticker not found)
+- Cached separately with key `details:{ticker}` (24-hour TTL)
+- Only invoked if `min_market_cap > 0` to avoid unnecessary API calls
+
+**Performance Optimization**:
+- Intelligent caching reduces API calls dramatically on subsequent scans
+- Market cap filter can be disabled by setting `min_market_cap = 0`
+- Cold cache: ~2x API calls per stock (price + details)
+- Warm cache: 0 additional API calls (all served from cache)
+
 ### Universe Filtering Workflow
 
 **IMPORTANT**: Polygon.io `/v3/reference/tickers` endpoint does NOT return price, volume, or market cap data - only ticker metadata.
 
 **Filtering Strategy** (`backend/api/routes.py`):
 1. **Step 2**: Get all common stocks (filter only by `type='CS'`), apply `max_stocks` limit
-2. **Step 3**: Fetch price history for each stock, then apply price/volume filters during analysis
-3. Market cap filtering temporarily removed (requires additional API calls)
+2. **Step 3**: For each stock:
+   - Fetch price history (apply price/volume filters)
+   - Fetch ticker details for market cap (apply market cap filter)
+   - Calculate SMAs (apply sufficient history filter)
+3. Both price history and ticker details are cached (24-hour TTL)
+
+**Market Cap Filtering** (enabled as of January 2025):
+- Uses `/v3/reference/tickers/{ticker}` endpoint to fetch market cap
+- Cached separately from price data (cache key: `details:{ticker}`)
+- Only fetched if `min_market_cap > 0` (optimization)
+- Stocks with null/missing market cap are excluded
+- Adds 1 API call per stock (mitigated by caching)
 
 This approach ensures filters work correctly with API limitations while maintaining reasonable performance.
 

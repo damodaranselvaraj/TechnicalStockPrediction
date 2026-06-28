@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580243.6324818,
+  "timestamp": 1782615093.087869,
   "data": [
-    {
-      "ticker": "ACN",
-      "date": "2026-04-28",
-      "close": 177.75,
-      "volume": 4427028,
-      "market_cap": null
-    },
     {
       "ticker": "ACN",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581749.2895975,
+  "timestamp": 1782617380.1749423,
   "data": [
-    {
-      "ticker": "AIRJ",
-      "date": "2026-04-28",
-      "close": 3.14,
-      "volume": 152730,
-      "market_cap": null
-    },
     {
       "ticker": "AIRJ",
       "date": "2026-04-29",

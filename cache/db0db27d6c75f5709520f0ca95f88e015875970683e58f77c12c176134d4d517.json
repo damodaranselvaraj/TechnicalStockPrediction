@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579944.741451,
+  "timestamp": 1782614668.6014647,
   "data": [
-    {
-      "ticker": "ACAA",
-      "date": "2026-04-28",
-      "close": 9.94,
-      "volume": 102,
-      "market_cap": null
-    },
     {
       "ticker": "ACAA",
       "date": "2026-05-01",

@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782617014.894528,
+  "data": {
+    "ticker": "AI",
+    "name": "C3.ai, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001577526",
+    "composite_figi": "BBG00Y6G6X31",
+    "share_class_figi": "BBG00Y6G6Y84",
+    "market_cap": 1360181173.75,
+    "phone_number": "650-503-2200",
+    "address": {
+      "address1": "1400 SEAPORT BLVD",
+      "city": "REDWOOD CITY",
+      "state": "CA",
+      "postal_code": "94063"
+    },
+    "description": "C3.ai Inc is an enterprise artificial intelligence company. The company provides software-as-a-service applications that enable customers to rapidly develop, deploy, and operate large-scale Enterprise AI applications across any infrastructure. It provides solutions under three divisions, namely, The C3 AI Platform, which is an end-to-end application development and runtime environment for designing, developing, and deploying AI applications; C3 AI Applications, which is a portfolio of pre-built, extensible, industry-specific, and application-specific Enterprise AI applications; and C3 Generative AI, which combines the utility of large language models. Geographically, the company derives revenue from North America, Europe, the Middle East and Africa, Asia Pacific, and the Rest of the World.",
+    "sic_code": "7372",
+    "sic_description": "SERVICES-PREPACKAGED SOFTWARE",
+    "ticker_root": "AI",
+    "homepage_url": "https://www.c3.ai",
+    "total_employees": 764,
+    "list_date": "2020-12-09",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YzMuYWk/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YzMuYWk/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 141791230,
+    "weighted_shares_outstanding": 155449277,
+    "round_lot": 100
+  }
+}

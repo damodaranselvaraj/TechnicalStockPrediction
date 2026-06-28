@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580909.944494,
+  "timestamp": 1782616116.936655,
   "data": [
-    {
-      "ticker": "AEON",
-      "date": "2026-04-28",
-      "close": 0.9844,
-      "volume": 38379,
-      "market_cap": null
-    },
     {
       "ticker": "AEON",
       "date": "2026-04-29",

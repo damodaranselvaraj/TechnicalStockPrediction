@@ -1,0 +1,35 @@
+{
+  "timestamp": 1782587989.42765,
+  "data": {
+    "ticker": "AACB",
+    "name": "Artius II Acquisition Inc. Class A Ordinary Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002034334",
+    "market_cap": 290310750.0,
+    "phone_number": "212 309 7668",
+    "address": {
+      "address1": "3 COLUMBUS CIRCLE",
+      "address2": "SUITE 2215",
+      "city": "NEW YORK",
+      "state": "NY",
+      "postal_code": "10019"
+    },
+    "description": "Artius II Acquisition Inc is a blank check company.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "AACB",
+    "homepage_url": "https://www.artiuscapital.com",
+    "list_date": "2025-04-07",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXJ0aXVzY2FwaXRhbC5jb20/images/2026-06-01_logo.svg"
+    },
+    "share_class_shares_outstanding": 22175000,
+    "weighted_shares_outstanding": 27675000,
+    "round_lot": 100
+  }
+}

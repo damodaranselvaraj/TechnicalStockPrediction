@@ -1,0 +1,37 @@
+{
+  "timestamp": 1782615391.7499042,
+  "data": {
+    "ticker": "ADAM",
+    "name": "Adamas Trust, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001273685",
+    "composite_figi": "BBG000GZ8014",
+    "share_class_figi": "BBG001SHHBR7",
+    "market_cap": 838404137.64,
+    "phone_number": "(212) 792-0107",
+    "address": {
+      "address1": "90 PARK AVENUE 23RD FLOOR",
+      "city": "NEW YORK",
+      "state": "NY",
+      "postal_code": "10016"
+    },
+    "description": "Adamas Trust Inc is an internally-managed REIT for U.S. federal income tax purposes, in the business of acquiring, investing in, financing, and managing mainly mortgage-related single-family and multi-family residential assets. Its objective is to deliver long-term stable distributions to its stockholders over changing economic conditions through a combination of net interest spread and capital gains from a diversified investment portfolio. The company's investment portfolio includes credit-sensitive single-family and multi-family assets.",
+    "sic_code": "6798",
+    "sic_description": "REAL ESTATE INVESTMENT TRUSTS",
+    "ticker_root": "ADAM",
+    "homepage_url": "https://www.adamasreit.com",
+    "total_employees": 221,
+    "list_date": "2004-06-24",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRhbWFzcmVpdC5jb20/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 89861108,
+    "weighted_shares_outstanding": 89861108,
+    "round_lot": 100
+  }
+}

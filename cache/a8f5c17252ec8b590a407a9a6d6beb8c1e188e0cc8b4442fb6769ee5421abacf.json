@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782616954.66239,
+  "data": {
+    "ticker": "AHR",
+    "name": "American Healthcare REIT, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001632970",
+    "composite_figi": "BBG01L820CZ4",
+    "share_class_figi": "BBG01L820DT9",
+    "market_cap": 10526299923.36,
+    "phone_number": "949-270-9200",
+    "address": {
+      "address1": "18191 VON KARMAN AVENUE",
+      "address2": "SUITE 300",
+      "city": "IRVINE",
+      "state": "CA",
+      "postal_code": "92612"
+    },
+    "description": "American Healthcare REIT Inc is a healthcare-focused real estate investment trust. It owns a diversified portfolio of clinical healthcare real estate properties, focusing on medical office buildings, skilled nursing facilities, senior housing, hospitals, and other healthcare-related facilities. It has four reportable business segments: integrated senior health campuses, outpatient medical, triple-net leased properties and SHOP. It generates majority of its revenue through Integrated Senior Health Campuses segment.",
+    "sic_code": "6798",
+    "sic_description": "REAL ESTATE INVESTMENT TRUSTS",
+    "ticker_root": "AHR",
+    "homepage_url": "https://www.americanhealthcarereit.com",
+    "total_employees": 121,
+    "list_date": "2024-02-07",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YW1lcmljYW5oZWFsdGhjYXJlcmVpdC5jb20/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 192722308,
+    "weighted_shares_outstanding": 206722308,
+    "round_lot": 100
+  }
+}

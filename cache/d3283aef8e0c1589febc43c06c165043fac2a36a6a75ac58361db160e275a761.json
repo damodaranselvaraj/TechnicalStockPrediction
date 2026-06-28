@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580543.5136375,
+  "timestamp": 1782615455.5450706,
   "data": [
-    {
-      "ticker": "ADBE",
-      "date": "2026-04-28",
-      "close": 243.2,
-      "volume": 4641728,
-      "market_cap": null
-    },
     {
       "ticker": "ADBE",
       "date": "2026-04-29",

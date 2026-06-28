@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580182.2053523,
+  "timestamp": 1782614970.414744,
   "data": [
-    {
-      "ticker": "ACIC",
-      "date": "2026-04-28",
-      "close": 12.25,
-      "volume": 216028,
-      "market_cap": null
-    },
     {
       "ticker": "ACIC",
       "date": "2026-04-29",

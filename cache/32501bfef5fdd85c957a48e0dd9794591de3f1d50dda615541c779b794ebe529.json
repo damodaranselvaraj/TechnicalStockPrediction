@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581032.1762664,
+  "timestamp": 1782616353.7832232,
   "data": [
-    {
-      "ticker": "AFG",
-      "date": "2026-04-28",
-      "close": 131.37,
-      "volume": 403581,
-      "market_cap": null
-    },
     {
       "ticker": "AFG",
       "date": "2026-04-29",

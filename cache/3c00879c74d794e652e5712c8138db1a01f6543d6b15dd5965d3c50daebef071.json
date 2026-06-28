@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580551.3323605,
+  "timestamp": 1782615570.0530522,
   "data": [
-    {
-      "ticker": "ADGM",
-      "date": "2026-04-28",
-      "close": 1.09,
-      "volume": 106534,
-      "market_cap": null
-    },
     {
       "ticker": "ADGM",
       "date": "2026-04-29",

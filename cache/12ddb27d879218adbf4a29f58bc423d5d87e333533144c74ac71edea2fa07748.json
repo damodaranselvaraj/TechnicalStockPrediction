@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782616592.1214945,
+  "data": {
+    "ticker": "AGI",
+    "name": "Alamos Gold Inc. Class A Common Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001178819",
+    "composite_figi": "BBG009HT6BL4",
+    "share_class_figi": "BBG009HT65S0",
+    "market_cap": 13065123936.21,
+    "description": "Alamos Gold Inc acquires, explores, and produces gold and other precious metals, and operates in two principal geographic areas: Canada and Mexico. The company has three operating segments being Young-Davidson, Island Gold District's operation operates in Canada, and the Mulatos mine operates in Sonora, Mexico. The company generates maximum revenue from the Island Gold District mines.",
+    "ticker_root": "AGI",
+    "homepage_url": "https://www.alamosgold.com",
+    "total_employees": 2402,
+    "list_date": "1996-10-11",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWxhbW9zZ29sZC5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWxhbW9zZ29sZC5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 419213811,
+    "weighted_shares_outstanding": 419965411,
+    "round_lot": 100
+  }
+}

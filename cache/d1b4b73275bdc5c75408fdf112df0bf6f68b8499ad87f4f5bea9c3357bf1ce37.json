@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581330.6294763,
+  "timestamp": 1782616832.5215302,
   "data": [
-    {
-      "ticker": "AGRO",
-      "date": "2026-04-28",
-      "close": 13.7,
-      "volume": 861057,
-      "market_cap": null
-    },
     {
       "ticker": "AGRO",
       "date": "2026-04-29",

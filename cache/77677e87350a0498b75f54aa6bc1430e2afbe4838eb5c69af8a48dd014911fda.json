@@ -1,0 +1,27 @@
+{
+  "timestamp": 1782588958.512138,
+  "data": {
+    "ticker": "ABTS",
+    "name": "Abits Group Inc Ordinary Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001864055",
+    "market_cap": 3435278.5199999996,
+    "description": "Abits Group Inc is a bitcoin mining company. The Company operates self-owned and hosted bitcoin mining facilities in Tennessee, United States.",
+    "ticker_root": "ABTS",
+    "homepage_url": "https://www.abitsgroup.com",
+    "total_employees": 11,
+    "list_date": "2021-08-17",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWJpdHNncm91cC5jb20/images/2026-04-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWJpdHNncm91cC5jb20/images/2026-04-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 2369995,
+    "weighted_shares_outstanding": 2961447,
+    "round_lot": 100
+  }
+}

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580248.1488621,
+  "timestamp": 1782615153.2998028,
   "data": [
-    {
-      "ticker": "ACOG",
-      "date": "2026-04-28",
-      "close": 6.2,
-      "volume": 84185,
-      "market_cap": null
-    },
     {
       "ticker": "ACOG",
       "date": "2026-04-29",

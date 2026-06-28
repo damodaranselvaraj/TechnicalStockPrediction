@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580245.1797001,
+  "timestamp": 1782615147.3362422,
   "data": [
-    {
-      "ticker": "ACNB",
-      "date": "2026-04-28",
-      "close": 52.15,
-      "volume": 115049,
-      "market_cap": null
-    },
     {
       "ticker": "ACNB",
       "date": "2026-04-29",

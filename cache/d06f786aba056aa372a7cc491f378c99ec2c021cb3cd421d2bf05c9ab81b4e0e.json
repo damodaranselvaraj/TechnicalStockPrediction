@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579941.8779142,
+  "timestamp": 1782614610.5468128,
   "data": [
-    {
-      "ticker": "ABX",
-      "date": "2026-04-28",
-      "close": 9.45,
-      "volume": 434192,
-      "market_cap": null
-    },
     {
       "ticker": "ABX",
       "date": "2026-04-29",

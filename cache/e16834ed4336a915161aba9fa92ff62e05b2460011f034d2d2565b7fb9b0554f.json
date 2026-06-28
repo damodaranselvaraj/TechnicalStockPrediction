@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580667.4984448,
+  "timestamp": 1782615748.111285,
   "data": [
-    {
-      "ticker": "ADSE",
-      "date": "2026-04-28",
-      "close": 12.14,
-      "volume": 2201,
-      "market_cap": null
-    },
     {
       "ticker": "ADSE",
       "date": "2026-04-29",

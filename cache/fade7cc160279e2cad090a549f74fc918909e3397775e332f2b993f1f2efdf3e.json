@@ -1,0 +1,26 @@
+{
+  "timestamp": 1782616529.6888638,
+  "data": {
+    "ticker": "AGBK",
+    "name": "AGI Inc",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002081206",
+    "market_cap": 1098719580.9,
+    "description": "AGI Inc is a technology-powered provider of specialized financial services in Brazil. It empowers clients to access their social security benefits, severance fund benefits, and public or private sector payrolls through secured lending solutions and complementary banking, credit and insurance products tailored as per client needs. The company has one operating segment related to the banking business. The Bank provides a standardized set of financial products and services exclusively to individuals, mainly focused on credit, including digital accounts, cards, payroll and personal loans, and insurance offered through partners.",
+    "ticker_root": "AGBK",
+    "homepage_url": "https://www.agibank.com",
+    "total_employees": 5001,
+    "list_date": "2026-02-11",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWdpYmFuay5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWdpYmFuay5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "weighted_shares_outstanding": 159930070,
+    "round_lot": 100
+  }
+}

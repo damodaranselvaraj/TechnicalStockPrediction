@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580967.977313,
+  "timestamp": 1782616229.070745,
   "data": [
-    {
-      "ticker": "AES",
-      "date": "2026-04-28",
-      "close": 14.48,
-      "volume": 12721861,
-      "market_cap": null
-    },
     {
       "ticker": "AES",
       "date": "2026-04-29",

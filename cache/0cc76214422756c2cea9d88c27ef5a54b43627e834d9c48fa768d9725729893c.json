@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615033.070989,
+  "data": {
+    "ticker": "ACLS",
+    "name": "Axcelis Technologies Inc",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001113232",
+    "composite_figi": "BBG000DW34S2",
+    "share_class_figi": "BBG001SF8W86",
+    "market_cap": 5553615187.9,
+    "phone_number": "978-787-4000",
+    "address": {
+      "address1": "108 CHERRY HILL DRIVE",
+      "city": "BEVERLY",
+      "state": "MA",
+      "postal_code": "01915"
+    },
+    "description": "Axcelis Technologies Inc designs, manufactures, and services ion implantation and other processing equipment used in the fabrication of semiconductor chips. In addition to equipment, the company provides aftermarket lifecycle products and services, including used tools, spare parts, equipment upgrades, maintenance services, and customer training. Geographically, the group has a business presence in North America, Asia Pacific, and Europe, of which key revenue is derived from the Asia Pacific.",
+    "sic_code": "3559",
+    "sic_description": "SPECIAL INDUSTRY MACHINERY, NEC",
+    "ticker_root": "ACLS",
+    "homepage_url": "https://www.axcelis.com",
+    "total_employees": 1465,
+    "list_date": "2000-07-11",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXhjZWxpcy5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YXhjZWxpcy5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 30733897,
+    "weighted_shares_outstanding": 30733897,
+    "round_lot": 100
+  }
+}

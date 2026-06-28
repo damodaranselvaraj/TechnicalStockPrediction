@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581083.5251694,
+  "timestamp": 1782616357.7869349,
   "data": [
-    {
-      "ticker": "AFJK",
-      "date": "2026-04-28",
-      "close": 46.115,
-      "volume": 25767,
-      "market_cap": null
-    },
     {
       "ticker": "AFJK",
       "date": "2026-04-29",

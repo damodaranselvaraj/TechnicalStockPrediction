@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580911.957635,
+  "timestamp": 1782616169.5645213,
   "data": [
-    {
-      "ticker": "AEP",
-      "date": "2026-04-28",
-      "close": 135.59,
-      "volume": 2367984,
-      "market_cap": null
-    },
     {
       "ticker": "AEP",
       "date": "2026-04-29",

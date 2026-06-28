@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581208.4128284,
+  "timestamp": 1782616596.1310725,
   "data": [
-    {
-      "ticker": "AGIO",
-      "date": "2026-04-28",
-      "close": 24.8,
-      "volume": 885503,
-      "market_cap": null
-    },
     {
       "ticker": "AGIO",
       "date": "2026-04-29",

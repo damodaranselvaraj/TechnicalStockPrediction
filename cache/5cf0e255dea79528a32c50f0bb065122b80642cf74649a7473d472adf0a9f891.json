@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782588593.0292435,
+  "data": {
+    "ticker": "AAT",
+    "name": "AMERICAN ASSETS TRUST, INC.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001500217",
+    "composite_figi": "BBG00161BCR0",
+    "share_class_figi": "BBG001TCBJS5",
+    "market_cap": 1508375297.52,
+    "phone_number": "(858) 350-2600",
+    "address": {
+      "address1": "3420 CARMEL MOUNTAIN ROAD",
+      "address2": "SUITE 100",
+      "city": "SAN DIEGO",
+      "state": "CA",
+      "postal_code": "92121"
+    },
+    "description": "American Assets Trust Inc is a self-administered real estate investment trust based in the United States. The company invests in, operates, and develops retail, office, residential, and mixed-use properties. Properties are predominantly located in South California, Northern California, Oregon, Washington, and Hawaii. American Assets operates through four segments based on property type: retail; office; mixed-use, which consists of retail and hotel components; and multifamily, which includes the company's apartment properties. The retail and office segments collectively contribute the majority of the total revenue.",
+    "sic_code": "6798",
+    "sic_description": "REAL ESTATE INVESTMENT TRUSTS",
+    "ticker_root": "AAT",
+    "homepage_url": "https://www.americanassetstrust.com",
+    "total_employees": 238,
+    "list_date": "2011-01-13",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YW1lcmljYW5hc3NldHN0cnVzdC5jb20/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YW1lcmljYW5hc3NldHN0cnVzdC5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 61390936,
+    "weighted_shares_outstanding": 61390936,
+    "round_lot": 100
+  }
+}

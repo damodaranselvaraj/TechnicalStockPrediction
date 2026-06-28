@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782588833.0601692,
+  "data": {
+    "ticker": "ABM",
+    "name": "ABM Industries, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000771497",
+    "composite_figi": "BBG000B9YYH7",
+    "share_class_figi": "BBG001S5N9B8",
+    "market_cap": 2626182778.0899997,
+    "phone_number": "212 297-0200",
+    "address": {
+      "address1": "ONE LIBERTY PLAZA",
+      "address2": "7TH FLOOR",
+      "city": "NEW YORK",
+      "state": "NY",
+      "postal_code": "10006"
+    },
+    "description": "ABM Industries Inc is a provider of integrated facility solutions. It offers its solutions through five segments: Business and Industry, Manufacturing and Distribution, Education, Aviation and Technical solutions. The company derives the majority of its revenue from the business and industry segment, which encompasses janitorial, facilities engineering, and parking services for commercial real estate properties and sports and entertainment venues, hospitals, as well as vehicle maintenance and other services to rental car providers. The company mainly operates in the United States of America.",
+    "sic_code": "7340",
+    "sic_description": "SERVICES-TO DWELLINGS & OTHER BUILDINGS",
+    "ticker_root": "ABM",
+    "homepage_url": "https://www.abm.com",
+    "total_employees": 113000,
+    "list_date": "1972-06-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWJtLmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWJtLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 58580923,
+    "weighted_shares_outstanding": 58580923,
+    "round_lot": 100
+  }
+}

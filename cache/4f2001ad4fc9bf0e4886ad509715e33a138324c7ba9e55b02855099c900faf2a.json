@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579707.5922287,
+  "timestamp": 1782588656.008796,
   "data": [
-    {
-      "ticker": "ABBV",
-      "date": "2026-04-28",
-      "close": 197.69,
-      "volume": 6313097,
-      "market_cap": null
-    },
     {
       "ticker": "ABBV",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580671.5310593,
+  "timestamp": 1782615753.7973678,
   "data": [
-    {
-      "ticker": "ADT",
-      "date": "2026-04-28",
-      "close": 7.19,
-      "volume": 7520824,
-      "market_cap": null
-    },
     {
       "ticker": "ADT",
       "date": "2026-04-29",

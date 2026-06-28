@@ -1,0 +1,33 @@
+{
+  "timestamp": 1782588044.5141351,
+  "data": {
+    "ticker": "AACI",
+    "name": "Armada Acquisition Corp. III Class A Ordinary Share",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002092897",
+    "market_cap": 338596848.29999995,
+    "phone_number": "215.543.6886",
+    "address": {
+      "address1": "89 NEXUS WAY",
+      "city": "CARMANA BAY",
+      "postal_code": "KY 1-9009"
+    },
+    "description": "Armada Acquisition Corp III is a blank check company or special purpose acquisition company (SPAC), formed for the purpose of entering into a merger, share exchange, asset acquisition, share purchase, recapitalization, reorganization or similar business combination with one or more businesses.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "AACI",
+    "homepage_url": "https://www.armadaacq.com",
+    "list_date": "2026-03-27",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXJtYWRhYWNxLmNvbQ/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 25522000,
+    "weighted_shares_outstanding": 34029834,
+    "round_lot": 100
+  }
+}

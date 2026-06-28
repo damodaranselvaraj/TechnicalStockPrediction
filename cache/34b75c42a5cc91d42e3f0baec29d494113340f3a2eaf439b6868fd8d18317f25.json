@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580367.036369,
+  "timestamp": 1782615275.3093424,
   "data": [
-    {
-      "ticker": "ACU",
-      "date": "2026-04-28",
-      "close": 41.66,
-      "volume": 8432,
-      "market_cap": null
-    },
     {
       "ticker": "ACU",
       "date": "2026-04-29",

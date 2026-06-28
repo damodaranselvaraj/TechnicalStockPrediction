@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581813.454333,
+  "timestamp": 1782617498.1603048,
   "data": [
-    {
-      "ticker": "AIXC",
-      "date": "2026-04-28",
-      "close": 1.48,
-      "volume": 16262,
-      "market_cap": null
-    },
     {
       "ticker": "AIXC",
       "date": "2026-04-29",

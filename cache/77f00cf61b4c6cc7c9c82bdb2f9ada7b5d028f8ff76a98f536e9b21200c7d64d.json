@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579524.817205,
+  "timestamp": 1782587990.6307101,
   "data": [
-    {
-      "ticker": "AACI",
-      "date": "2026-04-28",
-      "close": 9.91,
-      "volume": 16823,
-      "market_cap": null
-    },
     {
       "ticker": "AACI",
       "date": "2026-04-30",

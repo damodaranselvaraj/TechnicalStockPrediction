@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782614734.2807004,
+  "data": {
+    "ticker": "ACDC",
+    "name": "ProFrac Holding Corp. Class A Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001881487",
+    "composite_figi": "BBG013PRYPJ2",
+    "share_class_figi": "BBG013PRYQC7",
+    "market_cap": 1034866707.16,
+    "phone_number": "254-776-3722",
+    "address": {
+      "address1": "333 SHOPS BOULEVARD",
+      "address2": "SUITE 301",
+      "city": "WILLOW PARK",
+      "state": "TX",
+      "postal_code": "76087"
+    },
+    "description": "ProFrac Holding Corp is a technology-focused, vertically integrated energy services company providing hydraulic fracturing, proppant production, completion services, and related products, including distributed power generation, to upstream oil and natural gas companies in the United States. The Company operates through four segments: Stimulation Services, Proppant Production, Manufacturing, and Flotek. The Stimulation Services segment, which generates maximum revenue, provides hydraulic fracturing services using mobile units and auxiliary equipment. The Proppant Production segment supplies proppant, the Manufacturing segment sells engineered products such as pumps, valves, and piping, and Flotek is a chemistry and data technology company serving the E&P industry.",
+    "sic_code": "1389",
+    "sic_description": "OIL & GAS FIELD SERVICES, NEC",
+    "ticker_root": "ACDC",
+    "homepage_url": "https://www.profrac.com",
+    "total_employees": 2280,
+    "list_date": "2022-05-13",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/cHJvZnJhYy5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/cHJvZnJhYy5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 180920753,
+    "weighted_shares_outstanding": 180920753,
+    "round_lot": 100
+  }
+}

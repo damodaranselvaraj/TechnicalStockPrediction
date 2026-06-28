@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581090.1914144,
+  "timestamp": 1782616415.9875326,
   "data": [
-    {
-      "ticker": "AFRM",
-      "date": "2026-04-28",
-      "close": 63.16,
-      "volume": 3308963,
-      "market_cap": null
-    },
     {
       "ticker": "AFRM",
       "date": "2026-04-29",

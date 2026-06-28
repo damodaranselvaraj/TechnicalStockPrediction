@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782617433.9038332,
+  "data": {
+    "ticker": "AIRO",
+    "name": "AIRO Group Holdings, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001927958",
+    "composite_figi": "BBG01FRGW2W5",
+    "share_class_figi": "BBG01FRGW2Z2",
+    "market_cap": 211314727.67999998,
+    "phone_number": "(505) 338-2434",
+    "address": {
+      "address1": "8444 WESTPARK DRIVE",
+      "address2": "SUITE 840",
+      "city": "MCLEAN",
+      "state": "VA",
+      "postal_code": "22102"
+    },
+    "description": "AIRO Group Holdings Inc is an aerospace, autonomy, and air mobility platform targeting aerospace and defense opportunities. The company is organized into four operating segments: Drones, which derive maximum revenue, Avionics, Training, and Electric Air Mobility. The Drones segment develops, manufactures, and sells drones. The Avionics segment develops, manufactures, and sells avionics for military and general aviation aircraft, drones, and electric vertical takeoff and landing (eVTOL) aircraft. The Training segment provides military pilot training. The Electric Air Mobility segment is developing a rotorcraft eVTOL for cargo and passenger use for fixed route flights, on-demand trips, and Others. Geographically, it operates in United States, which derives majority revenue, and Europe.",
+    "sic_code": "3721",
+    "sic_description": "AIRCRAFT",
+    "ticker_root": "AIRO",
+    "homepage_url": "https://www.theairogroup.com",
+    "total_employees": 223,
+    "list_date": "2025-06-13",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/dGhlYWlyb2dyb3VwLmNvbQ/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 31445644,
+    "weighted_shares_outstanding": 31445644,
+    "round_lot": 100
+  }
+}

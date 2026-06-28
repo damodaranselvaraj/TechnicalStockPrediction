@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580427.0229802,
+  "timestamp": 1782615389.989544,
   "data": [
-    {
-      "ticker": "ADAM",
-      "date": "2026-04-28",
-      "close": 8.13,
-      "volume": 834698,
-      "market_cap": null
-    },
     {
       "ticker": "ADAM",
       "date": "2026-04-29",

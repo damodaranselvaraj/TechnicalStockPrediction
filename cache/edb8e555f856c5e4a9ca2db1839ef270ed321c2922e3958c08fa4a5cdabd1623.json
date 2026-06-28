@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782617616.147255,
+  "data": {
+    "ticker": "AKAN",
+    "name": "Akanda Corp. Common Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001888014",
+    "composite_figi": "BBG013GQ5XT8",
+    "share_class_figi": "BBG013GQ5XV5",
+    "market_cap": 8047714.08,
+    "description": "Akanda Corp is a cannabis cultivation, manufacturing, and distribution company. The company is a medical cannabis & hemp and wellness platform company seeking to help people lives through improved access to high-quality and affordable products. The Company is also in the business of leasing fiber optic networks and telecommunication towers, through its subsidiary. The company has four reportable segments: Infrastructure, Cultivation, Distribution, and Corporate. A majority of its revenue is generated from the Infrastructure segment, which relates to the leasing and/or rental of fiber optic networks and telecommunication towers at First Towers in Mexico.",
+    "ticker_root": "AKAN",
+    "homepage_url": "https://www.akandacorp.com",
+    "total_employees": 6,
+    "list_date": "2022-03-15",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWthbmRhY29ycC5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWthbmRhY29ycC5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 540841,
+    "weighted_shares_outstanding": 540841,
+    "round_lot": 100
+  }
+}

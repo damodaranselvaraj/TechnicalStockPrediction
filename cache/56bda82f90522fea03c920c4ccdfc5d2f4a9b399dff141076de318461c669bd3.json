@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580903.2585518,
+  "timestamp": 1782616108.9543216,
   "data": [
-    {
-      "ticker": "AEMD",
-      "date": "2026-04-28",
-      "close": 2.15,
-      "volume": 4410,
-      "market_cap": null
-    },
     {
       "ticker": "AEMD",
       "date": "2026-04-29",

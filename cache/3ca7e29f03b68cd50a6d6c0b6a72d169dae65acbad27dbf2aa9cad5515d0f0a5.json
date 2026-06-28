@@ -1,0 +1,22 @@
+{
+  "timestamp": 1782617074.9115202,
+  "data": {
+    "ticker": "AIBZ",
+    "name": "Bitzero Holdings Inc. Common Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002100457",
+    "composite_figi": "BBG01YXYYPL7",
+    "share_class_figi": "BBG01YQ5SY72",
+    "description": "Bitzero Holdings Inc is a provider of IT energy infrastructure and high-efficiency power for data centers. It focuses on data center development, Bitcoin mining, and obtaining strategic data center hosting partnerships. The company has four data center locations in the North American and Scandinavian regions, powered by clean, low-carbon energy sources. The company is driven by experience in infrastructure and a passion for positive change to become the international leader in Blockchain mining and HPC hosting in a sustainable fashion that emphasizes the long-term value proposition for all stakeholders.",
+    "ticker_root": "AIBZ",
+    "homepage_url": "https://www.bitzero.com",
+    "total_employees": 8,
+    "list_date": "2026-06-09",
+    "round_lot": 100
+  }
+}

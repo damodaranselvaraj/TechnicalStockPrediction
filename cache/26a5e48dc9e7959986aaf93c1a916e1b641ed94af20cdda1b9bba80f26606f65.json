@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782616297.7657924,
+  "data": {
+    "ticker": "AEYE",
+    "name": "AudioEye, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001362190",
+    "composite_figi": "BBG002ZQLQB6",
+    "share_class_figi": "BBG002ZQLQC5",
+    "market_cap": 74710621.7,
+    "phone_number": "866-331-5324",
+    "address": {
+      "address1": "5210 E. WILLIAMS CIRCLE",
+      "address2": "SUITE 750",
+      "city": "TUCSON",
+      "state": "AZ",
+      "postal_code": "85711"
+    },
+    "description": "AudioEye Inc is a software solution provider delivering immediate ADA and WCAG accessibility compliance at scale. Through patented technology, subject matter expertise and proprietary processes, it is eradicating all barriers to digital accessibility, helping creators get accessible and supporting them with ongoing advisory and automated upkeep. It helps everyone identify and resolve issues of accessibility and enhance user experiences, automating digital accessibility for the widest audiences. It generates revenue through the sale of subscriptions for software-as-a-service (SaaS). accessibility solutions.",
+    "sic_code": "7372",
+    "sic_description": "SERVICES-PREPACKAGED SOFTWARE",
+    "ticker_root": "AEYE",
+    "homepage_url": "https://www.audioeye.com",
+    "total_employees": 116,
+    "list_date": "2013-04-15",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXVkaW9leWUuY29t/images/2026-06-01_logo.svg"
+    },
+    "share_class_shares_outstanding": 12493415,
+    "weighted_shares_outstanding": 12493415,
+    "round_lot": 100
+  }
+}

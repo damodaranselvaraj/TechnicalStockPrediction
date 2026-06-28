@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580128.1095643,
+  "timestamp": 1782614967.1148398,
   "data": [
-    {
-      "ticker": "ACI",
-      "date": "2026-04-28",
-      "close": 16.56,
-      "volume": 4648215,
-      "market_cap": null
-    },
     {
       "ticker": "ACI",
       "date": "2026-04-29",

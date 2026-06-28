@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581086.3168187,
+  "timestamp": 1782616409.5209618,
   "data": [
-    {
-      "ticker": "AFL",
-      "date": "2026-04-28",
-      "close": 116.29,
-      "volume": 1790047,
-      "market_cap": null
-    },
     {
       "ticker": "AFL",
       "date": "2026-04-29",

@@ -1,0 +1,30 @@
+{
+  "timestamp": 1782588050.694565,
+  "data": {
+    "ticker": "AACP",
+    "name": "Apogee Acquisition Corp Class A Ordinary Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002102123",
+    "market_cap": 233761200.00000003,
+    "phone_number": "771.210.4643",
+    "address": {
+      "address1": "2106 HOUSE AVE SUITE 375",
+      "city": "CHEYENNE",
+      "state": "WY",
+      "postal_code": "82001"
+    },
+    "description": "Apogee Acquisition Corp is a blank check company.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "AACP",
+    "list_date": "2026-05-28",
+    "share_class_shares_outstanding": 17250000,
+    "weighted_shares_outstanding": 23470000,
+    "round_lot": 100
+  }
+}

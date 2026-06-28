@@ -1,0 +1,27 @@
+{
+  "timestamp": 1782616834.3391032,
+  "data": {
+    "ticker": "AGRO",
+    "name": "ADECOAGRO S.A.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001499505",
+    "market_cap": 1342068733.8000002,
+    "description": "Adecoagro SA is a Luxembourg-based agricultural company. It is involved in a wide range of businesses, including farming crops and other agricultural products, dairy operations sugar, ethanol, energy production, and land transformation. The group operates in two lines of business, namely, Farming and Sugar, Ethanol and Energy. The Farming is further comprised of three reportable segments: Crops, Rice and Dairy. Sugar, Ethanol and Energy Segment, consists of cultivating sugarcane, which is processed in owned sugar mills, transformed into ethanol, sugar and electricity, in addition to biomethane and then marketed.",
+    "ticker_root": "AGRO",
+    "homepage_url": "https://www.adecoagro.com",
+    "total_employees": 10283,
+    "list_date": "2011-01-28",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRlY29hZ3JvLmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRlY29hZ3JvLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 142576786,
+    "weighted_shares_outstanding": 144308466,
+    "round_lot": 100
+  }
+}

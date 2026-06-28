@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581809.3918347,
+  "timestamp": 1782617491.2155437,
   "data": [
-    {
-      "ticker": "AIT",
-      "date": "2026-04-28",
-      "close": 301.24,
-      "volume": 591872,
-      "market_cap": null
-    },
     {
       "ticker": "AIT",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580963.3354404,
+  "timestamp": 1782616173.2861254,
   "data": [
-    {
-      "ticker": "AER",
-      "date": "2026-04-28",
-      "close": 137.13,
-      "volume": 1358901,
-      "market_cap": null
-    },
     {
       "ticker": "AER",
       "date": "2026-04-29",

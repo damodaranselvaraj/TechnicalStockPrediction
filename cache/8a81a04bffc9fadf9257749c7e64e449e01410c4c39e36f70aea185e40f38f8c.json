@@ -1,0 +1,37 @@
+{
+  "timestamp": 1782617018.8535895,
+  "data": {
+    "ticker": "AIAI",
+    "name": "AIAI Holdings Corporation Class A Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002096362",
+    "composite_figi": "BBG01ZBN7TR8",
+    "share_class_figi": "BBG01ZBN7TS7",
+    "market_cap": 1125023840.0,
+    "phone_number": "(214) 935-9840",
+    "address": {
+      "address1": "17304 PRESTON ROAD, SUITE 520",
+      "city": "DALLAS",
+      "state": "TX",
+      "postal_code": "75252"
+    },
+    "description": "AIAI Holdings Corp operates through a business model that applies licensed AI technology to strategically acquired portfolio companies. It generates revenue through products and services distributed by these subsidiary operating companies, which it aims to enhance through AI implementation. The company focuses on building an AI-powered ecosystem by targeting companies where AI integration may enhance operations. It seeks companies across sectors such as civil construction, blockchain data validation, telehealth services, edge analytics, healthcare case management, and office supply remarketing.",
+    "sic_code": "7374",
+    "sic_description": "SERVICES-COMPUTER PROCESSING & DATA PREPARATION",
+    "ticker_root": "AIAI",
+    "homepage_url": "https://www.aiaiholdings.com",
+    "list_date": "2026-05-14",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWlhaWhvbGRpbmdzLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWlhaWhvbGRpbmdzLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 70313990,
+    "weighted_shares_outstanding": 70313990,
+    "round_lot": 100
+  }
+}

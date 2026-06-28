@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782617259.202346,
+  "data": {
+    "ticker": "AIN",
+    "name": "Albany International Corp Class A",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000819793",
+    "composite_figi": "BBG000BRWWH3",
+    "share_class_figi": "BBG001S5VKN1",
+    "market_cap": 2128323522.78,
+    "phone_number": "(603) 330-5850",
+    "address": {
+      "address1": "216 AIRPORT DRIVE",
+      "city": "ROCHESTER",
+      "state": "NH",
+      "postal_code": "03867"
+    },
+    "description": "Albany International Corp is a textiles and materials processing company specializing in engineered fabrics and composite components and assemblies for the paper, industrial manufacturing and aerospace industries. It operates through two segments: Machine Clothing, which produces custom-designed fabrics and high-speed process belts for paper, paperboard, tissue, towel and pulp, as well as engineered fabrics for other industrial applications, and contributes the majority of revenue; and Albany Engineered Composites, which provides engineered composite parts for the aerospace and defense industries. The company generates revenue from the United States, Switzerland, Brazil, China, Mexico, France and other areas.",
+    "sic_code": "2221",
+    "sic_description": "BROADWOVEN FABRIC MILLS, MAN MADE FIBER & SILK",
+    "ticker_root": "AIN",
+    "homepage_url": "https://www.albint.com",
+    "total_employees": 5700,
+    "list_date": "1987-09-30",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWxiaW50LmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWxiaW50LmNvbQ/images/2026-06-01_icon.png"
+    },
+    "share_class_shares_outstanding": 28400000,
+    "weighted_shares_outstanding": 28354963,
+    "round_lot": 100
+  }
+}

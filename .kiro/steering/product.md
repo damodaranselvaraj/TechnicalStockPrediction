@@ -18,10 +18,11 @@ The Bullish Stock Scanner is a web application that identifies and ranks the mos
 ## Core Functionality
 
 ### Stock Universe Filtering
-- Filter US common stocks by minimum price threshold (default ≥$10)
-- Filter by minimum average daily volume (default ≥$20M)
-- Filter by minimum market capitalization (default ≥$100M)
-- Ensure sufficient trading history (≥150 trading days)
+- Filter US common stocks by minimum price threshold (default ≥$5)
+- Filter by minimum average daily volume (default ≥100,000 shares)
+- Filter by minimum market capitalization (default ≥$100M) - **ENABLED**
+- Ensure sufficient trading history (≥50 days for SMA calculations)
+- Market cap data fetched from Polygon.io ticker details API with 24-hour caching
 
 ### Technical Analysis
 - Calculate 20-day and 50-day Simple Moving Averages (SMAs)
@@ -41,7 +42,9 @@ The Bullish Stock Scanner is a web application that identifies and ranks the mos
 - Real-time data from Massive REST API (https://api.massive.com)
 - Formerly Polygon.io, same authentication token works
 - Daily OHLCV bars adjusted for splits and dividends
-- File-based caching (24-hour TTL) to minimize API costs
+- Market cap and company details from ticker details endpoint
+- File-based caching (24-hour TTL) for price history and ticker details
+- Intelligent caching minimizes API costs
 
 ### User Interface
 - Professional, lightweight design using AWS CloudScape components
@@ -72,6 +75,7 @@ The initial release focuses on core scanning functionality with:
 - ✅ Universe filtering workflow optimized for Polygon.io API structure
 - ✅ Volume type conversion handling
 - ✅ `max_stocks` parameter for scan time control (50-5000 stocks)
+- ✅ Market cap filtering enabled with ticker details API integration
 
 **Deferred to Phase 2:**
 - Additional indicators (RSI, MACD, ATR, volume analysis)
@@ -116,14 +120,25 @@ The initial release focuses on core scanning functionality with:
 ## Performance Characteristics
 
 ### Scan Time vs Stock Count
-The `max_stocks` parameter allows users to balance thoroughness with speed:
+
+The `max_stocks` parameter and market cap filtering affect scan performance:
+
+**Without Market Cap Filter** (`min_market_cap = 0`):
 - **50 stocks**: ~30 seconds (quick preview)
 - **100 stocks** (default): ~1 minute (balanced)
 - **500 stocks**: ~5 minutes (comprehensive)
 - **1000 stocks**: ~10 minutes (thorough analysis)
-- **5000 stocks** (max): ~50 minutes (full universe scan)
 
-Users can start with default settings for fast results, then increase for more comprehensive scans.
+**With Market Cap Filter Enabled** (`min_market_cap > 0`, cold cache):
+- **50 stocks**: ~1 minute (2x API calls)
+- **100 stocks**: ~2 minutes (2x API calls)
+- **500 stocks**: ~10 minutes (2x API calls)
+- **1000 stocks**: ~20 minutes (2x API calls)
+
+**With Warm Cache** (within 24 hours):
+- Near-instant for all sizes (all data served from cache)
+
+Users can start with default settings for fast results, then increase for more comprehensive scans. Set `min_market_cap = 0` to disable market cap filtering for faster scans.
 
 ## Key Product Principles
 
@@ -199,6 +214,7 @@ Users can start with default settings for fast results, then increase for more c
 - **Professional UI**: CloudScape components provide Amazon-quality experience
 - **Open Design**: Clear requirements and design documents for transparency
 - **User-Controlled Performance**: Configurable scan size balances speed vs thoroughness
+- **Complete Filtering**: Active market cap filtering with intelligent caching
 
 ### Limitations (MVP)
 - Basic scoring (SMA-only, no advanced patterns)
@@ -206,7 +222,7 @@ Users can start with default settings for fast results, then increase for more c
 - No position sizing or risk management calculations
 - No user accounts, watchlists, or alerts
 - No mobile app or responsive design optimization
-- Market cap filtering temporarily disabled (API limitations)
+- Market cap filtering adds API overhead (mitigated by caching)
 
 ## Roadmap
 

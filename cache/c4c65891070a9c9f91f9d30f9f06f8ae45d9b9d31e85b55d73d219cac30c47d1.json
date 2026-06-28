@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581028.0845578,
+  "timestamp": 1782616349.3988993,
   "data": [
-    {
-      "ticker": "AFBI",
-      "date": "2026-04-28",
-      "close": 22.44,
-      "volume": 6858,
-      "market_cap": null
-    },
     {
       "ticker": "AFBI",
       "date": "2026-04-29",

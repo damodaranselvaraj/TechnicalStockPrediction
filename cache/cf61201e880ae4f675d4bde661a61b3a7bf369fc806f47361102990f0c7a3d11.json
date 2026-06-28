@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581390.6883168,
+  "timestamp": 1782616950.382273,
   "data": [
-    {
-      "ticker": "AHMA",
-      "date": "2026-04-28",
-      "close": 1.02,
-      "volume": 97765,
-      "market_cap": null
-    },
     {
       "ticker": "AHMA",
       "date": "2026-04-29",

@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615269.7166324,
+  "data": {
+    "ticker": "ACT",
+    "name": "Enact Holdings, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001823529",
+    "composite_figi": "BBG00WSNP4R3",
+    "share_class_figi": "BBG00WSNP4S2",
+    "market_cap": 6231777256.8,
+    "phone_number": "(919) 846-4100",
+    "address": {
+      "address1": "8325 SIX FORKS ROAD",
+      "city": "RALEIGH",
+      "state": "NC",
+      "postal_code": "27615"
+    },
+    "description": "Enact Holdings Inc is a private mortgage insurance company serving the United States housing finance market. The company operates in a single reportable segment namely Mortgage Insurance The principal mortgage insurance customers are originators of residential mortgage loans that determines the mortgage insurer or insurers to be used for the placement of mortgage insurance written on loans originated. The company is engaged in writing and assuming residential mortgage guaranty insurance.",
+    "sic_code": "6411",
+    "sic_description": "INSURANCE AGENTS, BROKERS & SERVICE",
+    "ticker_root": "ACT",
+    "homepage_url": "https://www.enactmi.com",
+    "total_employees": 419,
+    "list_date": "2021-09-16",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/ZW5hY3RtaS5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/ZW5hY3RtaS5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 139600745,
+    "weighted_shares_outstanding": 139600745,
+    "round_lot": 100
+  }
+}

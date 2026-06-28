@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579586.2556498,
+  "timestamp": 1782588167.037337,
   "data": [
-    {
-      "ticker": "AAMI",
-      "date": "2026-04-28",
-      "close": 66.91,
-      "volume": 313063,
-      "market_cap": null
-    },
     {
       "ticker": "AAMI",
       "date": "2026-04-29",

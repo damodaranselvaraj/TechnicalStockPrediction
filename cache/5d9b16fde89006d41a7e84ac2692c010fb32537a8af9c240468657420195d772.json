@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581629.0982747,
+  "timestamp": 1782617253.222123,
   "data": [
-    {
-      "ticker": "AIM",
-      "date": "2026-04-28",
-      "close": 0.52,
-      "volume": 127582,
-      "market_cap": null
-    },
     {
       "ticker": "AIM",
       "date": "2026-04-29",

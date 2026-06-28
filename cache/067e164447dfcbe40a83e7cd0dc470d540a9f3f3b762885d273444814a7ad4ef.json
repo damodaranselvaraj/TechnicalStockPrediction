@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580727.5827484,
+  "timestamp": 1782615816.069016,
   "data": [
-    {
-      "ticker": "ADUS",
-      "date": "2026-04-28",
-      "close": 98.84,
-      "volume": 241383,
-      "market_cap": null
-    },
     {
       "ticker": "ADUS",
       "date": "2026-04-29",

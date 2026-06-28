@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782616830.1380842,
+  "data": {
+    "ticker": "AGPU",
+    "name": "Axe Compute Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001446159",
+    "composite_figi": "BBG000PVXTF7",
+    "share_class_figi": "BBG001T619N6",
+    "market_cap": 69999538.17999999,
+    "phone_number": "412-432-1500",
+    "address": {
+      "address1": "91 43RD STREET",
+      "address2": "SUITE 110",
+      "city": "PITTSBURGH",
+      "state": "PA",
+      "postal_code": "15201"
+    },
+    "description": "Axe Compute Inc functions as an active infrastructure operator. The company intends to expand access to AI compute resources by utilizing the Aethir network, which provides scalable, cost-efficient cloud GPU services for AI, machine learning, gaming, and rendering applications. Through the use of Aethir's decentralized international infrastructure, the company aims to provide access to bare-metal GPUs at scale for both emerging and established organizations.",
+    "sic_code": "6199",
+    "sic_description": "FINANCE SERVICES",
+    "ticker_root": "AGPU",
+    "homepage_url": "https://www.axecompute.com",
+    "total_employees": 14,
+    "list_date": "2010-05-03",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXhlY29tcHV0ZS5jb20/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YXhlY29tcHV0ZS5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 10819094,
+    "weighted_shares_outstanding": 10819094,
+    "round_lot": 100
+  }
+}

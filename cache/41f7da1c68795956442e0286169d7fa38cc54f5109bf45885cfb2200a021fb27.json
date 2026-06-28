@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615329.867078,
+  "data": {
+    "ticker": "ACVA",
+    "name": "ACV Auctions Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001637873",
+    "composite_figi": "BBG00G5JGQ66",
+    "share_class_figi": "BBG00G5JGQ75",
+    "market_cap": 1147022753.5800002,
+    "phone_number": "585-317-0406",
+    "address": {
+      "address1": "640 ELLICOTT STREET",
+      "city": "BUFFALO",
+      "state": "NY",
+      "postal_code": "14203"
+    },
+    "description": "ACV Auctions Inc operates a mobile platform for wholesale car auctions. It provides a digital marketplace for wholesale vehicle transactions and data services that offer transparent and accurate vehicle information for customers. Additionally, the company's marketplace platform is supported by remarketing centers in various locations throughout the United States.",
+    "sic_code": "7389",
+    "sic_description": "SERVICES-BUSINESS SERVICES, NEC",
+    "ticker_root": "ACVA",
+    "homepage_url": "https://www.acvauctions.com",
+    "total_employees": 3200,
+    "list_date": "2021-03-24",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWN2YXVjdGlvbnMuY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWN2YXVjdGlvbnMuY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 174584894,
+    "weighted_shares_outstanding": 174584894,
+    "round_lot": 100
+  }
+}

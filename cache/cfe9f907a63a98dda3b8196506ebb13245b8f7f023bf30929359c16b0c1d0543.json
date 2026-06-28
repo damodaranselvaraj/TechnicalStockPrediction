@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581691.2010572,
+  "timestamp": 1782617319.352192,
   "data": [
-    {
-      "ticker": "AIR",
-      "date": "2026-04-28",
-      "close": 108.86,
-      "volume": 443461,
-      "market_cap": null
-    },
     {
       "ticker": "AIR",
       "date": "2026-04-29",

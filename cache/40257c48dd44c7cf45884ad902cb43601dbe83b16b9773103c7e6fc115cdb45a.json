@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579644.3356948,
+  "timestamp": 1782588473.8466687,
   "data": [
-    {
-      "ticker": "AAP",
-      "date": "2026-04-28",
-      "close": 56.6,
-      "volume": 898327,
-      "market_cap": null
-    },
     {
       "ticker": "AAP",
       "date": "2026-04-29",

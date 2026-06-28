@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782614672.4384966,
+  "data": {
+    "ticker": "ACAD",
+    "name": "Acadia Pharmaceuticals Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001070494",
+    "composite_figi": "BBG000BHG9K0",
+    "share_class_figi": "BBG001SB06N3",
+    "market_cap": 4061714836.3999996,
+    "phone_number": "858-558-2871",
+    "address": {
+      "address1": "12830 EL CAMINO REAL",
+      "address2": "SUITE 400",
+      "city": "SAN DIEGO",
+      "state": "CA",
+      "postal_code": "92130"
+    },
+    "description": "Acadia Pharmaceuticals Inc is a biopharmaceutical company focused on turning scientific promise to makes a difference for underserved neurological and rare disease communities around the world. It has two core franchises in neurological and rare diseases. Its neurological disease is anchored by the commercial product NUPLAZID (pimavanserin), which is the first and only drug approved by the U.S. (FDA) for the treatment of hallucinations and delusions associated with Parkinson's disease psychosis (PDP). Its rare disease is anchored by the commercial product DAYBUE, which is the first and only drug approved for the treatment of Rett syndrome. Its clinical-stage development efforts are focused on Alzheimer's disease psychosis, Lewy Body Dementia psychosis, and multiple other programs.",
+    "sic_code": "2834",
+    "sic_description": "PHARMACEUTICAL PREPARATIONS",
+    "ticker_root": "ACAD",
+    "homepage_url": "https://www.acadia.com",
+    "total_employees": 798,
+    "list_date": "2004-05-27",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWNhZGlhLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWNhZGlhLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 171235870,
+    "weighted_shares_outstanding": 171235870,
+    "round_lot": 100
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615755.8425953,
+  "data": {
+    "ticker": "ADT",
+    "name": "ADT Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001703056",
+    "composite_figi": "BBG000BP9WJ1",
+    "share_class_figi": "BBG001S6VGG6",
+    "market_cap": 4791473517.599999,
+    "phone_number": "(561) 988-3600",
+    "address": {
+      "address1": "1501 YAMATO ROAD",
+      "city": "BOCA RATON",
+      "state": "FL",
+      "postal_code": "33431"
+    },
+    "description": "ADT Inc is a provider of security, interactive, and smart home solutions serving consumer and small business customers in the United States (U.S.). The Company conducts business under the ADT brand name.",
+    "sic_code": "7381",
+    "sic_description": "SERVICES-DETECTIVE, GUARD & ARMORED CAR SERVICES",
+    "ticker_root": "ADT",
+    "homepage_url": "https://www.adt.com",
+    "total_employees": 12200,
+    "list_date": "2018-01-19",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWR0LmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWR0LmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 734949788,
+    "weighted_shares_outstanding": 760551352,
+    "round_lot": 100
+  }
+}

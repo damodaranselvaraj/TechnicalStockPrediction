@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581150.3046293,
+  "timestamp": 1782616534.1512961,
   "data": [
-    {
-      "ticker": "AGCO",
-      "date": "2026-04-28",
-      "close": 115.26,
-      "volume": 538810,
-      "market_cap": null
-    },
     {
       "ticker": "AGCO",
       "date": "2026-04-29",

@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782615633.6544116,
+  "data": {
+    "ticker": "ADMA",
+    "name": "ADMA Biologics, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001368514",
+    "composite_figi": "BBG002NCK5M5",
+    "share_class_figi": "BBG002NCK5N4",
+    "market_cap": 2021058074.8000002,
+    "phone_number": "(201) 478-5552",
+    "address": {
+      "address1": "C/O ADMA BIOLOGICS, INC.",
+      "address2": "465 STATE ROUTE 17",
+      "city": "RAMSEY",
+      "state": "NJ",
+      "postal_code": "07446"
+    },
+    "description": "ADMA Biologics Inc is an end-to-end commercial biopharmaceutical company dedicated to manufacturing, marketing, and developing specialty plasma-derived biologics for the treatment of immunodeficient patients at risk for infection and others at risk for certain infectious diseases. The segments of the company are ADMA BioManufacturing, which generates maximum revenue, Plasma Collection Centres, and the corporate segment. The company sells plasma-derived intermediate fractions to certain customers, which are generated as part of its FDA-approved manufacturing process for IG and IVIG products. It also provides laboratory contracting services to certain customers and anticipates providing contract filling, labeling & packing services. The company derives maximum revenue from the United States.",
+    "sic_code": "2836",
+    "sic_description": "BIOLOGICAL PRODUCTS, (NO DIAGNOSTIC SUBSTANCES)",
+    "ticker_root": "ADMA",
+    "homepage_url": "https://www.admabiologics.com",
+    "total_employees": 647,
+    "list_date": "2013-10-17",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRtYWJpb2xvZ2ljcy5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRtYWJpb2xvZ2ljcy5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 231772715,
+    "weighted_shares_outstanding": 231772715,
+    "round_lot": 100
+  }
+}

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579883.0985725,
+  "timestamp": 1782588954.570128,
   "data": [
-    {
-      "ticker": "ABTC",
-      "date": "2026-04-28",
-      "close": 1.17,
-      "volume": 14229989,
-      "market_cap": null
-    },
     {
       "ticker": "ABTC",
       "date": "2026-04-29",

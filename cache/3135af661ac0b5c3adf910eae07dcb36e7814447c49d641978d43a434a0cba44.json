@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580847.7883108,
+  "timestamp": 1782616049.0432897,
   "data": [
-    {
-      "ticker": "AEI",
-      "date": "2026-04-28",
-      "close": 1.5,
-      "volume": 7197,
-      "market_cap": null
-    },
     {
       "ticker": "AEI",
       "date": "2026-04-29",

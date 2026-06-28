@@ -1,0 +1,37 @@
+{
+  "timestamp": 1782588164.7007442,
+  "data": {
+    "ticker": "AAME",
+    "name": "Atlantic American Corp",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000008177",
+    "composite_figi": "BBG000B9XB24",
+    "share_class_figi": "BBG001S5N8T1",
+    "market_cap": 34267343.04,
+    "phone_number": "(404) 266-5500",
+    "address": {
+      "address1": "4370 PEACHTREE RD NE",
+      "city": "ATLANTA",
+      "state": "GA",
+      "postal_code": "30319"
+    },
+    "description": "Atlantic American Corp operates in specialty markets within the life and health and property and casualty insurance industries. The company has two segments: American Southern, It provides property and casualty insurance including bodily injury and property damage liability coverage, uninsured motorist coverage, and physical damage coverage for commercial accounts, and Bankers Fidelity, the company's life and health operations offer a variety of life and supplemental health products including ordinary and term life insurance, Medicare supplement, and other health insurance.",
+    "sic_code": "6311",
+    "sic_description": "LIFE INSURANCE",
+    "ticker_root": "AAME",
+    "homepage_url": "https://www.atlam.com",
+    "total_employees": 156,
+    "list_date": "1973-01-02",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXRsYW0uY29t/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 20397228,
+    "weighted_shares_outstanding": 20397228,
+    "round_lot": 100
+  }
+}

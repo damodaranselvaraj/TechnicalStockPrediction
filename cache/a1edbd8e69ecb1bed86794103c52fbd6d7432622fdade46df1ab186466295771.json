@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579766.1643107,
+  "timestamp": 1782588772.9343243,
   "data": [
-    {
-      "ticker": "ABG",
-      "date": "2026-04-28",
-      "close": 200.56,
-      "volume": 680140,
-      "market_cap": null
-    },
     {
       "ticker": "ABG",
       "date": "2026-04-29",

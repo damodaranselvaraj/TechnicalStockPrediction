@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615335.5600882,
+  "data": {
+    "ticker": "AD",
+    "name": "Array Digital Infrastructure, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000821130",
+    "composite_figi": "BBG000BW6P59",
+    "share_class_figi": "BBG001S5X446",
+    "market_cap": 3102437619.06,
+    "phone_number": "(866) 573-4544",
+    "address": {
+      "address1": "500 WEST MADISON STREET",
+      "address2": "SUITE 810",
+      "city": "CHICAGO",
+      "state": "IL",
+      "postal_code": "60661"
+    },
+    "description": "Array Digital Infrastructure, formerly US Cellular, sold its regional wireless operations serving about 4.4 million customers to T-Mobile in August 2025. The firm has agreed to sell most of its remaining spectrum licenses; however, it will still retain rights to C-band spectrum in several locations after these deals are closed. Array also owns a 5.5% stake in Verizon Wireless' Los Angeles operations, as well as other smaller wireless partnership interests in Oklahoma and upstate New York. The firm still operates a portfolio of about 4,400 wireless towers. Parent TDS has proposed to acquire the portion of Array that it doesn't already own in an all-stock transaction.",
+    "sic_code": "4812",
+    "sic_description": "RADIOTELEPHONE COMMUNICATIONS",
+    "ticker_root": "AD",
+    "homepage_url": "https://www.arrayinc.com",
+    "total_employees": 60,
+    "list_date": "1988-05-11",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXJyYXlpbmMuY29t/images/2026-06-01_logo.svg"
+    },
+    "share_class_shares_outstanding": 53400000,
+    "weighted_shares_outstanding": 86442954,
+    "round_lot": 100
+  }
+}

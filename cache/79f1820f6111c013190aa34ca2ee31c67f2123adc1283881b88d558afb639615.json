@@ -1,0 +1,30 @@
+{
+  "timestamp": 1782616293.8191152,
+  "data": {
+    "ticker": "AEXA",
+    "name": "American Exceptionalism Acquisition Corp. A",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002079173",
+    "market_cap": 568798211.0,
+    "phone_number": "(650) 521-9007",
+    "address": {
+      "address1": "506 SANTA CRUZ AVE. SUITE 300",
+      "city": "MENLO PARK",
+      "state": "CA",
+      "postal_code": "94025"
+    },
+    "description": "American Exceptionalism Acquisition Corp A is a blank check company.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "AEXA",
+    "list_date": "2025-09-26",
+    "share_class_shares_outstanding": 34675000,
+    "weighted_shares_outstanding": 49460714,
+    "round_lot": 100
+  }
+}

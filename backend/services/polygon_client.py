@@ -237,6 +237,66 @@ class PolygonClient:
             logger.error(f"Failed to retrieve price history for {ticker}: {str(e)}")
             raise
     
+    def get_ticker_details(self, ticker: str) -> Optional[Dict[str, Any]]:
+        """
+        Retrieve detailed information for a specific ticker including market cap.
+        
+        Fetches ticker metadata from the reference endpoint including:
+        - Market capitalization
+        - Shares outstanding
+        - Company description, industry, sector
+        - Exchange information
+        
+        Args:
+            ticker: Stock ticker symbol (e.g., "AAPL")
+        
+        Returns:
+            Dictionary with ticker details, or None if ticker not found
+        
+        Raises:
+            requests.exceptions.RequestException: If API request fails after retries
+            ValueError: If ticker is empty or invalid
+        
+        Example:
+            >>> details = client.get_ticker_details("AAPL")
+            >>> market_cap = details.get("market_cap")
+        """
+        if not ticker:
+            raise ValueError("Ticker symbol is required")
+        
+        ticker = ticker.upper()
+        logger.debug(f"Fetching ticker details for {ticker}")
+        start_time = time.time()
+        
+        # Build URL for ticker details endpoint
+        url = f"{self.base_url}/v3/reference/tickers/{ticker}"
+        params = {}
+        
+        try:
+            response_data = self._make_request(url, params=params)
+            
+            # Extract results
+            results = response_data.get("results")
+            
+            if not results:
+                logger.warning(f"No details returned for {ticker}")
+                return None
+            
+            duration = time.time() - start_time
+            logger.debug(
+                f"Successfully retrieved details for {ticker} in {duration:.2f}s"
+            )
+            
+            return results
+            
+        except requests.exceptions.RequestException as e:
+            # If ticker not found (404), return None instead of raising
+            if hasattr(e, 'response') and e.response.status_code == 404:
+                logger.warning(f"Ticker {ticker} not found in API")
+                return None
+            logger.error(f"Failed to retrieve details for {ticker}: {str(e)}")
+            raise
+    
     def _make_request(
         self,
         url: str,

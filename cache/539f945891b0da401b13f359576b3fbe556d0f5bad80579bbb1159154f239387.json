@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580368.4981685,
+  "timestamp": 1782615327.6938875,
   "data": [
-    {
-      "ticker": "ACVA",
-      "date": "2026-04-28",
-      "close": 5.02,
-      "volume": 1989367,
-      "market_cap": null
-    },
     {
       "ticker": "ACVA",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580602.7323267,
+  "timestamp": 1782615571.9246118,
   "data": [
-    {
-      "ticker": "ADI",
-      "date": "2026-04-28",
-      "close": 383.26,
-      "volume": 3846468,
-      "market_cap": null
-    },
     {
       "ticker": "ADI",
       "date": "2026-04-29",

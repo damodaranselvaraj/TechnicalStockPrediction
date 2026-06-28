@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580662.8501575,
+  "timestamp": 1782615690.150552,
   "data": [
-    {
-      "ticker": "ADP",
-      "date": "2026-04-28",
-      "close": 199.17,
-      "volume": 3644118,
-      "market_cap": null
-    },
     {
       "ticker": "ADP",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581212.4415784,
+  "timestamp": 1782616654.157598,
   "data": [
-    {
-      "ticker": "AGM",
-      "date": "2026-04-28",
-      "close": 174.76,
-      "volume": 71464,
-      "market_cap": null
-    },
     {
       "ticker": "AGM",
       "date": "2026-04-29",

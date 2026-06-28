@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782588891.0289974,
+  "data": {
+    "ticker": "ABOS",
+    "name": "Acumen Pharmaceuticals, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001576885",
+    "composite_figi": "BBG0058YJ317",
+    "share_class_figi": "BBG0058YJ326",
+    "market_cap": 159622951.8,
+    "phone_number": "617-344-4190",
+    "address": {
+      "address1": "1210-1220 WASHINGTON STREET",
+      "address2": "SUITE 210",
+      "city": "NEWTON",
+      "state": "MA",
+      "postal_code": "02465"
+    },
+    "description": "Acumen Pharmaceuticals Inc is a clinical-stage biopharmaceutical company developing a novel disease-modifying approach to target what it believes to be a key underlying cause of Alzheimer's disease. The company's drug candidate, ACU193, is a subclass monoclonal antibody that selectively targets amyloid-beta oligomers. The product pipelines include: ALTITUDE-AD; and INTERCEPT-AD.",
+    "sic_code": "2836",
+    "sic_description": "BIOLOGICAL PRODUCTS, (NO DIAGNOSTIC SUBSTANCES)",
+    "ticker_root": "ABOS",
+    "homepage_url": "https://www.acumenpharm.com",
+    "total_employees": 61,
+    "list_date": "2021-07-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWN1bWVucGhhcm0uY29t/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWN1bWVucGhhcm0uY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 72227580,
+    "weighted_shares_outstanding": 72227580,
+    "round_lot": 100
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782614788.8730857,
+  "data": {
+    "ticker": "ACEL",
+    "name": "Accel Entertainment, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001698991",
+    "composite_figi": "BBG00GX221W3",
+    "share_class_figi": "BBG00GX221Z0",
+    "market_cap": 1069502706.0,
+    "phone_number": "630-972-2235",
+    "address": {
+      "address1": "140 TOWER DRIVE",
+      "city": "BURR RIDGE",
+      "state": "IL",
+      "postal_code": "60527"
+    },
+    "description": "Accel Entertainment Inc is a distributed gaming and local entertainment operator in the United States. It is engaged in the installation, maintenance, operation, and servicing of gaming terminals and related equipment, redemption devices that disburse winnings and contain automated teller machine (ATM) functionality, and amusement devices in authorized non-casino locations such as restaurants, bars, convenience stores, liquor stores, truck stops, and grocery stores. The Company also operates stand-alone ATMs in gaming and non-gaming locations. It generates revenue from Net gaming, Amusement, Manufacturing, ATM fees, and others.",
+    "sic_code": "7900",
+    "sic_description": "SERVICES-AMUSEMENT & RECREATION SERVICES",
+    "ticker_root": "ACEL",
+    "homepage_url": "https://www.accelentertainment.com",
+    "total_employees": 1600,
+    "list_date": "2017-08-18",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWNjZWxlbnRlcnRhaW5tZW50LmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWNjZWxlbnRlcnRhaW5tZW50LmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 81392900,
+    "weighted_shares_outstanding": 81392900,
+    "round_lot": 100
+  }
+}

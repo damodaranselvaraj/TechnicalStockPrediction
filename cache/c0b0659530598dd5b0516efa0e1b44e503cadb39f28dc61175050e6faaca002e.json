@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580488.2555816,
+  "timestamp": 1782615449.782523,
   "data": [
-    {
-      "ticker": "ADAML",
-      "date": "2026-04-28",
-      "close": 24.19,
-      "volume": 1844,
-      "market_cap": null
-    },
     {
       "ticker": "ADAML",
       "date": "2026-04-29",

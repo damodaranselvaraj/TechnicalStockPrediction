@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580126.603346,
+  "timestamp": 1782614912.665006,
   "data": [
-    {
-      "ticker": "ACHV",
-      "date": "2026-04-28",
-      "close": 4.27,
-      "volume": 1344856,
-      "market_cap": null
-    },
     {
       "ticker": "ACHV",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579645.6649573,
+  "timestamp": 1782588531.3476985,
   "data": [
-    {
-      "ticker": "AAPL",
-      "date": "2026-04-28",
-      "close": 270.71,
-      "volume": 40018940,
-      "market_cap": null
-    },
     {
       "ticker": "AAPL",
       "date": "2026-04-29",

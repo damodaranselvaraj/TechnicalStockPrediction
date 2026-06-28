@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615213.3706331,
+  "data": {
+    "ticker": "ACRS",
+    "name": "Aclaris Therapeutics, Inc.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001557746",
+    "composite_figi": "BBG003LF0QR9",
+    "share_class_figi": "BBG003LF0QS8",
+    "market_cap": 685748668.8000001,
+    "phone_number": "484-324-7933",
+    "address": {
+      "address1": "701 LEE ROAD",
+      "address2": "SUITE 103",
+      "city": "WAYNE",
+      "state": "PA",
+      "postal_code": "19087"
+    },
+    "description": "Aclaris Therapeutics Inc is a clinical-stage biopharmaceutical company. It focuses on developing novel drug candidates for immuno-inflammatory diseases using its proprietary KINect drug discovery platform. The company's pipeline consists of the following key product candidates: Bosakitug (ATI-045), an investigational, novel, humanized anti-TSLP monoclonal antibody being developed for patients with severe asthma, COPD, and chronic rhinosinusitis with nasal polyps; ATI-2138, being developed for the potential treatment of T cell-mediated autoimmune diseases; and ATI-052 and ATI-9494. Additionally, it has an investigational product candidate, Lepzacitinib (ATI-1777), which is being focused upon as a potential treatment for atopic dermatitis and potentially other dermatologic conditions.",
+    "sic_code": "2834",
+    "sic_description": "PHARMACEUTICAL PREPARATIONS",
+    "ticker_root": "ACRS",
+    "homepage_url": "https://www.aclaristx.com",
+    "total_employees": 73,
+    "list_date": "2015-10-07",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWNsYXJpc3R4LmNvbQ/images/2026-06-01_logo.svg"
+    },
+    "share_class_shares_outstanding": 139663680,
+    "weighted_shares_outstanding": 139663680,
+    "round_lot": 100
+  }
+}

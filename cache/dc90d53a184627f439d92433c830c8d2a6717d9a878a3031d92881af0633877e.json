@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782616894.4684193,
+  "data": {
+    "ticker": "AGYS",
+    "name": "Agilysys, Inc. Common Stock (DE)",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000078749",
+    "composite_figi": "BBG000BR74W6",
+    "share_class_figi": "BBG001S5V6V3",
+    "market_cap": 2746527993.79,
+    "phone_number": "(770) 810-7800",
+    "address": {
+      "address1": "3655 BROOKSIDE PARKWAY",
+      "address2": "SUITE 300",
+      "city": "ALPHARETTA",
+      "state": "GA",
+      "postal_code": "30022"
+    },
+    "description": "Agilysys Inc is engaged in hospitality software, delivering cloud-native SaaS and on-premise solutions for hotels, multi-amenity resorts, cruise lines, casinos, corporate foodservice management, restaurants, universities, stadiums, and healthcare facilities. The Company's software solutions include point-of-sale (POS), property management (PMS), inventory and procurement, payments, and related applications that manage and enhance the entire guest journey. It operates across the Americas, Europe, the Middle East, Africa, Asia-Pacific, and India with headquarters located in Alpharetta, GA. The Company has one reportable segment serving the global hospitality industry.",
+    "sic_code": "7373",
+    "sic_description": "SERVICES-COMPUTER INTEGRATED SYSTEMS DESIGN",
+    "ticker_root": "AGYS",
+    "homepage_url": "https://www.agilysys.com",
+    "total_employees": 2413,
+    "list_date": "1973-01-02",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWdpbHlzeXMuY29t/images/2026-06-01_logo.png"
+    },
+    "share_class_shares_outstanding": 28166629,
+    "weighted_shares_outstanding": 28166629,
+    "round_lot": 100
+  }
+}

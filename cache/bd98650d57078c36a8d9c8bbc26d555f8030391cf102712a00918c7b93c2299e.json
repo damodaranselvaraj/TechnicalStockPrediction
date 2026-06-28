@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580789.744408,
+  "timestamp": 1782615934.6787267,
   "data": [
-    {
-      "ticker": "AEE",
-      "date": "2026-04-28",
-      "close": 112.2,
-      "volume": 1374111,
-      "market_cap": null
-    },
     {
       "ticker": "AEE",
       "date": "2026-04-29",

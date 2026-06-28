@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615567.7098057,
+  "data": {
+    "ticker": "ADEA",
+    "name": "Adeia Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001803696",
+    "composite_figi": "BBG00RBFBL50",
+    "share_class_figi": "BBG00RBFBL78",
+    "market_cap": 3350724094.62,
+    "phone_number": "(408) 473-2500",
+    "address": {
+      "address1": "3025 ORCHARD PARKWAY",
+      "city": "SAN JOSE",
+      "state": "CA",
+      "postal_code": "95134"
+    },
+    "description": "Adeia Inc is a consumer and entertainment product/solutions licensing company. It's the only operating segment, being Intellectual Property (IP) Licensing. In the IP segment, the company licenses innovations to companies in the broader entertainment industry and those developing new technologies that will help drive this industry forward. It includes Pay-TV, Consumer Electronics, Connected Car, and Media Platform.",
+    "sic_code": "4841",
+    "sic_description": "CABLE & OTHER PAY TELEVISION SERVICES",
+    "ticker_root": "ADEA",
+    "homepage_url": "https://www.adeia.com",
+    "total_employees": 150,
+    "list_date": "2003-11-13",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRlaWEuY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRlaWEuY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 110293749,
+    "weighted_shares_outstanding": 110293749,
+    "round_lot": 100
+  }
+}

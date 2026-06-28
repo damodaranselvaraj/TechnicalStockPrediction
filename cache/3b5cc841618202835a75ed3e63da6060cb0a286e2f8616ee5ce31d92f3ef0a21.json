@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579881.9764862,
+  "timestamp": 1782588950.3866258,
   "data": [
-    {
-      "ticker": "ABT",
-      "date": "2026-04-28",
-      "close": 93.86,
-      "volume": 11550752,
-      "market_cap": null
-    },
     {
       "ticker": "ABT",
       "date": "2026-04-29",

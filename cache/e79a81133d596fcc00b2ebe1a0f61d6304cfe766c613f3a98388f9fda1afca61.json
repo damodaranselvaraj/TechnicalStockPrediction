@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580242.3103309,
+  "timestamp": 1782615089.477077,
   "data": [
-    {
-      "ticker": "ACMR",
-      "date": "2026-04-28",
-      "close": 49.53,
-      "volume": 1071544,
-      "market_cap": null
-    },
     {
       "ticker": "ACMR",
       "date": "2026-04-29",

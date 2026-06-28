@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580186.8116891,
+  "timestamp": 1782615031.2349253,
   "data": [
-    {
-      "ticker": "ACLS",
-      "date": "2026-04-28",
-      "close": 134.02,
-      "volume": 835808,
-      "market_cap": null
-    },
     {
       "ticker": "ACLS",
       "date": "2026-04-29",

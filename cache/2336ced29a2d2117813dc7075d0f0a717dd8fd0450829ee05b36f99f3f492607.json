@@ -1,0 +1,34 @@
+{
+  "timestamp": 1782615687.927524,
+  "data": {
+    "ticker": "ADNT",
+    "name": "Adient plc Ordinary Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001670541",
+    "market_cap": 1591007622.23,
+    "phone_number": "1-734-254-5000",
+    "address": {
+      "address1": "25 NORTH WALL QUAY",
+      "city": "DUBLIN"
+    },
+    "description": "Adient began trading Oct. 31, 2016, when Johnson Controls spun off its automotive experience segment. Adient is a leading seating supplier to the industry with about a midteens share of the global market including unconsolidated joint venture business. Its share in China is around 20%, down from about 45%, following the sale of its main joint venture there at the end of fiscal 2021. Unconsolidated revenue from joint ventures was about $3.5 billion in fiscal 2025 and consolidated China revenue was $1.3 billion. The company is headquartered in Ireland but has corporate offices in the Detroit area. Fiscal 2025 (Sept. 30 year-end) consolidated revenue, which excludes joint venture sales, was $14.5 billion.",
+    "sic_code": "3714",
+    "sic_description": "MOTOR VEHICLE PARTS & ACCESSORIES",
+    "ticker_root": "ADNT",
+    "homepage_url": "https://www.adient.com",
+    "total_employees": 65000,
+    "list_date": "2016-10-17",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRpZW50LmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRpZW50LmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 78413387,
+    "weighted_shares_outstanding": 78413387,
+    "round_lot": 100
+  }
+}

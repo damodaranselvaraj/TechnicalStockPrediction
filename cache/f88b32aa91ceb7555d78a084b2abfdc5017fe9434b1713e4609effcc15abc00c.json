@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581744.6610577,
+  "timestamp": 1782617376.0758994,
   "data": [
-    {
-      "ticker": "AIRG",
-      "date": "2026-04-28",
-      "close": 6.74,
-      "volume": 95301,
-      "market_cap": null
-    },
     {
       "ticker": "AIRG",
       "date": "2026-04-29",

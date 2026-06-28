@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782615810.3406591,
+  "data": {
+    "ticker": "ADTN",
+    "name": "ADTRAN Holdings, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000926282",
+    "composite_figi": "BBG0169CH7X9",
+    "share_class_figi": "BBG0169CH7Y8",
+    "market_cap": 1137213324.0,
+    "phone_number": "256-963-8220",
+    "address": {
+      "address1": "901 EXPLORER BLVD",
+      "city": "HUNTSVILLE",
+      "state": "AL",
+      "postal_code": "35806"
+    },
+    "description": "Adtran Holdings Inc is a provider of networking and communications platforms, software, and services focused on the broadband access market. It operates under two reportable segments: Network Solutions segment, which includes hardware and software products that enable a digital future that supports the company's Subscriber, Access & Aggregation, and Optical Networking Solutions; and Services & Support segment, which includes network design, implementation, maintenance and cloud-hosted services supporting the company's Subscriber, Access & Aggregation, and Optical Networking Solutions. It generates the majority of its revenue from the Network Solutions segment.",
+    "sic_code": "3661",
+    "sic_description": "TELEPHONE & TELEGRAPH APPARATUS",
+    "ticker_root": "ADTN",
+    "homepage_url": "https://www.adtran.com",
+    "total_employees": 3338,
+    "list_date": "1994-08-09",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWR0cmFuLmNvbQ/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWR0cmFuLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 80998100,
+    "weighted_shares_outstanding": 80998100,
+    "round_lot": 100
+  }
+}

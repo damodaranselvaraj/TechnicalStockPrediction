@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782615814.025515,
+  "data": {
+    "ticker": "ADUR",
+    "name": "Aduro Clean Technologies Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001863934",
+    "composite_figi": "BBG011F62496",
+    "share_class_figi": "BBG00N9ZZX01",
+    "market_cap": 504179774.67,
+    "description": "Aduro Clean Technologies Inc is engaged in development and commercialization of its Hydrochemolytic technology (HCT) to create higher-value chemicals and fuels from lower-value feedstocks including waste plastics. It focuses on developing environmentally responsible technology for converting end-of-life plastics and tire rubber to specialty chemicals and fuels that replace petroleum, upgrading of heavy crude oils and the transformation of renewable oils into renewable fuels and specialty chemicals.",
+    "ticker_root": "ADUR",
+    "homepage_url": "https://www.adurocleantech.com",
+    "total_employees": 6,
+    "list_date": "2021-06-14",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWR1cm9jbGVhbnRlY2guY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWR1cm9jbGVhbnRlY2guY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 33834392,
+    "weighted_shares_outstanding": 34988187,
+    "round_lot": 100
+  }
+}

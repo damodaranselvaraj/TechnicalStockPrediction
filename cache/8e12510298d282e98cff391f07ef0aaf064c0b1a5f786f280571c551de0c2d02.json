@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579763.0058982,
+  "timestamp": 1782588714.9426599,
   "data": [
-    {
-      "ticker": "ABCL",
-      "date": "2026-04-28",
-      "close": 4.16,
-      "volume": 12845689,
-      "market_cap": null
-    },
     {
       "ticker": "ABCL",
       "date": "2026-04-29",

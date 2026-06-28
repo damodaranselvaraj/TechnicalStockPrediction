@@ -1,0 +1,38 @@
+{
+  "timestamp": 1782617371.847214,
+  "data": {
+    "ticker": "AIR",
+    "name": "AAR Corp.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000001750",
+    "composite_figi": "BBG000BBGQF1",
+    "share_class_figi": "BBG001S5NJX2",
+    "market_cap": 5507748760.679999,
+    "phone_number": "(630) 227-2000",
+    "address": {
+      "address1": "1100 N WOOD DALE RD",
+      "city": "WOOD DALE",
+      "state": "IL",
+      "postal_code": "60191"
+    },
+    "description": "AAR Corp is engaged in providing products and services to aviation, government and defense market. It operates in segments namely: The parts supply segment majorly consists of sales and leasing of USM and aftermarket distribution of new, OEM-supplied replacement parts; Repair & Engineering segment provides airframe maintenance, component repair, and landing gear overhaul services; Integrated Solutions segment consists of its\u00a0fleet management and operations of customer-owned aircraft, customized performance-based supply chain logistics programs in support of the U.S. Department of Defense, flight hour component inventory; and The Expeditionary Services segment consists of products and services supporting the movement of equipment and personnel by the U.S. and foreign governments and NGOs.",
+    "sic_code": "3720",
+    "sic_description": "AIRCRAFT & PARTS",
+    "ticker_root": "AIR",
+    "homepage_url": "https://www.aarcorp.com",
+    "total_employees": 5600,
+    "list_date": "1972-06-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWFyY29ycC5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWFyY29ycC5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 39764268,
+    "weighted_shares_outstanding": 39764268,
+    "round_lot": 100
+  }
+}

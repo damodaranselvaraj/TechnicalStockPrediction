@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782614666.5427465,
+  "data": {
+    "ticker": "ACA",
+    "name": "Arcosa, Inc. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001739445",
+    "composite_figi": "BBG00JGMWFM9",
+    "share_class_figi": "BBG00JGMWGB9",
+    "market_cap": 7118523032.64,
+    "phone_number": "972-942-6500",
+    "address": {
+      "address1": "500 N. AKARD SREET",
+      "address2": "SUITE 400",
+      "city": "DALLAS",
+      "state": "TX",
+      "postal_code": "75201"
+    },
+    "description": "Arcosa Inc is a manufacturer and producer of infrastructure-related products and solutions in the U.S. It operates in three segments: Construction Products, Engineered Structures, and Transportation Products. Maximum revenue is generated from the Construction Products segment, which produces aggregates, specialty materials, asphalt, and construction support gear. The Engineered Structures segment mainly manufactures and sells steel and concrete structures for infrastructure businesses, including utility structures for electricity transmission and distribution, structural wind towers, traffic and lighting structures, and telecommunication structures; and the Transportation Products segment builds inland barges, fiberglass covers, winches, marine hardware, and other industrial equipment.",
+    "sic_code": "3440",
+    "sic_description": "FABRICATED STRUCTURAL METAL PRODUCTS",
+    "ticker_root": "ACA",
+    "homepage_url": "https://www.arcosa.com",
+    "total_employees": 6390,
+    "list_date": "2018-10-16",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YXJjb3NhLmNvbQ/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YXJjb3NhLmNvbQ/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 49096364,
+    "weighted_shares_outstanding": 49106809,
+    "round_lot": 100
+  }
+}

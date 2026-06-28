@@ -1,0 +1,31 @@
+{
+  "timestamp": 1782588048.2363777,
+  "data": {
+    "ticker": "AACO",
+    "name": "Abony Acquisition Corp. I Class A Ordinary Share",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002099906",
+    "market_cap": 310480503.3,
+    "phone_number": "215.817.0090",
+    "address": {
+      "address1": "1700 S. LAMAR BLVD.",
+      "address2": "SUITE #338",
+      "city": "AUSTIN",
+      "state": "TX",
+      "postal_code": "78704"
+    },
+    "description": "Abony Acquisition Corp I is a blank check company formed for the purpose of effecting a merger, amalgamation, share exchange, asset acquisition, share purchase, reorganization or similar business combination with one or more businesses.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "AACO",
+    "list_date": "2026-04-13",
+    "share_class_shares_outstanding": 23000000,
+    "weighted_shares_outstanding": 31361667,
+    "round_lot": 100
+  }
+}

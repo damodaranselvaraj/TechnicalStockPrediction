@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580791.7545955,
+  "timestamp": 1782615988.742856,
   "data": [
-    {
-      "ticker": "AEG",
-      "date": "2026-04-28",
-      "close": 8.09,
-      "volume": 4794846,
-      "market_cap": null
-    },
     {
       "ticker": "AEG",
       "date": "2026-04-29",

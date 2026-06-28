@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581567.1254325,
+  "timestamp": 1782617136.9261627,
   "data": [
-    {
-      "ticker": "AIG",
-      "date": "2026-04-28",
-      "close": 74.16,
-      "volume": 9273140,
-      "market_cap": null
-    },
     {
       "ticker": "AIG",
       "date": "2026-04-29",

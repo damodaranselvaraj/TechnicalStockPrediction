@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782588654.0424678,
+  "data": {
+    "ticker": "ABAT",
+    "name": "American Battery Technology Company Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001576873",
+    "composite_figi": "BBG004M1KJN5",
+    "share_class_figi": "BBG004M1KJP3",
+    "market_cap": 368318904.3,
+    "phone_number": "775-473-4744",
+    "address": {
+      "address1": "100 WASHINGTON STREET",
+      "address2": "SUITE 100",
+      "city": "RENO",
+      "state": "NV",
+      "postal_code": "89503"
+    },
+    "description": "American Battery Technology Co is an integrated critical battery minerals company that develops technologies for both primary battery minerals manufacturing and lithium-ion battery recycling. It operates battery recycling facilities that process materials from electric vehicle batteries, stationary battery energy storage systems, and consumer electronics. Additionally, the company advances lithium production projects using proprietary technology to produce battery-grade lithium hydroxide. It generates revenue mainly from its recycling operations and is expanding capacity with strategic partnerships and government grants. The company's activities focus on creating a closed-loop battery materials supply chain to support sustainable manufacturing in the United States.",
+    "sic_code": "1400",
+    "sic_description": "MINING & QUARRYING OF NONMETALLIC MINERALS (NO FUELS)",
+    "ticker_root": "ABAT",
+    "homepage_url": "https://www.americanbatterytechnology.com",
+    "total_employees": 163,
+    "list_date": "2015-10-15",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YW1lcmljYW5iYXR0ZXJ5dGVjaG5vbG9neS5jb20/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YW1lcmljYW5iYXR0ZXJ5dGVjaG5vbG9neS5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 136414409,
+    "weighted_shares_outstanding": 136414409,
+    "round_lot": 100
+  }
+}

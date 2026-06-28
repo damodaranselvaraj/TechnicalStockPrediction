@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782616475.9661434,
+  "data": {
+    "ticker": "AG",
+    "name": "FIRST MAJESTIC SILVER CORP",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001308648",
+    "composite_figi": "BBG000CH7WB8",
+    "share_class_figi": "BBG001SGV444",
+    "market_cap": 8147197872.0,
+    "description": "First Majestic Silver Corp is in the business of production, development, exploration, and acquisition of mineral properties with a focus on silver and gold production in North America. The company owns four producing mines in Mexico, consisting of the Santa Elena Silver/Gold Mine, the San Dimas Silver/Gold Mine, the Los Gatos Silver Mine, and the La Encantada Silver Mine. It also owns the Jerritt Canyon Gold Mine in Nevada, USA. Additionally, the firm holds interests in the San Martin Silver Mine and the Del Toro Silver Mine, and several exploration-stage projects. The majority of the company's revenues are from the sale of precious metals contained in dore and concentrate form. It generates maximum revenue from the sale of silver, followed by gold, zinc, copper, and other metals.",
+    "ticker_root": "AG",
+    "homepage_url": "https://www.firstmajestic.com",
+    "total_employees": 5535,
+    "list_date": "1994-04-06",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/Zmlyc3RtYWplc3RpYy5jb20/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/Zmlyc3RtYWplc3RpYy5jb20/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 493028343,
+    "weighted_shares_outstanding": 493769568,
+    "round_lot": 100
+  }
+}

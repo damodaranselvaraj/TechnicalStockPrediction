@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782616898.6289327,
+  "data": {
+    "ticker": "AHCO",
+    "name": "AdaptHealth Corp. Common Stock",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001725255",
+    "composite_figi": "BBG00KJQVGV3",
+    "share_class_figi": "BBG00KJQVGW2",
+    "market_cap": 1363262603.04,
+    "phone_number": "610-424-4515",
+    "address": {
+      "address1": "555 EAST NORTH LANE",
+      "address2": "SUITE 5075",
+      "city": "CONSHOHOCKEN",
+      "state": "PA",
+      "postal_code": "19428"
+    },
+    "description": "AdaptHealth Corp is engaged in providing patient-centered, healthcare-at-home solutions including home medical equipment (HME), medical supplies, and related services. The Company operates under four reportable segments that align with its product categories: (i) Sleep Health, (ii) Respiratory Health, (iii) Diabetes Health, and (iv) Wellness at Home. The company generates majority of its revenue from the Sleep Health segment. The Sleep Health segment provides sleep therapy equipment, supplies and related services (including continuous positive airway pressure and BiLevel services) to individuals for the treatment of obstructive sleep apnea.",
+    "sic_code": "8082",
+    "sic_description": "SERVICES-HOME HEALTH CARE SERVICES",
+    "ticker_root": "AHCO",
+    "homepage_url": "https://www.adapthealth.com",
+    "total_employees": 10900,
+    "list_date": "2018-04-16",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRhcHRoZWFsdGguY29t/images/2026-06-01_logo.png",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRhcHRoZWFsdGguY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 136054152,
+    "weighted_shares_outstanding": 136054152,
+    "round_lot": 100
+  }
+}

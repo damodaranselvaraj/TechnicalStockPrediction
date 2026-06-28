@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580363.9292996,
+  "timestamp": 1782615271.559381,
   "data": [
-    {
-      "ticker": "ACTG",
-      "date": "2026-04-28",
-      "close": 4.95,
-      "volume": 160249,
-      "market_cap": null
-    },
     {
       "ticker": "ACTG",
       "date": "2026-04-29",

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782581804.7455826,
+  "timestamp": 1782617437.9451928,
   "data": [
-    {
-      "ticker": "AIRT",
-      "date": "2026-04-28",
-      "close": 21.01,
-      "volume": 196,
-      "market_cap": null
-    },
     {
       "ticker": "AIRT",
       "date": "2026-05-04",

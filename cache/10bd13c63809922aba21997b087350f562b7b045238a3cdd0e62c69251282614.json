@@ -1,0 +1,30 @@
+{
+  "timestamp": 1782614846.7312367,
+  "data": {
+    "ticker": "ACGC",
+    "name": "ACP Holdings Acquisition Corp. Class A Ordinary Shares",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0002111542",
+    "market_cap": 294503940.315,
+    "phone_number": "832.810.6648",
+    "address": {
+      "address1": "3131 EASTSIDE",
+      "city": "HOUSTON",
+      "state": "TX",
+      "postal_code": "77098"
+    },
+    "description": "ACP Holdings Acquisition Corp is a blank check company.",
+    "sic_code": "6770",
+    "sic_description": "BLANK CHECKS",
+    "ticker_root": "ACGC",
+    "list_date": "2026-05-28",
+    "share_class_shares_outstanding": 21946600,
+    "weighted_shares_outstanding": 29613267,
+    "round_lot": 100
+  }
+}

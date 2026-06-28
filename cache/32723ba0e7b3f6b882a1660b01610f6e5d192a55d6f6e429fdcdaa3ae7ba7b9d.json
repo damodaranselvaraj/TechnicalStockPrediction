@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579826.1716306,
+  "timestamp": 1782588893.0943506,
   "data": [
-    {
-      "ticker": "ABR",
-      "date": "2026-04-28",
-      "close": 8.05,
-      "volume": 1885863,
-      "market_cap": null
-    },
     {
       "ticker": "ABR",
       "date": "2026-04-29",

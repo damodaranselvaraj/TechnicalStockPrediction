@@ -1,0 +1,29 @@
+{
+  "timestamp": 1782615990.9442148,
+  "data": {
+    "ticker": "AEG",
+    "name": "Aegon Ltd.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNYS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0000769218",
+    "composite_figi": "BBG000CKQSN6",
+    "share_class_figi": "BBG001S6Y6M8",
+    "market_cap": 12644712787.08,
+    "description": "Aegon is a life insurance and long-term savings business listed in the Netherlands. It was listed on the Amsterdam Stock Exchange in the 1980s and now has mature operations in the United States, the United Kingdom, and four growth markets of Brazil, China, Portugal, and Spain. In recent years, Aegon has been moving through an extensive transformation program during which management has sought to divest noncore operations and improve the risk profile of the business. Financial assets are the parts of the company that are now being run off. Aegon is looking to cycle out of capital-consumptive and volatile earnings products and recycle capital into capital-light and more predictable strategic businesses.",
+    "ticker_root": "AEG",
+    "homepage_url": "https://www.aegon.com",
+    "total_employees": 15304,
+    "list_date": "1985-07-01",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWVnb24uY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWVnb24uY29t/images/2026-06-01_icon.jpeg"
+    },
+    "share_class_shares_outstanding": 1573119870,
+    "weighted_shares_outstanding": 1512525453,
+    "round_lot": 100
+  }
+}

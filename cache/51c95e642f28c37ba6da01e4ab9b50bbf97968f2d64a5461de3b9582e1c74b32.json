@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580303.7542758,
+  "timestamp": 1782615207.417146,
   "data": [
-    {
-      "ticker": "ACR",
-      "date": "2026-04-28",
-      "close": 20.49,
-      "volume": 13726,
-      "market_cap": null
-    },
     {
       "ticker": "ACR",
       "date": "2026-04-29",

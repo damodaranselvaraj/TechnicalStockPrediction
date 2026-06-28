@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782580305.2462432,
+  "timestamp": 1782615209.6110222,
   "data": [
-    {
-      "ticker": "ACRE",
-      "date": "2026-04-28",
-      "close": 5.34,
-      "volume": 287756,
-      "market_cap": null
-    },
     {
       "ticker": "ACRE",
       "date": "2026-04-29",

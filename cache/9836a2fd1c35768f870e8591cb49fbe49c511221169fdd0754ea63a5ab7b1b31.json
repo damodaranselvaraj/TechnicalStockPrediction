@@ -1,0 +1,39 @@
+{
+  "timestamp": 1782615868.5950556,
+  "data": {
+    "ticker": "ADUS",
+    "name": "Addus HomeCare Corp.",
+    "market": "stocks",
+    "locale": "us",
+    "primary_exchange": "XNAS",
+    "type": "CS",
+    "active": true,
+    "currency_name": "usd",
+    "cik": "0001468328",
+    "composite_figi": "BBG000NJGX84",
+    "share_class_figi": "BBG001T56D18",
+    "market_cap": 1807870203.36,
+    "phone_number": "469-535-8200",
+    "address": {
+      "address1": "6303 COWBOYS WAY",
+      "address2": "SUITE 600",
+      "city": "FRISCO",
+      "state": "TX",
+      "postal_code": "75034"
+    },
+    "description": "Addus HomeCare Corp is engaged in the provision of in-home care services. The Company has three reportable segments: Personal Care, Hospice, and Home Health. The Personal Care segment provides non-medical assistance with activities of daily living, mainly to the elderly, chronically ill, and disabled individuals. The Hospice segment provides physical, emotional, and spiritual care for terminally ill patients and their families. The Home Health segment provides medical services to individuals requiring care during illness or recovery. It generates the majority of its revenue from the Personal Care segment.",
+    "sic_code": "8082",
+    "sic_description": "SERVICES-HOME HEALTH CARE SERVICES",
+    "ticker_root": "ADUS",
+    "homepage_url": "https://www.addus.com",
+    "total_employees": 50659,
+    "list_date": "2009-10-27",
+    "branding": {
+      "logo_url": "https://api.massive.com/v1/reference/company-branding/YWRkdXMuY29t/images/2026-06-01_logo.svg",
+      "icon_url": "https://api.massive.com/v1/reference/company-branding/YWRkdXMuY29t/images/2026-06-01_icon.png"
+    },
+    "share_class_shares_outstanding": 18664776,
+    "weighted_shares_outstanding": 18664776,
+    "round_lot": 100
+  }
+}

@@ -1,13 +1,6 @@
 {
-  "timestamp": 1782579706.212017,
+  "timestamp": 1782588651.9387496,
   "data": [
-    {
-      "ticker": "ABAT",
-      "date": "2026-04-28",
-      "close": 3.31,
-      "volume": 7280765,
-      "market_cap": null
-    },
     {
       "ticker": "ABAT",
       "date": "2026-04-29",
