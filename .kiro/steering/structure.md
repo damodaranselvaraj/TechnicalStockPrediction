@@ -30,7 +30,6 @@ TechnicalStockPrediction/
 │   │       ├── design.md          # Technical design
 │   │       └── tasks.md           # Implementation tasks
 │   ├── hooks/                     # Agent automation hooks
-│   │   ├── format-python-on-save.kiro.hook
 │   │   ├── lint-frontend-on-save.kiro.hook
 │   │   ├── test-backend-on-change.kiro.hook
 │   │   ├── review-requirements-on-service.kiro.hook
@@ -150,7 +149,6 @@ TechnicalStockPrediction/
 
 ### Hooks (`.kiro/hooks/`)
 Agent automation hooks that trigger actions based on IDE events:
-- **format-python-on-save**: Auto-format Python code with black when files are saved
 - **lint-frontend-on-save**: Run ESLint on TypeScript/React files when saved
 - **test-backend-on-change**: Run pytest when service or API files are modified
 - **review-requirements-on-service**: Prompt to review requirements when creating new services

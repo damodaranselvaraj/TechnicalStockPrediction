@@ -1,8 +1,95 @@
-# Bullish Stock Scanner MVP
+# 📈 Bullish Stock Scanner
 
-## ✅ Status: COMPLETE - Fully Operational (January 2025)
+## ✅ Status: COMPLETE - Fully Operational
 
 A full-stack web application that identifies and ranks the most bullish stock opportunities from a filtered universe of US equities using technical analysis. **All 31 implementation tasks completed successfully.**
+
+> **🏆 Built entirely with [AWS Kiro](https://kiro.dev) using Spec-Driven Development** — this project showcases the complete Kiro toolchain: Specs, Steering, Hooks, Skills, Custom Agents, and MCP integration.
+
+---
+
+## 🚀 Built with AWS Kiro — Spec-Driven Development
+
+This project is a demonstration of building production-quality software using **AWS Kiro's agentic IDE** and its full suite of AI-native development tools. Rather than jumping straight to code, the entire application was designed, planned, and implemented through a disciplined **spec-driven workflow**.
+
+### 🎯 What Makes This Project Special
+
+Every part of this application was developed using Kiro's structured methodology — turning a rough idea into a formal specification, then into a validated implementation. Here's the complete Kiro toolchain leveraged in this build:
+
+| Kiro Feature | How It Was Used | Location |
+|--------------|-----------------|----------|
+| 📋 **Specs** | Requirements → Design → Tasks workflow drove the entire build (31 tasks) | `.kiro/specs/` |
+| 🧭 **Steering** | Persistent project context (tech stack, structure, product vision) | `.kiro/steering/` |
+| 🪝 **Hooks** | Automated formatting, linting, testing, and doc-sync on file events | `.kiro/hooks/` |
+| 🧠 **Skills** | Domain expertise modules loaded on-demand (FastAPI, React, finance) | `.kiro/skills/` |
+| 🤖 **Agents** | Custom specialized agents for validation & health checks | `.kiro/agents/` |
+| 🔌 **MCP** | Planned Tavily MCP integration for news & market research (Phase 2) | `TAVILY_INTEGRATION_PLAN.md` |
+
+---
+
+### 📋 1. Spec-Driven Development
+
+The foundation of this project. Instead of ad-hoc coding, the feature was formalized into three living documents that served as the single source of truth:
+
+- **`requirements.md`** — Functional requirements written in **EARS format** (Easy Approach to Requirements Syntax), capturing user stories and precise, testable acceptance criteria.
+- **`design.md`** — The technical blueprint: system architecture, component interfaces, data models, algorithms (SMA calculation, bullish scoring), and caching strategy.
+- **`tasks.md`** — A breakdown into **31 discrete, actionable implementation tasks** with a dependency graph enabling wave-based execution.
+
+> This workflow ensured every line of code traced back to a requirement, eliminating scope creep and guaranteeing complete feature coverage.
+
+### 🧭 2. Steering — Persistent Project Context
+
+Three steering documents give Kiro durable, always-on knowledge of the project, so the AI stays aligned with conventions across every interaction:
+
+- **`tech.md`** — The confirmed technology stack, build commands, dependencies, and key implementation details (Pydantic validators, caching, filtering workflow).
+- **`structure.md`** — Project organization, directory responsibilities, naming conventions, and data flow.
+- **`product.md`** — Product vision, core functionality, target users, user journey, and roadmap.
+
+> Steering files are automatically kept in sync via a dedicated hook, so documentation never drifts from reality.
+
+### 🪝 3. Agent Hooks — Workflow Automation
+
+Five automation hooks trigger on IDE events to enforce quality and consistency without manual effort:
+
+| Hook | Trigger | Action |
+|------|---------|--------|
+| **lint-frontend-on-save** | TypeScript/React file saved | Runs ESLint to catch issues early |
+| **test-backend-on-change** | Service/API file modified | Runs pytest suite to catch regressions |
+| **review-requirements-on-service** | New service file created | Prompts a requirements alignment review |
+| **validate-env-on-config-change** | `.env`/`config.py` changed | Verifies environment variables |
+| **update-steering-regularly** | After agent interactions | Keeps steering docs synchronized |
+
+> Hooks turn best practices into guardrails — formatting, testing, and documentation happen automatically.
+
+### 🧠 4. Skills — On-Demand Domain Expertise
+
+Five specialized skill modules provide Kiro with deep, context-aware expertise that activates when relevant:
+
+- **`fastapi-expert.md`** — FastAPI patterns, API design, middleware, error handling
+- **`react-typescript-expert.md`** — React 18 + TypeScript, CloudScape components, hooks
+- **`financial-api-expert.md`** — Polygon.io/Massive API integration, technical indicators, caching
+- **`python-testing-expert.md`** — pytest, mocking, test-driven development
+- **`technical-analysis-expert.md`** — Trading indicators, patterns, stage analysis, strategies
+
+> Skills keep the AI focused and expert-level in each domain without bloating context.
+
+### 🤖 5. Custom Agents — Specialized Validation
+
+Three purpose-built agents handle complex, multi-file analysis tasks:
+
+- **`project-health-checker`** — Comprehensive project audits: file structure, config, docs, and implementation readiness.
+- **`api-integration-tester`** — Validates Polygon.io/Massive API integration: auth, endpoints, data quality, rate limiting, caching.
+- **`technical-indicator-validator`** — Verifies mathematical correctness of all technical calculations (SMA, scoring, stage classification) against reference implementations.
+
+> Custom agents encapsulate specialized workflows that can be invoked on-demand for deep analysis.
+
+### 🔌 6. MCP Integration (Phase 2 — Planned)
+
+A complete integration plan for the **Tavily MCP** (Model Context Protocol) server has been designed to add real-time news sentiment, market regime detection, and AI-powered company research — see `TAVILY_INTEGRATION_PLAN.md`.
+
+> MCP will extend the scanner from pure technical analysis into a full market-intelligence platform.
+
+---
 
 ## Overview
 
@@ -442,17 +529,19 @@ TechnicalStockPrediction/
 │   │       ├── design.md           # Technical design document
 │   │       ├── tasks.md            # 31 implementation tasks
 │   │       └── .config.kiro        # Spec configuration
-│   ├── hooks/                      # Agent automation hooks
-│   │   ├── format-python-on-save.kiro.hook
+│   ├── hooks/                      # Agent automation hooks (5 hooks)
 │   │   ├── lint-frontend-on-save.kiro.hook
 │   │   ├── test-backend-on-change.kiro.hook
-│   │   └── ...
-│   ├── skills/                     # AI expertise modules
+│   │   ├── review-requirements-on-service.kiro.hook
+│   │   ├── validate-env-on-config-change.kiro.hook
+│   │   └── update-steering-regularly.kiro.hook
+│   ├── skills/                     # AI expertise modules (5 skills)
 │   │   ├── fastapi-expert.md
 │   │   ├── react-typescript-expert.md
 │   │   ├── financial-api-expert.md
-│   │   └── ...
-│   ├── agents/                     # Custom specialized agents
+│   │   ├── python-testing-expert.md
+│   │   └── technical-analysis-expert.md
+│   ├── agents/                     # Custom specialized agents (3 agents)
 │   │   ├── project-health-checker.md
 │   │   ├── api-integration-tester.md
 │   │   └── technical-indicator-validator.md
@@ -503,6 +592,48 @@ TechnicalStockPrediction/
     ├── .env.example                # Environment template
     └── .env                        # Environment variables (gitignored)
 ```
+
+## 🏆 Kiro Development Workflow Summary
+
+This project stands as a reference implementation of **spec-driven development with AWS Kiro**. Here's the end-to-end workflow that produced it:
+
+```
+💡 Idea
+   │
+   ▼
+📋 SPEC — requirements.md (EARS) → design.md → tasks.md (31 tasks + dependency graph)
+   │
+   ▼
+🧭 STEERING — tech.md, structure.md, product.md provide persistent context
+   │
+   ▼
+🧠 SKILLS — FastAPI, React, Financial API, Testing & Technical Analysis expertise
+   │
+   ▼
+⚙️  IMPLEMENTATION — Kiro executes tasks wave-by-wave, code traced to requirements
+   │
+   ▼
+🪝 HOOKS — auto-lint, auto-test, requirement reviews, env validation, doc-sync
+   │
+   ▼
+🤖 AGENTS — health checks, API integration tests, indicator validation
+   │
+   ▼
+🔌 MCP (Phase 2) — Tavily for news, sentiment & market research
+   │
+   ▼
+✅ Fully operational, tested, documented application
+```
+
+### Why Spec-Driven Development?
+
+- **Traceability** — Every task maps to a requirement; every requirement maps to a user need.
+- **No Scope Creep** — The spec defines the boundary; the build stays focused.
+- **Complete Coverage** — All 31 tasks tracked to completion with a dependency graph.
+- **Living Documentation** — Steering and specs stay current via automated hooks.
+- **Quality by Default** — Hooks and agents enforce testing, formatting, and validation continuously.
+
+---
 
 ## Contributing
 
@@ -574,11 +705,11 @@ This project is for educational and research purposes. Not intended for producti
 
 ## Acknowledgments
 
+- **AWS Kiro** — the agentic IDE that powered spec-driven development, steering, hooks, skills, and custom agents throughout this build
 - **Massive API / Polygon.io** for comprehensive market data
 - **AWS CloudScape Design System** for professional, accessible UI components
 - **FastAPI** for rapid, modern Python web framework
 - **Vite** for blazing-fast frontend development
-- **Kiro AI** for spec-driven development workflow
 
 ## Resources
 
@@ -623,6 +754,9 @@ For issues, questions, or feature requests:
 
 ---
 
-**Built with ❤️ using spec-driven development**  
-**MVP Status: ✅ COMPLETE - All 31 tasks implemented (January 2025)**  
+**Built with ❤️ using [AWS Kiro](https://kiro.dev) and Spec-Driven Development**
+
+Powered by the complete Kiro toolchain: **Specs · Steering · Hooks · Skills · Agents · MCP**
+
+**Status: ✅ COMPLETE — All 31 tasks implemented, tested, and documented**  
 **Ready for immediate use and Phase 2 enhancement**

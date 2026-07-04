@@ -293,32 +293,27 @@ The project uses Kiro agent hooks to automate development workflows:
 
 ### Active Hooks
 
-1. **format-python-on-save**
-   - **Trigger**: When Python files in `backend/` are edited
-   - **Action**: Automatically format code using black
-   - **Purpose**: Maintain consistent Python code formatting
-
-2. **lint-frontend-on-save**
+1. **lint-frontend-on-save**
    - **Trigger**: When TypeScript/React files in `frontend/src/` are edited
    - **Action**: Run ESLint to catch issues
    - **Purpose**: Ensure code quality and catch TypeScript/React errors early
 
-3. **test-backend-on-change**
+2. **test-backend-on-change**
    - **Trigger**: When service or API files are modified
    - **Action**: Run pytest test suite
    - **Purpose**: Automatically verify functionality and catch regressions
 
-4. **review-requirements-on-service**
+3. **review-requirements-on-service**
    - **Trigger**: When new service files are created in `backend/services/`
    - **Action**: Prompt agent to review requirements document
    - **Purpose**: Ensure new implementations align with spec requirements
 
-5. **validate-env-on-config-change**
+4. **validate-env-on-config-change**
    - **Trigger**: When `.env` or `config.py` files are modified
    - **Action**: Prompt agent to verify environment variables
    - **Purpose**: Prevent runtime errors from missing configuration
 
-6. **update-steering-regularly**
+5. **update-steering-regularly**
    - **Trigger**: After agent interactions
    - **Action**: Review and update steering files if meaningful changes occurred
    - **Purpose**: Keep tech stack, structure, and product docs synchronized
